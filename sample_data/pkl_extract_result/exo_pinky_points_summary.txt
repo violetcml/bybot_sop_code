@@ -1,0 +1,28 @@
+name: exo_pinky_points
+type: <class 'dict'>
+
+keys: ['points', 'labels']
+
+key: points
+type: <class 'numpy.ndarray'>
+shape: (16, 2)
+dtype: float32
+preview:
+[[639.0412  553.6505 ]
+ [615.1846  531.629  ]
+ [538.1093  586.6828 ]
+ [563.8011  707.8011 ]
+ [578.48206 773.8656 ]
+ [582.15234 658.2527 ]
+ [580.3172  586.6828 ]
+ [640.87634 612.3746 ]
+ [666.5681  733.49286]
+ [688.5896  768.3602 ]]
+
+key: labels
+type: <class 'numpy.ndarray'>
+shape: (16,)
+dtype: int32
+preview:
+[1 1 1 1 1 1 1 1 1 1]
+

@@ -1,0 +1,17 @@
+[1.317s] Invoking command in '/home/ps/VLA/cml/linker_hand_ros2_sdk/build/pressure_diagram': CONDA_PROMPT_MODIFIER=(linkerhand) PYTHONPATH=/home/ps/VLA/cml/linker_hand_ros2_sdk/build/pressure_diagram/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ps/VLA/cml/linker_hand_ros2_sdk/install/pressure_diagram/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ps/VLA/cml/linker_hand_ros2_sdk/build/pressure_diagram/build --no-deps symlink_data
+[1.615s] running develop
+[1.800s] running egg_info
+[1.800s] writing pressure_diagram.egg-info/PKG-INFO
+[1.800s] writing dependency_links to pressure_diagram.egg-info/dependency_links.txt
+[1.801s] writing entry points to pressure_diagram.egg-info/entry_points.txt
+[1.801s] writing requirements to pressure_diagram.egg-info/requires.txt
+[1.801s] writing top-level names to pressure_diagram.egg-info/top_level.txt
+[1.802s] reading manifest file 'pressure_diagram.egg-info/SOURCES.txt'
+[1.802s] writing manifest file 'pressure_diagram.egg-info/SOURCES.txt'
+[1.804s] running build_ext
+[1.804s] Creating /home/ps/VLA/cml/linker_hand_ros2_sdk/install/pressure_diagram/lib/python3.10/site-packages/pressure-diagram.egg-link (link to .)
+[1.805s] Installing pressure_diagram script to /home/ps/VLA/cml/linker_hand_ros2_sdk/install/pressure_diagram/lib/pressure_diagram
+[1.805s] 
+[1.805s] Installed /home/ps/VLA/cml/linker_hand_ros2_sdk/build/pressure_diagram
+[1.806s] running symlink_data
+[2.163s] Invoked command in '/home/ps/VLA/cml/linker_hand_ros2_sdk/build/pressure_diagram' returned '0': CONDA_PROMPT_MODIFIER=(linkerhand) PYTHONPATH=/home/ps/VLA/cml/linker_hand_ros2_sdk/build/pressure_diagram/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ps/VLA/cml/linker_hand_ros2_sdk/install/pressure_diagram/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ps/VLA/cml/linker_hand_ros2_sdk/build/pressure_diagram/build --no-deps symlink_data

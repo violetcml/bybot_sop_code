@@ -1,0 +1,433 @@
+[0.116s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install']
+[0.116s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=76, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x7d3011452470>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7d3011451ea0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7d3011451ea0>>)
+[0.297s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.297s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.298s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.298s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.298s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.298s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.298s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/ps/VLA/cml/linkerhand-ros2-sdk'
+[0.298s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.298s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.298s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.298s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.298s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.298s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.298s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.298s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.298s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.341s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.341s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.341s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.341s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.341s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.341s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.341s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.341s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.341s] Level 1:colcon.colcon_core.package_identification:_identify(doc) by extensions ['ignore', 'ignore_ament_install']
+[0.341s] Level 1:colcon.colcon_core.package_identification:_identify(doc) by extension 'ignore'
+[0.342s] Level 1:colcon.colcon_core.package_identification:_identify(doc) by extension 'ignore_ament_install'
+[0.342s] Level 1:colcon.colcon_core.package_identification:_identify(doc) by extensions ['colcon_pkg']
+[0.342s] Level 1:colcon.colcon_core.package_identification:_identify(doc) by extension 'colcon_pkg'
+[0.342s] Level 1:colcon.colcon_core.package_identification:_identify(doc) by extensions ['colcon_meta']
+[0.342s] Level 1:colcon.colcon_core.package_identification:_identify(doc) by extension 'colcon_meta'
+[0.342s] Level 1:colcon.colcon_core.package_identification:_identify(doc) by extensions ['ros']
+[0.342s] Level 1:colcon.colcon_core.package_identification:_identify(doc) by extension 'ros'
+[0.342s] Level 1:colcon.colcon_core.package_identification:_identify(doc) by extensions ['cmake', 'python']
+[0.342s] Level 1:colcon.colcon_core.package_identification:_identify(doc) by extension 'cmake'
+[0.342s] Level 1:colcon.colcon_core.package_identification:_identify(doc) by extension 'python'
+[0.342s] Level 1:colcon.colcon_core.package_identification:_identify(doc) by extensions ['python_setup_py']
+[0.342s] Level 1:colcon.colcon_core.package_identification:_identify(doc) by extension 'python_setup_py'
+[0.342s] Level 1:colcon.colcon_core.package_identification:_identify(examples) by extensions ['ignore', 'ignore_ament_install']
+[0.342s] Level 1:colcon.colcon_core.package_identification:_identify(examples) by extension 'ignore'
+[0.342s] Level 1:colcon.colcon_core.package_identification:_identify(examples) by extension 'ignore_ament_install'
+[0.342s] Level 1:colcon.colcon_core.package_identification:_identify(examples) by extensions ['colcon_pkg']
+[0.342s] Level 1:colcon.colcon_core.package_identification:_identify(examples) by extension 'colcon_pkg'
+[0.342s] Level 1:colcon.colcon_core.package_identification:_identify(examples) by extensions ['colcon_meta']
+[0.342s] Level 1:colcon.colcon_core.package_identification:_identify(examples) by extension 'colcon_meta'
+[0.342s] Level 1:colcon.colcon_core.package_identification:_identify(examples) by extensions ['ros']
+[0.342s] Level 1:colcon.colcon_core.package_identification:_identify(examples) by extension 'ros'
+[0.342s] Level 1:colcon.colcon_core.package_identification:_identify(examples) by extensions ['cmake', 'python']
+[0.342s] Level 1:colcon.colcon_core.package_identification:_identify(examples) by extension 'cmake'
+[0.343s] Level 1:colcon.colcon_core.package_identification:_identify(examples) by extension 'python'
+[0.343s] Level 1:colcon.colcon_core.package_identification:_identify(examples) by extensions ['python_setup_py']
+[0.343s] Level 1:colcon.colcon_core.package_identification:_identify(examples) by extension 'python_setup_py'
+[0.343s] Level 1:colcon.colcon_core.package_identification:_identify(examples/L10) by extensions ['ignore', 'ignore_ament_install']
+[0.343s] Level 1:colcon.colcon_core.package_identification:_identify(examples/L10) by extension 'ignore'
+[0.343s] Level 1:colcon.colcon_core.package_identification:_identify(examples/L10) by extension 'ignore_ament_install'
+[0.343s] Level 1:colcon.colcon_core.package_identification:_identify(examples/L10) by extensions ['colcon_pkg']
+[0.343s] Level 1:colcon.colcon_core.package_identification:_identify(examples/L10) by extension 'colcon_pkg'
+[0.343s] Level 1:colcon.colcon_core.package_identification:_identify(examples/L10) by extensions ['colcon_meta']
+[0.343s] Level 1:colcon.colcon_core.package_identification:_identify(examples/L10) by extension 'colcon_meta'
+[0.343s] Level 1:colcon.colcon_core.package_identification:_identify(examples/L10) by extensions ['ros']
+[0.343s] Level 1:colcon.colcon_core.package_identification:_identify(examples/L10) by extension 'ros'
+[0.343s] Level 1:colcon.colcon_core.package_identification:_identify(examples/L10) by extensions ['cmake', 'python']
+[0.343s] Level 1:colcon.colcon_core.package_identification:_identify(examples/L10) by extension 'cmake'
+[0.343s] Level 1:colcon.colcon_core.package_identification:_identify(examples/L10) by extension 'python'
+[0.343s] Level 1:colcon.colcon_core.package_identification:_identify(examples/L10) by extensions ['python_setup_py']
+[0.343s] Level 1:colcon.colcon_core.package_identification:_identify(examples/L10) by extension 'python_setup_py'
+[0.343s] Level 1:colcon.colcon_core.package_identification:_identify(examples/L10/gesture) by extensions ['ignore', 'ignore_ament_install']
+[0.343s] Level 1:colcon.colcon_core.package_identification:_identify(examples/L10/gesture) by extension 'ignore'
+[0.343s] Level 1:colcon.colcon_core.package_identification:_identify(examples/L10/gesture) by extension 'ignore_ament_install'
+[0.343s] Level 1:colcon.colcon_core.package_identification:_identify(examples/L10/gesture) by extensions ['colcon_pkg']
+[0.344s] Level 1:colcon.colcon_core.package_identification:_identify(examples/L10/gesture) by extension 'colcon_pkg'
+[0.344s] Level 1:colcon.colcon_core.package_identification:_identify(examples/L10/gesture) by extensions ['colcon_meta']
+[0.344s] Level 1:colcon.colcon_core.package_identification:_identify(examples/L10/gesture) by extension 'colcon_meta'
+[0.344s] Level 1:colcon.colcon_core.package_identification:_identify(examples/L10/gesture) by extensions ['ros']
+[0.344s] Level 1:colcon.colcon_core.package_identification:_identify(examples/L10/gesture) by extension 'ros'
+[0.344s] Level 1:colcon.colcon_core.package_identification:_identify(examples/L10/gesture) by extensions ['cmake', 'python']
+[0.344s] Level 1:colcon.colcon_core.package_identification:_identify(examples/L10/gesture) by extension 'cmake'
+[0.344s] Level 1:colcon.colcon_core.package_identification:_identify(examples/L10/gesture) by extension 'python'
+[0.344s] Level 1:colcon.colcon_core.package_identification:_identify(examples/L10/gesture) by extensions ['python_setup_py']
+[0.344s] Level 1:colcon.colcon_core.package_identification:_identify(examples/L10/gesture) by extension 'python_setup_py'
+[0.344s] Level 1:colcon.colcon_core.package_identification:_identify(examples/L7) by extensions ['ignore', 'ignore_ament_install']
+[0.344s] Level 1:colcon.colcon_core.package_identification:_identify(examples/L7) by extension 'ignore'
+[0.344s] Level 1:colcon.colcon_core.package_identification:_identify(examples/L7) by extension 'ignore_ament_install'
+[0.344s] Level 1:colcon.colcon_core.package_identification:_identify(examples/L7) by extensions ['colcon_pkg']
+[0.344s] Level 1:colcon.colcon_core.package_identification:_identify(examples/L7) by extension 'colcon_pkg'
+[0.344s] Level 1:colcon.colcon_core.package_identification:_identify(examples/L7) by extensions ['colcon_meta']
+[0.344s] Level 1:colcon.colcon_core.package_identification:_identify(examples/L7) by extension 'colcon_meta'
+[0.344s] Level 1:colcon.colcon_core.package_identification:_identify(examples/L7) by extensions ['ros']
+[0.344s] Level 1:colcon.colcon_core.package_identification:_identify(examples/L7) by extension 'ros'
+[0.344s] Level 1:colcon.colcon_core.package_identification:_identify(examples/L7) by extensions ['cmake', 'python']
+[0.344s] Level 1:colcon.colcon_core.package_identification:_identify(examples/L7) by extension 'cmake'
+[0.344s] Level 1:colcon.colcon_core.package_identification:_identify(examples/L7) by extension 'python'
+[0.344s] Level 1:colcon.colcon_core.package_identification:_identify(examples/L7) by extensions ['python_setup_py']
+[0.345s] Level 1:colcon.colcon_core.package_identification:_identify(examples/L7) by extension 'python_setup_py'
+[0.345s] Level 1:colcon.colcon_core.package_identification:_identify(examples/L7/gesture) by extensions ['ignore', 'ignore_ament_install']
+[0.345s] Level 1:colcon.colcon_core.package_identification:_identify(examples/L7/gesture) by extension 'ignore'
+[0.345s] Level 1:colcon.colcon_core.package_identification:_identify(examples/L7/gesture) by extension 'ignore_ament_install'
+[0.345s] Level 1:colcon.colcon_core.package_identification:_identify(examples/L7/gesture) by extensions ['colcon_pkg']
+[0.345s] Level 1:colcon.colcon_core.package_identification:_identify(examples/L7/gesture) by extension 'colcon_pkg'
+[0.345s] Level 1:colcon.colcon_core.package_identification:_identify(examples/L7/gesture) by extensions ['colcon_meta']
+[0.345s] Level 1:colcon.colcon_core.package_identification:_identify(examples/L7/gesture) by extension 'colcon_meta'
+[0.345s] Level 1:colcon.colcon_core.package_identification:_identify(examples/L7/gesture) by extensions ['ros']
+[0.345s] Level 1:colcon.colcon_core.package_identification:_identify(examples/L7/gesture) by extension 'ros'
+[0.345s] Level 1:colcon.colcon_core.package_identification:_identify(examples/L7/gesture) by extensions ['cmake', 'python']
+[0.345s] Level 1:colcon.colcon_core.package_identification:_identify(examples/L7/gesture) by extension 'cmake'
+[0.345s] Level 1:colcon.colcon_core.package_identification:_identify(examples/L7/gesture) by extension 'python'
+[0.345s] Level 1:colcon.colcon_core.package_identification:_identify(examples/L7/gesture) by extensions ['python_setup_py']
+[0.345s] Level 1:colcon.colcon_core.package_identification:_identify(examples/L7/gesture) by extension 'python_setup_py'
+[0.345s] Level 1:colcon.colcon_core.package_identification:_identify(examples/setting_info) by extensions ['ignore', 'ignore_ament_install']
+[0.345s] Level 1:colcon.colcon_core.package_identification:_identify(examples/setting_info) by extension 'ignore'
+[0.345s] Level 1:colcon.colcon_core.package_identification:_identify(examples/setting_info) by extension 'ignore_ament_install'
+[0.345s] Level 1:colcon.colcon_core.package_identification:_identify(examples/setting_info) by extensions ['colcon_pkg']
+[0.345s] Level 1:colcon.colcon_core.package_identification:_identify(examples/setting_info) by extension 'colcon_pkg'
+[0.346s] Level 1:colcon.colcon_core.package_identification:_identify(examples/setting_info) by extensions ['colcon_meta']
+[0.346s] Level 1:colcon.colcon_core.package_identification:_identify(examples/setting_info) by extension 'colcon_meta'
+[0.346s] Level 1:colcon.colcon_core.package_identification:_identify(examples/setting_info) by extensions ['ros']
+[0.346s] Level 1:colcon.colcon_core.package_identification:_identify(examples/setting_info) by extension 'ros'
+[0.348s] DEBUG:colcon.colcon_core.package_identification:Package 'examples/setting_info' with type 'ros.ament_python' and name 'setting_info'
+[0.349s] Level 1:colcon.colcon_core.package_identification:_identify(graphic_display) by extensions ['ignore', 'ignore_ament_install']
+[0.349s] Level 1:colcon.colcon_core.package_identification:_identify(graphic_display) by extension 'ignore'
+[0.349s] Level 1:colcon.colcon_core.package_identification:_identify(graphic_display) by extension 'ignore_ament_install'
+[0.349s] Level 1:colcon.colcon_core.package_identification:_identify(graphic_display) by extensions ['colcon_pkg']
+[0.349s] Level 1:colcon.colcon_core.package_identification:_identify(graphic_display) by extension 'colcon_pkg'
+[0.349s] Level 1:colcon.colcon_core.package_identification:_identify(graphic_display) by extensions ['colcon_meta']
+[0.349s] Level 1:colcon.colcon_core.package_identification:_identify(graphic_display) by extension 'colcon_meta'
+[0.349s] Level 1:colcon.colcon_core.package_identification:_identify(graphic_display) by extensions ['ros']
+[0.349s] Level 1:colcon.colcon_core.package_identification:_identify(graphic_display) by extension 'ros'
+[0.350s] DEBUG:colcon.colcon_core.package_identification:Package 'graphic_display' with type 'ros.ament_python' and name 'graphic_display'
+[0.350s] Level 1:colcon.colcon_core.package_identification:_identify(gui_control) by extensions ['ignore', 'ignore_ament_install']
+[0.350s] Level 1:colcon.colcon_core.package_identification:_identify(gui_control) by extension 'ignore'
+[0.350s] Level 1:colcon.colcon_core.package_identification:_identify(gui_control) by extension 'ignore_ament_install'
+[0.350s] Level 1:colcon.colcon_core.package_identification:_identify(gui_control) by extensions ['colcon_pkg']
+[0.350s] Level 1:colcon.colcon_core.package_identification:_identify(gui_control) by extension 'colcon_pkg'
+[0.350s] Level 1:colcon.colcon_core.package_identification:_identify(gui_control) by extensions ['colcon_meta']
+[0.350s] Level 1:colcon.colcon_core.package_identification:_identify(gui_control) by extension 'colcon_meta'
+[0.350s] Level 1:colcon.colcon_core.package_identification:_identify(gui_control) by extensions ['ros']
+[0.350s] Level 1:colcon.colcon_core.package_identification:_identify(gui_control) by extension 'ros'
+[0.351s] DEBUG:colcon.colcon_core.package_identification:Package 'gui_control' with type 'ros.ament_python' and name 'gui_control'
+[0.351s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.351s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.351s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.351s] Level 1:colcon.colcon_core.package_identification:_identify(linker_hand_ros2_sdk) by extensions ['ignore', 'ignore_ament_install']
+[0.351s] Level 1:colcon.colcon_core.package_identification:_identify(linker_hand_ros2_sdk) by extension 'ignore'
+[0.351s] Level 1:colcon.colcon_core.package_identification:_identify(linker_hand_ros2_sdk) by extension 'ignore_ament_install'
+[0.351s] Level 1:colcon.colcon_core.package_identification:_identify(linker_hand_ros2_sdk) by extensions ['colcon_pkg']
+[0.351s] Level 1:colcon.colcon_core.package_identification:_identify(linker_hand_ros2_sdk) by extension 'colcon_pkg'
+[0.351s] Level 1:colcon.colcon_core.package_identification:_identify(linker_hand_ros2_sdk) by extensions ['colcon_meta']
+[0.351s] Level 1:colcon.colcon_core.package_identification:_identify(linker_hand_ros2_sdk) by extension 'colcon_meta'
+[0.351s] Level 1:colcon.colcon_core.package_identification:_identify(linker_hand_ros2_sdk) by extensions ['ros']
+[0.351s] Level 1:colcon.colcon_core.package_identification:_identify(linker_hand_ros2_sdk) by extension 'ros'
+[0.352s] DEBUG:colcon.colcon_core.package_identification:Package 'linker_hand_ros2_sdk' with type 'ros.ament_python' and name 'linker_hand_ros2_sdk'
+[0.352s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.352s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.352s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.352s] Level 1:colcon.colcon_core.package_identification:_identify(pressure_diagram) by extensions ['ignore', 'ignore_ament_install']
+[0.352s] Level 1:colcon.colcon_core.package_identification:_identify(pressure_diagram) by extension 'ignore'
+[0.353s] Level 1:colcon.colcon_core.package_identification:_identify(pressure_diagram) by extension 'ignore_ament_install'
+[0.353s] Level 1:colcon.colcon_core.package_identification:_identify(pressure_diagram) by extensions ['colcon_pkg']
+[0.353s] Level 1:colcon.colcon_core.package_identification:_identify(pressure_diagram) by extension 'colcon_pkg'
+[0.353s] Level 1:colcon.colcon_core.package_identification:_identify(pressure_diagram) by extensions ['colcon_meta']
+[0.353s] Level 1:colcon.colcon_core.package_identification:_identify(pressure_diagram) by extension 'colcon_meta'
+[0.353s] Level 1:colcon.colcon_core.package_identification:_identify(pressure_diagram) by extensions ['ros']
+[0.353s] Level 1:colcon.colcon_core.package_identification:_identify(pressure_diagram) by extension 'ros'
+[0.353s] DEBUG:colcon.colcon_core.package_identification:Package 'pressure_diagram' with type 'ros.ament_python' and name 'pressure_diagram'
+[0.354s] Level 1:colcon.colcon_core.package_identification:_identify(resource) by extensions ['ignore', 'ignore_ament_install']
+[0.354s] Level 1:colcon.colcon_core.package_identification:_identify(resource) by extension 'ignore'
+[0.354s] Level 1:colcon.colcon_core.package_identification:_identify(resource) by extension 'ignore_ament_install'
+[0.354s] Level 1:colcon.colcon_core.package_identification:_identify(resource) by extensions ['colcon_pkg']
+[0.354s] Level 1:colcon.colcon_core.package_identification:_identify(resource) by extension 'colcon_pkg'
+[0.354s] Level 1:colcon.colcon_core.package_identification:_identify(resource) by extensions ['colcon_meta']
+[0.354s] Level 1:colcon.colcon_core.package_identification:_identify(resource) by extension 'colcon_meta'
+[0.354s] Level 1:colcon.colcon_core.package_identification:_identify(resource) by extensions ['ros']
+[0.354s] Level 1:colcon.colcon_core.package_identification:_identify(resource) by extension 'ros'
+[0.354s] Level 1:colcon.colcon_core.package_identification:_identify(resource) by extensions ['cmake', 'python']
+[0.354s] Level 1:colcon.colcon_core.package_identification:_identify(resource) by extension 'cmake'
+[0.354s] Level 1:colcon.colcon_core.package_identification:_identify(resource) by extension 'python'
+[0.354s] Level 1:colcon.colcon_core.package_identification:_identify(resource) by extensions ['python_setup_py']
+[0.354s] Level 1:colcon.colcon_core.package_identification:_identify(resource) by extension 'python_setup_py'
+[0.354s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.354s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.354s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.354s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.354s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.377s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.377s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.378s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/setting_info' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.378s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/pressure_diagram' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.378s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/gui_control' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.378s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/graphic_display' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.378s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/linker_hand_ros2_sdk' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.379s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 0 installed packages in /home/ps/VLA/cml/linkerhand-ros2-sdk/install
+[0.380s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 274 installed packages in /opt/ros/humble
+[0.382s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.419s] Level 5:colcon.colcon_core.verb:set package 'linker_hand_ros2_sdk' build argument 'cmake_args' from command line to 'None'
+[0.419s] Level 5:colcon.colcon_core.verb:set package 'linker_hand_ros2_sdk' build argument 'cmake_target' from command line to 'None'
+[0.419s] Level 5:colcon.colcon_core.verb:set package 'linker_hand_ros2_sdk' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.419s] Level 5:colcon.colcon_core.verb:set package 'linker_hand_ros2_sdk' build argument 'cmake_clean_cache' from command line to 'False'
+[0.419s] Level 5:colcon.colcon_core.verb:set package 'linker_hand_ros2_sdk' build argument 'cmake_clean_first' from command line to 'False'
+[0.419s] Level 5:colcon.colcon_core.verb:set package 'linker_hand_ros2_sdk' build argument 'cmake_force_configure' from command line to 'False'
+[0.419s] Level 5:colcon.colcon_core.verb:set package 'linker_hand_ros2_sdk' build argument 'ament_cmake_args' from command line to 'None'
+[0.419s] Level 5:colcon.colcon_core.verb:set package 'linker_hand_ros2_sdk' build argument 'catkin_cmake_args' from command line to 'None'
+[0.419s] Level 5:colcon.colcon_core.verb:set package 'linker_hand_ros2_sdk' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.419s] DEBUG:colcon.colcon_core.verb:Building package 'linker_hand_ros2_sdk' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ps/VLA/cml/linkerhand-ros2-sdk/build/linker_hand_ros2_sdk', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/linker_hand_ros2_sdk', 'merge_install': False, 'path': '/home/ps/VLA/cml/linkerhand-ros2-sdk/linker_hand_ros2_sdk', 'symlink_install': True, 'test_result_base': None}
+[0.419s] Level 5:colcon.colcon_core.verb:set package 'pressure_diagram' build argument 'cmake_args' from command line to 'None'
+[0.419s] Level 5:colcon.colcon_core.verb:set package 'pressure_diagram' build argument 'cmake_target' from command line to 'None'
+[0.419s] Level 5:colcon.colcon_core.verb:set package 'pressure_diagram' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.419s] Level 5:colcon.colcon_core.verb:set package 'pressure_diagram' build argument 'cmake_clean_cache' from command line to 'False'
+[0.420s] Level 5:colcon.colcon_core.verb:set package 'pressure_diagram' build argument 'cmake_clean_first' from command line to 'False'
+[0.420s] Level 5:colcon.colcon_core.verb:set package 'pressure_diagram' build argument 'cmake_force_configure' from command line to 'False'
+[0.420s] Level 5:colcon.colcon_core.verb:set package 'pressure_diagram' build argument 'ament_cmake_args' from command line to 'None'
+[0.420s] Level 5:colcon.colcon_core.verb:set package 'pressure_diagram' build argument 'catkin_cmake_args' from command line to 'None'
+[0.420s] Level 5:colcon.colcon_core.verb:set package 'pressure_diagram' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.420s] DEBUG:colcon.colcon_core.verb:Building package 'pressure_diagram' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ps/VLA/cml/linkerhand-ros2-sdk/build/pressure_diagram', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/pressure_diagram', 'merge_install': False, 'path': '/home/ps/VLA/cml/linkerhand-ros2-sdk/pressure_diagram', 'symlink_install': True, 'test_result_base': None}
+[0.420s] Level 5:colcon.colcon_core.verb:set package 'setting_info' build argument 'cmake_args' from command line to 'None'
+[0.420s] Level 5:colcon.colcon_core.verb:set package 'setting_info' build argument 'cmake_target' from command line to 'None'
+[0.420s] Level 5:colcon.colcon_core.verb:set package 'setting_info' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.420s] Level 5:colcon.colcon_core.verb:set package 'setting_info' build argument 'cmake_clean_cache' from command line to 'False'
+[0.420s] Level 5:colcon.colcon_core.verb:set package 'setting_info' build argument 'cmake_clean_first' from command line to 'False'
+[0.420s] Level 5:colcon.colcon_core.verb:set package 'setting_info' build argument 'cmake_force_configure' from command line to 'False'
+[0.420s] Level 5:colcon.colcon_core.verb:set package 'setting_info' build argument 'ament_cmake_args' from command line to 'None'
+[0.420s] Level 5:colcon.colcon_core.verb:set package 'setting_info' build argument 'catkin_cmake_args' from command line to 'None'
+[0.420s] Level 5:colcon.colcon_core.verb:set package 'setting_info' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.420s] DEBUG:colcon.colcon_core.verb:Building package 'setting_info' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ps/VLA/cml/linkerhand-ros2-sdk/build/setting_info', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/setting_info', 'merge_install': False, 'path': '/home/ps/VLA/cml/linkerhand-ros2-sdk/examples/setting_info', 'symlink_install': True, 'test_result_base': None}
+[0.421s] Level 5:colcon.colcon_core.verb:set package 'graphic_display' build argument 'cmake_args' from command line to 'None'
+[0.421s] Level 5:colcon.colcon_core.verb:set package 'graphic_display' build argument 'cmake_target' from command line to 'None'
+[0.421s] Level 5:colcon.colcon_core.verb:set package 'graphic_display' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.421s] Level 5:colcon.colcon_core.verb:set package 'graphic_display' build argument 'cmake_clean_cache' from command line to 'False'
+[0.421s] Level 5:colcon.colcon_core.verb:set package 'graphic_display' build argument 'cmake_clean_first' from command line to 'False'
+[0.421s] Level 5:colcon.colcon_core.verb:set package 'graphic_display' build argument 'cmake_force_configure' from command line to 'False'
+[0.421s] Level 5:colcon.colcon_core.verb:set package 'graphic_display' build argument 'ament_cmake_args' from command line to 'None'
+[0.421s] Level 5:colcon.colcon_core.verb:set package 'graphic_display' build argument 'catkin_cmake_args' from command line to 'None'
+[0.421s] Level 5:colcon.colcon_core.verb:set package 'graphic_display' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.421s] DEBUG:colcon.colcon_core.verb:Building package 'graphic_display' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ps/VLA/cml/linkerhand-ros2-sdk/build/graphic_display', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/graphic_display', 'merge_install': False, 'path': '/home/ps/VLA/cml/linkerhand-ros2-sdk/graphic_display', 'symlink_install': True, 'test_result_base': None}
+[0.421s] Level 5:colcon.colcon_core.verb:set package 'gui_control' build argument 'cmake_args' from command line to 'None'
+[0.421s] Level 5:colcon.colcon_core.verb:set package 'gui_control' build argument 'cmake_target' from command line to 'None'
+[0.421s] Level 5:colcon.colcon_core.verb:set package 'gui_control' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.421s] Level 5:colcon.colcon_core.verb:set package 'gui_control' build argument 'cmake_clean_cache' from command line to 'False'
+[0.421s] Level 5:colcon.colcon_core.verb:set package 'gui_control' build argument 'cmake_clean_first' from command line to 'False'
+[0.421s] Level 5:colcon.colcon_core.verb:set package 'gui_control' build argument 'cmake_force_configure' from command line to 'False'
+[0.421s] Level 5:colcon.colcon_core.verb:set package 'gui_control' build argument 'ament_cmake_args' from command line to 'None'
+[0.421s] Level 5:colcon.colcon_core.verb:set package 'gui_control' build argument 'catkin_cmake_args' from command line to 'None'
+[0.421s] Level 5:colcon.colcon_core.verb:set package 'gui_control' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.421s] DEBUG:colcon.colcon_core.verb:Building package 'gui_control' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ps/VLA/cml/linkerhand-ros2-sdk/build/gui_control', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/gui_control', 'merge_install': False, 'path': '/home/ps/VLA/cml/linkerhand-ros2-sdk/gui_control', 'symlink_install': True, 'test_result_base': None}
+[0.421s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.423s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.423s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/ps/VLA/cml/linkerhand-ros2-sdk/linker_hand_ros2_sdk' with build type 'ament_python'
+[0.423s] Level 1:colcon.colcon_core.shell:create_environment_hook('linker_hand_ros2_sdk', 'ament_prefix_path')
+[0.426s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.426s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/linker_hand_ros2_sdk/share/linker_hand_ros2_sdk/hook/ament_prefix_path.ps1'
+[0.427s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/linker_hand_ros2_sdk/share/linker_hand_ros2_sdk/hook/ament_prefix_path.dsv'
+[0.427s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/linker_hand_ros2_sdk/share/linker_hand_ros2_sdk/hook/ament_prefix_path.sh'
+[0.428s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.428s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.432s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/ps/VLA/cml/linkerhand-ros2-sdk/pressure_diagram' with build type 'ament_python'
+[0.432s] Level 1:colcon.colcon_core.shell:create_environment_hook('pressure_diagram', 'ament_prefix_path')
+[0.432s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/pressure_diagram/share/pressure_diagram/hook/ament_prefix_path.ps1'
+[0.433s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/pressure_diagram/share/pressure_diagram/hook/ament_prefix_path.dsv'
+[0.433s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/pressure_diagram/share/pressure_diagram/hook/ament_prefix_path.sh'
+[0.434s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.434s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.437s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/ps/VLA/cml/linkerhand-ros2-sdk/examples/setting_info' with build type 'ament_python'
+[0.438s] Level 1:colcon.colcon_core.shell:create_environment_hook('setting_info', 'ament_prefix_path')
+[0.438s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/setting_info/share/setting_info/hook/ament_prefix_path.ps1'
+[0.439s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/setting_info/share/setting_info/hook/ament_prefix_path.dsv'
+[0.439s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/setting_info/share/setting_info/hook/ament_prefix_path.sh'
+[0.439s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.440s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.754s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/ps/VLA/cml/linkerhand-ros2-sdk/linker_hand_ros2_sdk'
+[0.755s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.755s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.073s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/ps/VLA/cml/linkerhand-ros2-sdk/pressure_diagram'
+[1.074s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.074s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.390s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/ps/VLA/cml/linkerhand-ros2-sdk/examples/setting_info'
+[1.390s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.391s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.809s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ps/VLA/cml/linkerhand-ros2-sdk/build/setting_info': CONDA_PROMPT_MODIFIER=(linkerhand) PYTHONPATH=/home/ps/VLA/cml/linkerhand-ros2-sdk/build/setting_info/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ps/VLA/cml/linkerhand-ros2-sdk/install/setting_info/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ps/VLA/cml/linkerhand-ros2-sdk/build/setting_info/build --no-deps symlink_data
+[1.815s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ps/VLA/cml/linkerhand-ros2-sdk/build/linker_hand_ros2_sdk': CONDA_PROMPT_MODIFIER=(linkerhand) PYTHONPATH=/home/ps/VLA/cml/linkerhand-ros2-sdk/build/linker_hand_ros2_sdk/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ps/VLA/cml/linkerhand-ros2-sdk/install/linker_hand_ros2_sdk/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ps/VLA/cml/linkerhand-ros2-sdk/build/linker_hand_ros2_sdk/build --no-deps symlink_data
+[1.825s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ps/VLA/cml/linkerhand-ros2-sdk/build/pressure_diagram': CONDA_PROMPT_MODIFIER=(linkerhand) PYTHONPATH=/home/ps/VLA/cml/linkerhand-ros2-sdk/build/pressure_diagram/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ps/VLA/cml/linkerhand-ros2-sdk/install/pressure_diagram/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ps/VLA/cml/linkerhand-ros2-sdk/build/pressure_diagram/build --no-deps symlink_data
+[2.341s] Level 1:colcon.colcon_core.shell:create_environment_hook('setting_info', 'pythonpath_develop')
+[2.342s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ps/VLA/cml/linkerhand-ros2-sdk/build/setting_info/share/setting_info/hook/pythonpath_develop.ps1'
+[2.343s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ps/VLA/cml/linkerhand-ros2-sdk/build/setting_info' returned '0': CONDA_PROMPT_MODIFIER=(linkerhand) PYTHONPATH=/home/ps/VLA/cml/linkerhand-ros2-sdk/build/setting_info/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ps/VLA/cml/linkerhand-ros2-sdk/install/setting_info/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ps/VLA/cml/linkerhand-ros2-sdk/build/setting_info/build --no-deps symlink_data
+[2.345s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ps/VLA/cml/linkerhand-ros2-sdk/build/setting_info/share/setting_info/hook/pythonpath_develop.dsv'
+[2.346s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ps/VLA/cml/linkerhand-ros2-sdk/build/setting_info/share/setting_info/hook/pythonpath_develop.sh'
+[2.353s] Level 1:colcon.colcon_core.environment:checking '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/setting_info' for CMake module files
+[2.354s] Level 1:colcon.colcon_core.environment:checking '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/setting_info' for CMake config files
+[2.355s] Level 1:colcon.colcon_core.environment:checking '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/setting_info/lib'
+[2.356s] Level 1:colcon.colcon_core.environment:checking '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/setting_info/bin'
+[2.356s] Level 1:colcon.colcon_core.environment:checking '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/setting_info/lib/pkgconfig/setting_info.pc'
+[2.357s] Level 1:colcon.colcon_core.environment:checking '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/setting_info/lib/python3.10/site-packages'
+[2.357s] Level 1:colcon.colcon_core.shell:create_environment_hook('setting_info', 'pythonpath')
+[2.358s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/setting_info/share/setting_info/hook/pythonpath.ps1'
+[2.359s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/setting_info/share/setting_info/hook/pythonpath.dsv'
+[2.359s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/setting_info/share/setting_info/hook/pythonpath.sh'
+[2.361s] Level 1:colcon.colcon_core.environment:checking '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/setting_info/bin'
+[2.361s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(setting_info)
+[2.362s] INFO:colcon.colcon_core.shell:Creating package script '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/setting_info/share/setting_info/package.ps1'
+[2.365s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/setting_info/share/setting_info/package.dsv'
+[2.366s] INFO:colcon.colcon_core.shell:Creating package script '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/setting_info/share/setting_info/package.sh'
+[2.368s] INFO:colcon.colcon_core.shell:Creating package script '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/setting_info/share/setting_info/package.bash'
+[2.369s] INFO:colcon.colcon_core.shell:Creating package script '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/setting_info/share/setting_info/package.zsh'
+[2.370s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ps/VLA/cml/linkerhand-ros2-sdk/install/setting_info/share/colcon-core/packages/setting_info)
+[2.373s] Level 1:colcon.colcon_core.shell:create_environment_hook('linker_hand_ros2_sdk', 'pythonpath_develop')
+[2.375s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ps/VLA/cml/linkerhand-ros2-sdk/build/linker_hand_ros2_sdk/share/linker_hand_ros2_sdk/hook/pythonpath_develop.ps1'
+[2.376s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ps/VLA/cml/linkerhand-ros2-sdk/build/linker_hand_ros2_sdk' returned '0': CONDA_PROMPT_MODIFIER=(linkerhand) PYTHONPATH=/home/ps/VLA/cml/linkerhand-ros2-sdk/build/linker_hand_ros2_sdk/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ps/VLA/cml/linkerhand-ros2-sdk/install/linker_hand_ros2_sdk/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ps/VLA/cml/linkerhand-ros2-sdk/build/linker_hand_ros2_sdk/build --no-deps symlink_data
+[2.377s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ps/VLA/cml/linkerhand-ros2-sdk/build/linker_hand_ros2_sdk/share/linker_hand_ros2_sdk/hook/pythonpath_develop.dsv'
+[2.377s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ps/VLA/cml/linkerhand-ros2-sdk/build/linker_hand_ros2_sdk/share/linker_hand_ros2_sdk/hook/pythonpath_develop.sh'
+[2.378s] Level 1:colcon.colcon_core.environment:checking '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/linker_hand_ros2_sdk' for CMake module files
+[2.379s] Level 1:colcon.colcon_core.environment:checking '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/linker_hand_ros2_sdk' for CMake config files
+[2.379s] Level 1:colcon.colcon_core.environment:checking '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/linker_hand_ros2_sdk/lib'
+[2.379s] Level 1:colcon.colcon_core.environment:checking '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/linker_hand_ros2_sdk/bin'
+[2.380s] Level 1:colcon.colcon_core.environment:checking '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/linker_hand_ros2_sdk/lib/pkgconfig/linker_hand_ros2_sdk.pc'
+[2.380s] Level 1:colcon.colcon_core.environment:checking '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/linker_hand_ros2_sdk/lib/python3.10/site-packages'
+[2.380s] Level 1:colcon.colcon_core.shell:create_environment_hook('linker_hand_ros2_sdk', 'pythonpath')
+[2.380s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/linker_hand_ros2_sdk/share/linker_hand_ros2_sdk/hook/pythonpath.ps1'
+[2.381s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/linker_hand_ros2_sdk/share/linker_hand_ros2_sdk/hook/pythonpath.dsv'
+[2.381s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/linker_hand_ros2_sdk/share/linker_hand_ros2_sdk/hook/pythonpath.sh'
+[2.382s] Level 1:colcon.colcon_core.environment:checking '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/linker_hand_ros2_sdk/bin'
+[2.382s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(linker_hand_ros2_sdk)
+[2.383s] INFO:colcon.colcon_core.shell:Creating package script '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/linker_hand_ros2_sdk/share/linker_hand_ros2_sdk/package.ps1'
+[2.384s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/linker_hand_ros2_sdk/share/linker_hand_ros2_sdk/package.dsv'
+[2.384s] INFO:colcon.colcon_core.shell:Creating package script '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/linker_hand_ros2_sdk/share/linker_hand_ros2_sdk/package.sh'
+[2.385s] INFO:colcon.colcon_core.shell:Creating package script '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/linker_hand_ros2_sdk/share/linker_hand_ros2_sdk/package.bash'
+[2.386s] INFO:colcon.colcon_core.shell:Creating package script '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/linker_hand_ros2_sdk/share/linker_hand_ros2_sdk/package.zsh'
+[2.386s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ps/VLA/cml/linkerhand-ros2-sdk/install/linker_hand_ros2_sdk/share/colcon-core/packages/linker_hand_ros2_sdk)
+[2.387s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/ps/VLA/cml/linkerhand-ros2-sdk/graphic_display' with build type 'ament_python'
+[2.387s] Level 1:colcon.colcon_core.shell:create_environment_hook('graphic_display', 'ament_prefix_path')
+[2.387s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/graphic_display/share/graphic_display/hook/ament_prefix_path.ps1'
+[2.388s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/graphic_display/share/graphic_display/hook/ament_prefix_path.dsv'
+[2.389s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/graphic_display/share/graphic_display/hook/ament_prefix_path.sh'
+[2.390s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.390s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.393s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/ps/VLA/cml/linkerhand-ros2-sdk/gui_control' with build type 'ament_python'
+[2.394s] Level 1:colcon.colcon_core.shell:create_environment_hook('gui_control', 'ament_prefix_path')
+[2.394s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/gui_control/share/gui_control/hook/ament_prefix_path.ps1'
+[2.395s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/gui_control/share/gui_control/hook/ament_prefix_path.dsv'
+[2.395s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/gui_control/share/gui_control/hook/ament_prefix_path.sh'
+[2.396s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.396s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.400s] Level 1:colcon.colcon_core.shell:create_environment_hook('pressure_diagram', 'pythonpath_develop')
+[2.400s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ps/VLA/cml/linkerhand-ros2-sdk/build/pressure_diagram/share/pressure_diagram/hook/pythonpath_develop.ps1'
+[2.401s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ps/VLA/cml/linkerhand-ros2-sdk/build/pressure_diagram' returned '0': CONDA_PROMPT_MODIFIER=(linkerhand) PYTHONPATH=/home/ps/VLA/cml/linkerhand-ros2-sdk/build/pressure_diagram/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ps/VLA/cml/linkerhand-ros2-sdk/install/pressure_diagram/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ps/VLA/cml/linkerhand-ros2-sdk/build/pressure_diagram/build --no-deps symlink_data
+[2.402s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ps/VLA/cml/linkerhand-ros2-sdk/build/pressure_diagram/share/pressure_diagram/hook/pythonpath_develop.dsv'
+[2.402s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ps/VLA/cml/linkerhand-ros2-sdk/build/pressure_diagram/share/pressure_diagram/hook/pythonpath_develop.sh'
+[2.403s] Level 1:colcon.colcon_core.environment:checking '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/pressure_diagram' for CMake module files
+[2.403s] Level 1:colcon.colcon_core.environment:checking '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/pressure_diagram' for CMake config files
+[2.403s] Level 1:colcon.colcon_core.environment:checking '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/pressure_diagram/lib'
+[2.404s] Level 1:colcon.colcon_core.environment:checking '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/pressure_diagram/bin'
+[2.404s] Level 1:colcon.colcon_core.environment:checking '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/pressure_diagram/lib/pkgconfig/pressure_diagram.pc'
+[2.404s] Level 1:colcon.colcon_core.environment:checking '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/pressure_diagram/lib/python3.10/site-packages'
+[2.404s] Level 1:colcon.colcon_core.shell:create_environment_hook('pressure_diagram', 'pythonpath')
+[2.404s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/pressure_diagram/share/pressure_diagram/hook/pythonpath.ps1'
+[2.405s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/pressure_diagram/share/pressure_diagram/hook/pythonpath.dsv'
+[2.405s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/pressure_diagram/share/pressure_diagram/hook/pythonpath.sh'
+[2.406s] Level 1:colcon.colcon_core.environment:checking '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/pressure_diagram/bin'
+[2.406s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(pressure_diagram)
+[2.406s] INFO:colcon.colcon_core.shell:Creating package script '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/pressure_diagram/share/pressure_diagram/package.ps1'
+[2.407s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/pressure_diagram/share/pressure_diagram/package.dsv'
+[2.407s] INFO:colcon.colcon_core.shell:Creating package script '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/pressure_diagram/share/pressure_diagram/package.sh'
+[2.408s] INFO:colcon.colcon_core.shell:Creating package script '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/pressure_diagram/share/pressure_diagram/package.bash'
+[2.408s] INFO:colcon.colcon_core.shell:Creating package script '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/pressure_diagram/share/pressure_diagram/package.zsh'
+[2.408s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ps/VLA/cml/linkerhand-ros2-sdk/install/pressure_diagram/share/colcon-core/packages/pressure_diagram)
+[2.724s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/ps/VLA/cml/linkerhand-ros2-sdk/graphic_display'
+[2.725s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.725s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[3.045s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/ps/VLA/cml/linkerhand-ros2-sdk/gui_control'
+[3.046s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[3.046s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[3.469s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ps/VLA/cml/linkerhand-ros2-sdk/build/graphic_display': AMENT_PREFIX_PATH=/home/ps/VLA/cml/linkerhand-ros2-sdk/install/linker_hand_ros2_sdk:/home/ps/VLA/cml/linkerhand-ros2-sdk/install/setting_info:/home/ps/VLA/cml/linkerhand-ros2-sdk/install/pressure_diagram:/home/ps/VLA/cml/linkerhand-ros2-sdk/install/gui_control:/home/ps/VLA/cml/linkerhand-ros2-sdk/install/graphic_display:/opt/ros/humble CONDA_PROMPT_MODIFIER=(linkerhand) PYTHONPATH=/home/ps/VLA/cml/linkerhand-ros2-sdk/build/graphic_display/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ps/VLA/cml/linkerhand-ros2-sdk/install/graphic_display/lib/python3.10/site-packages:/home/ps/VLA/cml/linkerhand-ros2-sdk/build/linker_hand_ros2_sdk:/home/ps/VLA/cml/linkerhand-ros2-sdk/install/linker_hand_ros2_sdk/lib/python3.10/site-packages:/home/ps/VLA/cml/linkerhand-ros2-sdk/build/setting_info:/home/ps/VLA/cml/linkerhand-ros2-sdk/install/setting_info/lib/python3.10/site-packages:/home/ps/VLA/cml/linkerhand-ros2-sdk/build/pressure_diagram:/home/ps/VLA/cml/linkerhand-ros2-sdk/install/pressure_diagram/lib/python3.10/site-packages:/home/ps/VLA/cml/linkerhand-ros2-sdk/build/gui_control:/home/ps/VLA/cml/linkerhand-ros2-sdk/install/gui_control/lib/python3.10/site-packages:/home/ps/VLA/cml/linkerhand-ros2-sdk/build/graphic_display:/home/ps/VLA/cml/linkerhand-ros2-sdk/install/graphic_display/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages:/home/ps/VLA/cml/pyorbbecsdk/build /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ps/VLA/cml/linkerhand-ros2-sdk/build/graphic_display/build --no-deps symlink_data
+[3.478s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ps/VLA/cml/linkerhand-ros2-sdk/build/gui_control': AMENT_PREFIX_PATH=/home/ps/VLA/cml/linkerhand-ros2-sdk/install/linker_hand_ros2_sdk:/home/ps/VLA/cml/linkerhand-ros2-sdk/install/setting_info:/home/ps/VLA/cml/linkerhand-ros2-sdk/install/pressure_diagram:/home/ps/VLA/cml/linkerhand-ros2-sdk/install/gui_control:/home/ps/VLA/cml/linkerhand-ros2-sdk/install/graphic_display:/opt/ros/humble CONDA_PROMPT_MODIFIER=(linkerhand) PYTHONPATH=/home/ps/VLA/cml/linkerhand-ros2-sdk/build/gui_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ps/VLA/cml/linkerhand-ros2-sdk/install/gui_control/lib/python3.10/site-packages:/home/ps/VLA/cml/linkerhand-ros2-sdk/build/linker_hand_ros2_sdk:/home/ps/VLA/cml/linkerhand-ros2-sdk/install/linker_hand_ros2_sdk/lib/python3.10/site-packages:/home/ps/VLA/cml/linkerhand-ros2-sdk/build/setting_info:/home/ps/VLA/cml/linkerhand-ros2-sdk/install/setting_info/lib/python3.10/site-packages:/home/ps/VLA/cml/linkerhand-ros2-sdk/build/pressure_diagram:/home/ps/VLA/cml/linkerhand-ros2-sdk/install/pressure_diagram/lib/python3.10/site-packages:/home/ps/VLA/cml/linkerhand-ros2-sdk/build/gui_control:/home/ps/VLA/cml/linkerhand-ros2-sdk/install/gui_control/lib/python3.10/site-packages:/home/ps/VLA/cml/linkerhand-ros2-sdk/build/graphic_display:/home/ps/VLA/cml/linkerhand-ros2-sdk/install/graphic_display/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages:/home/ps/VLA/cml/pyorbbecsdk/build /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ps/VLA/cml/linkerhand-ros2-sdk/build/gui_control/build --no-deps symlink_data
+[4.002s] Level 1:colcon.colcon_core.shell:create_environment_hook('graphic_display', 'pythonpath_develop')
+[4.003s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ps/VLA/cml/linkerhand-ros2-sdk/build/graphic_display/share/graphic_display/hook/pythonpath_develop.ps1'
+[4.005s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ps/VLA/cml/linkerhand-ros2-sdk/build/graphic_display' returned '0': AMENT_PREFIX_PATH=/home/ps/VLA/cml/linkerhand-ros2-sdk/install/linker_hand_ros2_sdk:/home/ps/VLA/cml/linkerhand-ros2-sdk/install/setting_info:/home/ps/VLA/cml/linkerhand-ros2-sdk/install/pressure_diagram:/home/ps/VLA/cml/linkerhand-ros2-sdk/install/gui_control:/home/ps/VLA/cml/linkerhand-ros2-sdk/install/graphic_display:/opt/ros/humble CONDA_PROMPT_MODIFIER=(linkerhand) PYTHONPATH=/home/ps/VLA/cml/linkerhand-ros2-sdk/build/graphic_display/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ps/VLA/cml/linkerhand-ros2-sdk/install/graphic_display/lib/python3.10/site-packages:/home/ps/VLA/cml/linkerhand-ros2-sdk/build/linker_hand_ros2_sdk:/home/ps/VLA/cml/linkerhand-ros2-sdk/install/linker_hand_ros2_sdk/lib/python3.10/site-packages:/home/ps/VLA/cml/linkerhand-ros2-sdk/build/setting_info:/home/ps/VLA/cml/linkerhand-ros2-sdk/install/setting_info/lib/python3.10/site-packages:/home/ps/VLA/cml/linkerhand-ros2-sdk/build/pressure_diagram:/home/ps/VLA/cml/linkerhand-ros2-sdk/install/pressure_diagram/lib/python3.10/site-packages:/home/ps/VLA/cml/linkerhand-ros2-sdk/build/gui_control:/home/ps/VLA/cml/linkerhand-ros2-sdk/install/gui_control/lib/python3.10/site-packages:/home/ps/VLA/cml/linkerhand-ros2-sdk/build/graphic_display:/home/ps/VLA/cml/linkerhand-ros2-sdk/install/graphic_display/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages:/home/ps/VLA/cml/pyorbbecsdk/build /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ps/VLA/cml/linkerhand-ros2-sdk/build/graphic_display/build --no-deps symlink_data
+[4.006s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ps/VLA/cml/linkerhand-ros2-sdk/build/graphic_display/share/graphic_display/hook/pythonpath_develop.dsv'
+[4.007s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ps/VLA/cml/linkerhand-ros2-sdk/build/graphic_display/share/graphic_display/hook/pythonpath_develop.sh'
+[4.009s] Level 1:colcon.colcon_core.environment:checking '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/graphic_display' for CMake module files
+[4.010s] Level 1:colcon.colcon_core.environment:checking '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/graphic_display' for CMake config files
+[4.011s] Level 1:colcon.colcon_core.environment:checking '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/graphic_display/lib'
+[4.011s] Level 1:colcon.colcon_core.environment:checking '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/graphic_display/bin'
+[4.012s] Level 1:colcon.colcon_core.environment:checking '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/graphic_display/lib/pkgconfig/graphic_display.pc'
+[4.012s] Level 1:colcon.colcon_core.environment:checking '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/graphic_display/lib/python3.10/site-packages'
+[4.013s] Level 1:colcon.colcon_core.shell:create_environment_hook('graphic_display', 'pythonpath')
+[4.013s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/graphic_display/share/graphic_display/hook/pythonpath.ps1'
+[4.015s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/graphic_display/share/graphic_display/hook/pythonpath.dsv'
+[4.016s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/graphic_display/share/graphic_display/hook/pythonpath.sh'
+[4.018s] Level 1:colcon.colcon_core.environment:checking '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/graphic_display/bin'
+[4.018s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(graphic_display)
+[4.019s] INFO:colcon.colcon_core.shell:Creating package script '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/graphic_display/share/graphic_display/package.ps1'
+[4.020s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/graphic_display/share/graphic_display/package.dsv'
+[4.021s] INFO:colcon.colcon_core.shell:Creating package script '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/graphic_display/share/graphic_display/package.sh'
+[4.022s] INFO:colcon.colcon_core.shell:Creating package script '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/graphic_display/share/graphic_display/package.bash'
+[4.023s] INFO:colcon.colcon_core.shell:Creating package script '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/graphic_display/share/graphic_display/package.zsh'
+[4.023s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ps/VLA/cml/linkerhand-ros2-sdk/install/graphic_display/share/colcon-core/packages/graphic_display)
+[4.025s] Level 1:colcon.colcon_core.shell:create_environment_hook('gui_control', 'pythonpath_develop')
+[4.026s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ps/VLA/cml/linkerhand-ros2-sdk/build/gui_control/share/gui_control/hook/pythonpath_develop.ps1'
+[4.028s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ps/VLA/cml/linkerhand-ros2-sdk/build/gui_control/share/gui_control/hook/pythonpath_develop.dsv'
+[4.029s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ps/VLA/cml/linkerhand-ros2-sdk/build/gui_control' returned '0': AMENT_PREFIX_PATH=/home/ps/VLA/cml/linkerhand-ros2-sdk/install/linker_hand_ros2_sdk:/home/ps/VLA/cml/linkerhand-ros2-sdk/install/setting_info:/home/ps/VLA/cml/linkerhand-ros2-sdk/install/pressure_diagram:/home/ps/VLA/cml/linkerhand-ros2-sdk/install/gui_control:/home/ps/VLA/cml/linkerhand-ros2-sdk/install/graphic_display:/opt/ros/humble CONDA_PROMPT_MODIFIER=(linkerhand) PYTHONPATH=/home/ps/VLA/cml/linkerhand-ros2-sdk/build/gui_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ps/VLA/cml/linkerhand-ros2-sdk/install/gui_control/lib/python3.10/site-packages:/home/ps/VLA/cml/linkerhand-ros2-sdk/build/linker_hand_ros2_sdk:/home/ps/VLA/cml/linkerhand-ros2-sdk/install/linker_hand_ros2_sdk/lib/python3.10/site-packages:/home/ps/VLA/cml/linkerhand-ros2-sdk/build/setting_info:/home/ps/VLA/cml/linkerhand-ros2-sdk/install/setting_info/lib/python3.10/site-packages:/home/ps/VLA/cml/linkerhand-ros2-sdk/build/pressure_diagram:/home/ps/VLA/cml/linkerhand-ros2-sdk/install/pressure_diagram/lib/python3.10/site-packages:/home/ps/VLA/cml/linkerhand-ros2-sdk/build/gui_control:/home/ps/VLA/cml/linkerhand-ros2-sdk/install/gui_control/lib/python3.10/site-packages:/home/ps/VLA/cml/linkerhand-ros2-sdk/build/graphic_display:/home/ps/VLA/cml/linkerhand-ros2-sdk/install/graphic_display/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages:/home/ps/VLA/cml/pyorbbecsdk/build /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ps/VLA/cml/linkerhand-ros2-sdk/build/gui_control/build --no-deps symlink_data
+[4.030s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ps/VLA/cml/linkerhand-ros2-sdk/build/gui_control/share/gui_control/hook/pythonpath_develop.sh'
+[4.031s] Level 1:colcon.colcon_core.environment:checking '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/gui_control' for CMake module files
+[4.032s] Level 1:colcon.colcon_core.environment:checking '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/gui_control' for CMake config files
+[4.032s] Level 1:colcon.colcon_core.environment:checking '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/gui_control/lib'
+[4.032s] Level 1:colcon.colcon_core.environment:checking '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/gui_control/bin'
+[4.033s] Level 1:colcon.colcon_core.environment:checking '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/gui_control/lib/pkgconfig/gui_control.pc'
+[4.033s] Level 1:colcon.colcon_core.environment:checking '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/gui_control/lib/python3.10/site-packages'
+[4.033s] Level 1:colcon.colcon_core.shell:create_environment_hook('gui_control', 'pythonpath')
+[4.033s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/gui_control/share/gui_control/hook/pythonpath.ps1'
+[4.034s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/gui_control/share/gui_control/hook/pythonpath.dsv'
+[4.035s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/gui_control/share/gui_control/hook/pythonpath.sh'
+[4.036s] Level 1:colcon.colcon_core.environment:checking '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/gui_control/bin'
+[4.036s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(gui_control)
+[4.037s] INFO:colcon.colcon_core.shell:Creating package script '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/gui_control/share/gui_control/package.ps1'
+[4.038s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/gui_control/share/gui_control/package.dsv'
+[4.039s] INFO:colcon.colcon_core.shell:Creating package script '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/gui_control/share/gui_control/package.sh'
+[4.039s] INFO:colcon.colcon_core.shell:Creating package script '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/gui_control/share/gui_control/package.bash'
+[4.040s] INFO:colcon.colcon_core.shell:Creating package script '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/gui_control/share/gui_control/package.zsh'
+[4.041s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ps/VLA/cml/linkerhand-ros2-sdk/install/gui_control/share/colcon-core/packages/gui_control)
+[4.042s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[4.042s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[4.042s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[4.042s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[4.044s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[4.044s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/local_setup.ps1'
+[4.045s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/_local_setup_util_ps1.py'
+[4.047s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/setup.ps1'
+[4.049s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/local_setup.sh'
+[4.049s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/_local_setup_util_sh.py'
+[4.050s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/setup.sh'
+[4.051s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/local_setup.bash'
+[4.052s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/setup.bash'
+[4.053s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/local_setup.zsh'
+[4.054s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ps/VLA/cml/linkerhand-ros2-sdk/install/setup.zsh'

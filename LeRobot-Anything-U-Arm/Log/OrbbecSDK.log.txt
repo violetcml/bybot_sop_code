@@ -1,0 +1,1727 @@
+[05/27 16:57:02.431045][info][3784364][LinuxUsbPal.cpp:334] Create PollingDeviceWatcher!
+[05/27 16:57:02.431100][info][3784364][DeviceManager.cpp:25] Current found device(s): (3)
+[05/27 16:57:02.431107][info][3784364][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L3600003L, Connection: USB3.2
+[05/27 16:57:02.431110][info][3784364][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3, Connection: USB3.2
+[05/27 16:57:02.431113][info][3784364][DeviceManager.cpp:34] 	- Name: Gemini 336, PID: 0x0803, SN/ID: CP91363000F3, Connection: USB3.2
+[05/27 16:57:02.431118][info][3784364][DeviceManager.cpp:405] Enable net device enumeration: true
+[05/27 16:57:03.442920][info][3784364][DeviceManager.cpp:25] Current device(s) list: (3)
+[05/27 16:57:03.442946][info][3784364][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L3600003L, Connection: USB3.2
+[05/27 16:57:03.442949][info][3784364][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3, Connection: USB3.2
+[05/27 16:57:03.442952][info][3784364][DeviceManager.cpp:34] 	- Name: Gemini 336, PID: 0x0803, SN/ID: CP91363000F3, Connection: USB3.2
+[05/27 16:57:03.447001][info][3784370][G305Device.cpp:723] UVCAutoRebootOnFault=true for device: Gemini 305
+[05/27 16:57:03.455026][info][3784370][DeviceBase.cpp:665] key: AppSlot,value:1
+[05/27 16:57:03.455038][info][3784370][DeviceBase.cpp:665] key: HwType,value:S1
+[05/27 16:57:03.455043][info][3784370][DeviceBase.cpp:665] key: HwVer,value:V1.3
+[05/27 16:57:03.455046][info][3784370][DeviceBase.cpp:665] key: IspFwVer,value:20260401
+[05/27 16:57:03.455050][info][3784370][DeviceBase.cpp:665] key: IspNeedVer,value:20250920
+[05/27 16:57:03.455054][info][3784370][DeviceBase.cpp:665] key: PresetVer,value:0.0.9
+[05/27 16:57:03.670080][info][3784370][DeviceManager.cpp:199] Device created successfully! Name: Gemini 305, PID: 0x0840, SN/ID: CV2L3600003L FW: 1.0.52
+[05/27 16:57:03.675572][info][3784364][G305Device.cpp:723] UVCAutoRebootOnFault=true for device: Gemini 305
+[05/27 16:57:03.684213][info][3784364][DeviceBase.cpp:665] key: AppSlot,value:1
+[05/27 16:57:03.684225][info][3784364][DeviceBase.cpp:665] key: HwType,value:S1
+[05/27 16:57:03.684229][info][3784364][DeviceBase.cpp:665] key: HwVer,value:V1.3
+[05/27 16:57:03.684231][info][3784364][DeviceBase.cpp:665] key: IspFwVer,value:20260401
+[05/27 16:57:03.684234][info][3784364][DeviceBase.cpp:665] key: IspNeedVer,value:20250920
+[05/27 16:57:03.684237][info][3784364][DeviceBase.cpp:665] key: PresetVer,value:0.0.9
+[05/27 16:57:03.901629][info][3784364][DeviceManager.cpp:199] Device created successfully! Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3 FW: 1.0.52
+[05/27 16:57:03.902213][info][3784370][Pipeline.cpp:54] [CV2L3600003L] Pipeline created with device: {name: Gemini 305, sn: CV2L3600003L}, @0x70BB14021810
+[05/27 16:57:03.906017][info][3784364][G330Device.cpp:566] UVCAutoRebootOnFault=true for device: Gemini 336
+[05/27 16:57:03.909617][info][3784364][DeviceBase.cpp:665] key: AppSlot,value:2
+[05/27 16:57:03.909629][info][3784364][DeviceBase.cpp:665] key: HwType,value:R1
+[05/27 16:57:03.909634][info][3784364][DeviceBase.cpp:665] key: HwVer,value:V1.1
+[05/27 16:57:03.909638][info][3784364][DeviceBase.cpp:665] key: IspFwVer,value:20241125
+[05/27 16:57:03.909642][info][3784364][DeviceBase.cpp:665] key: IspNeedVer,value:20241125
+[05/27 16:57:03.909645][info][3784364][DeviceBase.cpp:665] key: PresetVer,value:1.1.9
+[05/27 16:57:04.097994][info][3784364][DeviceManager.cpp:199] Device created successfully! Name: Gemini 336, PID: 0x0803, SN/ID: CP91363000F3 FW: 1.4.60
+[05/27 16:57:04.105706][info][3784364][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/27 16:57:04.105716][info][3784364][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/27 16:57:04.112770][info][3784364][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/27 16:57:04.112777][info][3784364][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/27 16:57:04.113194][info][3784364][Pipeline.cpp:54] [CP91363000F3] Pipeline created with device: {name: Gemini 336, sn: CP91363000F3}, @0x70BB28149CE0
+[05/27 16:57:05.282289][info][3784364][Pipeline.cpp:228] [CP91363000F3] Check and set config done!
+[05/27 16:57:05.283269][info][3784364][Pipeline.cpp:266] [CP91363000F3] Try to start streams!
+[05/27 16:57:05.283297][info][3784364][VideoSensor.cpp:58] [CP91363000F3] Try to start stream: {type: Color, format: RGB, width: 640, height: 480, fps: 30}
+[05/27 16:57:05.283316][info][3784364][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STOPPED to STARTING@Color
+[05/27 16:57:05.283325][info][3784364][VideoSensor.cpp:127] [CP91363000F3] Start backend stream: {type: Color, format: YUYV, width: 640, height: 480, fps: 30}
+[05/27 16:57:05.286656][info][3784364][VideoSensor.cpp:58] [CP91363000F3] Try to start stream: {type: Depth, format: Y16, width: 640, height: 480, fps: 30}
+[05/27 16:57:05.286679][info][3784364][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STOPPED to STARTING@Depth
+[05/27 16:57:05.286688][info][3784364][VideoSensor.cpp:127] [CP91363000F3] Start backend stream: {type: Depth, format: Z16, width: 640, height: 480, fps: 30}
+[05/27 16:57:05.302009][info][3784364][Pipeline.cpp:293] [CP91363000F3] Start streams done!
+[05/27 16:57:05.302016][info][3784364][Pipeline.cpp:250] [CP91363000F3] Pipeline start done!
+[05/27 16:57:05.387230][info][3784370][Pipeline.cpp:228] [CV2L3600003L] Check and set config done!
+[05/27 16:57:05.389375][info][3784370][Pipeline.cpp:266] [CV2L3600003L] Try to start streams!
+[05/27 16:57:05.389389][info][3784370][VideoSensor.cpp:58] [CV2L3600003L] Try to start stream: {type: Color, format: RGB, width: 640, height: 480, fps: 30}
+[05/27 16:57:05.389400][info][3784370][SensorBase.cpp:210] [CV2L3600003L] Stream state changed from STOPPED to STARTING@Color
+[05/27 16:57:05.389405][info][3784370][VideoSensor.cpp:127] [CV2L3600003L] Start backend stream: {type: Color, format: YUYV, width: 640, height: 480, fps: 30}
+[05/27 16:57:05.393811][info][3784370][VideoSensor.cpp:58] [CV2L3600003L] Try to start stream: {type: Depth, format: Y16, width: 640, height: 480, fps: 30}
+[05/27 16:57:05.404140][info][3784519][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STARTING to STREAMING@Depth
+[05/27 16:57:05.406481][info][3784370][SensorBase.cpp:210] [CV2L3600003L] Stream state changed from STOPPED to STARTING@Depth
+[05/27 16:57:05.406495][info][3784370][VideoSensor.cpp:127] [CV2L3600003L] Start backend stream: {type: Depth, format: Z16, width: 640, height: 480, fps: 30}
+[05/27 16:57:05.413050][info][3784370][Pipeline.cpp:293] [CV2L3600003L] Start streams done!
+[05/27 16:57:05.413056][info][3784370][Pipeline.cpp:250] [CV2L3600003L] Pipeline start done!
+[05/27 16:57:05.434945][warning][3784410][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: GlobalTimestampFitter.cpp(267)
+ - msg: RTT too large
+ - type: UNKNOWN
+ - status: 101
+[05/27 16:57:05.831533][info][3784518][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STARTING to STREAMING@Color
+[05/27 16:57:05.915745][info][3784522][SensorBase.cpp:210] [CV2L3600003L] Stream state changed from STARTING to STREAMING@Depth
+[05/27 16:57:05.975275][info][3784520][SensorBase.cpp:210] [CV2L3600003L] Stream state changed from STARTING to STREAMING@Color
+[05/27 16:57:10.405915][info][3784519][VideoSensor.cpp:153] [CP91363000F3] Depth backend frame callback, frameRate=30.175858fps
+[05/27 16:57:10.442801][info][3784521][SensorBase.cpp:379] [CP91363000F3] Depth Streaming... frameRate=30.290953fps
+[05/27 16:57:10.835632][info][3784518][VideoSensor.cpp:153] [CP91363000F3] Color backend frame callback, frameRate=30.175858fps
+[05/27 16:57:10.836641][info][3784531][SensorBase.cpp:379] [CP91363000F3] Color Streaming... frameRate=30.193962fps
+[05/27 16:57:10.914901][info][3784522][VideoSensor.cpp:153] [CV2L3600003L] Depth backend frame callback, frameRate=30.169830fps
+[05/27 16:57:10.948792][info][3784533][SensorBase.cpp:379] [CV2L3600003L] Depth Streaming... frameRate=30.206676fps
+[05/27 16:57:10.980119][info][3784520][VideoSensor.cpp:153] [CV2L3600003L] Color backend frame callback, frameRate=30.169830fps
+[05/27 16:57:10.981047][info][3784536][SensorBase.cpp:379] [CV2L3600003L] Color Streaming... frameRate=30.187925fps
+[05/27 16:57:15.412006][info][3784519][VideoSensor.cpp:153] [CP91363000F3] Depth backend frame callback, frameRate=29.958059fps
+[05/27 16:57:15.448901][info][3784521][SensorBase.cpp:379] [CP91363000F3] Depth Streaming... frameRate=29.958059fps
+[05/27 16:57:15.841963][info][3784518][VideoSensor.cpp:153] [CP91363000F3] Color backend frame callback, frameRate=29.958059fps
+[05/27 16:57:15.844379][info][3784531][SensorBase.cpp:379] [CP91363000F3] Color Streaming... frameRate=29.952078fps
+[05/27 16:57:15.920777][info][3784522][VideoSensor.cpp:153] [CV2L3600003L] Depth backend frame callback, frameRate=29.964043fps
+[05/27 16:57:15.954606][info][3784533][SensorBase.cpp:379] [CV2L3600003L] Depth Streaming... frameRate=29.964043fps
+[05/27 16:57:15.986208][info][3784520][VideoSensor.cpp:153] [CV2L3600003L] Color backend frame callback, frameRate=29.964043fps
+[05/27 16:57:15.987215][info][3784536][SensorBase.cpp:379] [CV2L3600003L] Color Streaming... frameRate=29.964043fps
+[05/27 16:57:20.417920][info][3784519][VideoSensor.cpp:153] [CP91363000F3] Depth backend frame callback, frameRate=29.970030fps
+[05/27 16:57:20.454822][info][3784521][SensorBase.cpp:379] [CP91363000F3] Depth Streaming... frameRate=29.970030fps
+[05/27 16:57:20.847826][info][3784518][VideoSensor.cpp:153] [CP91363000F3] Color backend frame callback, frameRate=29.970030fps
+[05/27 16:57:20.848794][info][3784531][SensorBase.cpp:379] [CP91363000F3] Color Streaming... frameRate=29.976019fps
+[05/27 16:57:20.926967][info][3784522][VideoSensor.cpp:153] [CV2L3600003L] Depth backend frame callback, frameRate=29.958059fps
+[05/27 16:57:20.960733][info][3784533][SensorBase.cpp:379] [CV2L3600003L] Depth Streaming... frameRate=29.964043fps
+[05/27 16:57:20.992050][info][3784520][VideoSensor.cpp:153] [CV2L3600003L] Color backend frame callback, frameRate=29.964043fps
+[05/27 16:57:20.993043][info][3784536][SensorBase.cpp:379] [CV2L3600003L] Color Streaming... frameRate=29.964043fps
+[05/27 16:57:25.423913][info][3784519][VideoSensor.cpp:153] [CP91363000F3] Depth backend frame callback, frameRate=29.964043fps
+[05/27 16:57:25.460853][info][3784521][SensorBase.cpp:379] [CP91363000F3] Depth Streaming... frameRate=29.964043fps
+[05/27 16:57:25.853321][info][3784518][VideoSensor.cpp:153] [CP91363000F3] Color backend frame callback, frameRate=29.964043fps
+[05/27 16:57:25.854354][info][3784531][SensorBase.cpp:379] [CP91363000F3] Color Streaming... frameRate=29.964043fps
+[05/27 16:57:25.932720][info][3784522][VideoSensor.cpp:153] [CV2L3600003L] Depth backend frame callback, frameRate=29.970030fps
+[05/27 16:57:25.966454][info][3784533][SensorBase.cpp:379] [CV2L3600003L] Depth Streaming... frameRate=29.964043fps
+[05/27 16:57:25.998158][info][3784520][VideoSensor.cpp:153] [CV2L3600003L] Color backend frame callback, frameRate=29.964043fps
+[05/27 16:57:25.999213][info][3784536][SensorBase.cpp:379] [CV2L3600003L] Color Streaming... frameRate=29.964043fps
+[05/27 16:57:26.668534][info][3784364][Pipeline.cpp:367] [CP91363000F3] Try to stop pipeline!
+[05/27 16:57:26.668565][info][3784364][Pipeline.cpp:343] [CP91363000F3] Try to stop streams!
+[05/27 16:57:26.668606][info][3784364][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STREAMING to STOPPING@Depth
+[05/27 16:57:26.672934][info][3784370][Pipeline.cpp:367] [CV2L3600003L] Try to stop pipeline!
+[05/27 16:57:26.672946][info][3784370][Pipeline.cpp:343] [CV2L3600003L] Try to stop streams!
+[05/27 16:57:26.672981][info][3784370][SensorBase.cpp:210] [CV2L3600003L] Stream state changed from STREAMING to STOPPING@Depth
+[05/27 16:57:26.738835][info][3784364][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STOPPING to STOPPED@Depth
+[05/27 16:57:26.739337][info][3784364][Pipeline.cpp:357] [CP91363000F3] Sensor stream stopped, sensorType=Depth
+[05/27 16:57:26.739369][info][3784364][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STREAMING to STOPPING@Color
+[05/27 16:57:26.750668][info][3784370][SensorBase.cpp:210] [CV2L3600003L] Stream state changed from STOPPING to STOPPED@Depth
+[05/27 16:57:26.750847][info][3784370][Pipeline.cpp:357] [CV2L3600003L] Sensor stream stopped, sensorType=Depth
+[05/27 16:57:26.750893][info][3784370][SensorBase.cpp:210] [CV2L3600003L] Stream state changed from STREAMING to STOPPING@Color
+[05/27 16:57:26.799175][info][3784364][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STOPPING to STOPPED@Color
+[05/27 16:57:26.799869][info][3784364][Pipeline.cpp:357] [CP91363000F3] Sensor stream stopped, sensorType=Color
+[05/27 16:57:26.799918][info][3784364][Pipeline.cpp:363] [CP91363000F3] Stop streams done!
+[05/27 16:57:26.800726][info][3784364][Pipeline.cpp:392] [CP91363000F3] Stop pipeline done!
+[05/27 16:57:26.801305][info][3784370][SensorBase.cpp:210] [CV2L3600003L] Stream state changed from STOPPING to STOPPED@Color
+[05/27 16:57:26.801952][info][3784370][Pipeline.cpp:357] [CV2L3600003L] Sensor stream stopped, sensorType=Color
+[05/27 16:57:26.801963][info][3784370][Pipeline.cpp:363] [CV2L3600003L] Stop streams done!
+[05/27 16:57:26.803356][info][3784364][Pipeline.cpp:65] [CP91363000F3] Pipeline destroyed! @0x70BB28149CE0
+[05/27 16:57:26.803637][info][3784364][SensorBase.cpp:47] [CP91363000F3] SensorBase is destroyed
+[05/27 16:57:26.803891][info][3784370][Pipeline.cpp:392] [CV2L3600003L] Stop pipeline done!
+[05/27 16:57:26.806267][info][3784364][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/27 16:57:26.806271][info][3784364][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/27 16:57:26.806437][info][3784364][SensorBase.cpp:47] [CP91363000F3] SensorBase is destroyed
+[05/27 16:57:26.813482][info][3784364][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/27 16:57:26.813491][info][3784364][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/27 16:57:26.814748][info][3784370][Pipeline.cpp:65] [CV2L3600003L] Pipeline destroyed! @0x70BB14021810
+[05/27 16:57:26.815003][info][3784370][SensorBase.cpp:47] [CV2L3600003L] SensorBase is destroyed
+[05/27 16:57:26.816628][info][3784370][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/27 16:57:26.816632][info][3784370][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/27 16:57:26.817054][info][3784370][SensorBase.cpp:47] [CV2L3600003L] SensorBase is destroyed
+[05/27 16:57:26.821427][info][3784370][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/27 16:57:26.821432][info][3784370][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/27 17:03:07.167969][info][3789465][LinuxUsbPal.cpp:334] Create PollingDeviceWatcher!
+[05/27 17:03:07.168024][info][3789465][DeviceManager.cpp:25] Current found device(s): (3)
+[05/27 17:03:07.168030][info][3789465][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L3600003L, Connection: USB3.2
+[05/27 17:03:07.168034][info][3789465][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3, Connection: USB3.2
+[05/27 17:03:07.168036][info][3789465][DeviceManager.cpp:34] 	- Name: Gemini 336, PID: 0x0803, SN/ID: CP91363000F3, Connection: USB3.2
+[05/27 17:03:07.168041][info][3789465][DeviceManager.cpp:405] Enable net device enumeration: true
+[05/27 17:03:08.194311][info][3789465][DeviceManager.cpp:25] Current device(s) list: (3)
+[05/27 17:03:08.194343][info][3789465][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L3600003L, Connection: USB3.2
+[05/27 17:03:08.194347][info][3789465][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3, Connection: USB3.2
+[05/27 17:03:08.194351][info][3789465][DeviceManager.cpp:34] 	- Name: Gemini 336, PID: 0x0803, SN/ID: CP91363000F3, Connection: USB3.2
+[05/27 17:03:08.199596][info][3789470][G305Device.cpp:723] UVCAutoRebootOnFault=true for device: Gemini 305
+[05/27 17:03:08.208694][info][3789470][DeviceBase.cpp:665] key: AppSlot,value:1
+[05/27 17:03:08.208707][info][3789470][DeviceBase.cpp:665] key: HwType,value:S1
+[05/27 17:03:08.208711][info][3789470][DeviceBase.cpp:665] key: HwVer,value:V1.3
+[05/27 17:03:08.208715][info][3789470][DeviceBase.cpp:665] key: IspFwVer,value:20260401
+[05/27 17:03:08.208719][info][3789470][DeviceBase.cpp:665] key: IspNeedVer,value:20250920
+[05/27 17:03:08.208723][info][3789470][DeviceBase.cpp:665] key: PresetVer,value:0.0.9
+[05/27 17:03:08.424768][info][3789470][DeviceManager.cpp:199] Device created successfully! Name: Gemini 305, PID: 0x0840, SN/ID: CV2L3600003L FW: 1.0.52
+[05/27 17:03:08.429359][info][3789465][G305Device.cpp:723] UVCAutoRebootOnFault=true for device: Gemini 305
+[05/27 17:03:08.437179][info][3789465][DeviceBase.cpp:665] key: AppSlot,value:1
+[05/27 17:03:08.437191][info][3789465][DeviceBase.cpp:665] key: HwType,value:S1
+[05/27 17:03:08.437194][info][3789465][DeviceBase.cpp:665] key: HwVer,value:V1.3
+[05/27 17:03:08.437197][info][3789465][DeviceBase.cpp:665] key: IspFwVer,value:20260401
+[05/27 17:03:08.437199][info][3789465][DeviceBase.cpp:665] key: IspNeedVer,value:20250920
+[05/27 17:03:08.437202][info][3789465][DeviceBase.cpp:665] key: PresetVer,value:0.0.9
+[05/27 17:03:08.658609][info][3789465][DeviceManager.cpp:199] Device created successfully! Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3 FW: 1.0.52
+[05/27 17:03:08.659023][info][3789470][Pipeline.cpp:54] [CV2L3600003L] Pipeline created with device: {name: Gemini 305, sn: CV2L3600003L}, @0x79D9980217F0
+[05/27 17:03:08.663825][info][3789465][G330Device.cpp:566] UVCAutoRebootOnFault=true for device: Gemini 336
+[05/27 17:03:08.666121][info][3789465][DeviceBase.cpp:665] key: AppSlot,value:2
+[05/27 17:03:08.666129][info][3789465][DeviceBase.cpp:665] key: HwType,value:R1
+[05/27 17:03:08.666132][info][3789465][DeviceBase.cpp:665] key: HwVer,value:V1.1
+[05/27 17:03:08.666135][info][3789465][DeviceBase.cpp:665] key: IspFwVer,value:20241125
+[05/27 17:03:08.666138][info][3789465][DeviceBase.cpp:665] key: IspNeedVer,value:20241125
+[05/27 17:03:08.666141][info][3789465][DeviceBase.cpp:665] key: PresetVer,value:1.1.9
+[05/27 17:03:08.855704][info][3789465][DeviceManager.cpp:199] Device created successfully! Name: Gemini 336, PID: 0x0803, SN/ID: CP91363000F3 FW: 1.4.60
+[05/27 17:03:08.862657][info][3789465][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/27 17:03:08.862667][info][3789465][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/27 17:03:08.872577][info][3789465][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/27 17:03:08.872582][info][3789465][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/27 17:03:08.873359][info][3789465][Pipeline.cpp:54] [CP91363000F3] Pipeline created with device: {name: Gemini 336, sn: CP91363000F3}, @0x79D9A4149F60
+[05/27 17:03:09.779405][info][3789465][Pipeline.cpp:228] [CP91363000F3] Check and set config done!
+[05/27 17:03:09.780067][info][3789465][Pipeline.cpp:266] [CP91363000F3] Try to start streams!
+[05/27 17:03:09.780095][info][3789465][VideoSensor.cpp:58] [CP91363000F3] Try to start stream: {type: Color, format: RGB, width: 640, height: 480, fps: 30}
+[05/27 17:03:09.780114][info][3789465][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STOPPED to STARTING@Color
+[05/27 17:03:09.780122][info][3789465][VideoSensor.cpp:127] [CP91363000F3] Start backend stream: {type: Color, format: YUYV, width: 640, height: 480, fps: 30}
+[05/27 17:03:09.783487][info][3789465][VideoSensor.cpp:58] [CP91363000F3] Try to start stream: {type: Depth, format: Y16, width: 640, height: 480, fps: 30}
+[05/27 17:03:09.783511][info][3789465][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STOPPED to STARTING@Depth
+[05/27 17:03:09.783519][info][3789465][VideoSensor.cpp:127] [CP91363000F3] Start backend stream: {type: Depth, format: Z16, width: 640, height: 480, fps: 30}
+[05/27 17:03:09.798808][info][3789465][Pipeline.cpp:293] [CP91363000F3] Start streams done!
+[05/27 17:03:09.798816][info][3789465][Pipeline.cpp:250] [CP91363000F3] Pipeline start done!
+[05/27 17:03:09.888995][info][3789598][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STARTING to STREAMING@Depth
+[05/27 17:03:09.967447][info][3789470][Pipeline.cpp:228] [CV2L3600003L] Check and set config done!
+[05/27 17:03:09.969295][info][3789470][Pipeline.cpp:266] [CV2L3600003L] Try to start streams!
+[05/27 17:03:09.969310][info][3789470][VideoSensor.cpp:58] [CV2L3600003L] Try to start stream: {type: Color, format: RGB, width: 640, height: 480, fps: 30}
+[05/27 17:03:09.969321][info][3789470][SensorBase.cpp:210] [CV2L3600003L] Stream state changed from STOPPED to STARTING@Color
+[05/27 17:03:09.969326][info][3789470][VideoSensor.cpp:127] [CV2L3600003L] Start backend stream: {type: Color, format: YUYV, width: 640, height: 480, fps: 30}
+[05/27 17:03:09.972883][info][3789470][VideoSensor.cpp:58] [CV2L3600003L] Try to start stream: {type: Depth, format: Y16, width: 640, height: 480, fps: 30}
+[05/27 17:03:09.990305][info][3789470][SensorBase.cpp:210] [CV2L3600003L] Stream state changed from STOPPED to STARTING@Depth
+[05/27 17:03:09.990331][info][3789470][VideoSensor.cpp:127] [CV2L3600003L] Start backend stream: {type: Depth, format: Z16, width: 640, height: 480, fps: 30}
+[05/27 17:03:09.995621][info][3789470][Pipeline.cpp:293] [CV2L3600003L] Start streams done!
+[05/27 17:03:09.995631][info][3789470][Pipeline.cpp:250] [CV2L3600003L] Pipeline start done!
+[05/27 17:03:10.315151][info][3789597][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STARTING to STREAMING@Color
+[05/27 17:03:10.506723][info][3789602][SensorBase.cpp:210] [CV2L3600003L] Stream state changed from STARTING to STREAMING@Depth
+[05/27 17:03:10.565901][info][3789601][SensorBase.cpp:210] [CV2L3600003L] Stream state changed from STARTING to STREAMING@Color
+[05/27 17:03:14.889678][info][3789598][VideoSensor.cpp:153] [CP91363000F3] Depth backend frame callback, frameRate=30.175858fps
+[05/27 17:03:14.926648][info][3789599][SensorBase.cpp:379] [CP91363000F3] Depth Streaming... frameRate=30.224697fps
+[05/27 17:03:15.319674][info][3789597][VideoSensor.cpp:153] [CP91363000F3] Color backend frame callback, frameRate=30.175858fps
+[05/27 17:03:15.320676][info][3789607][SensorBase.cpp:379] [CP91363000F3] Color Streaming... frameRate=30.193962fps
+[05/27 17:03:15.505331][info][3789602][VideoSensor.cpp:153] [CV2L3600003L] Depth backend frame callback, frameRate=30.169830fps
+[05/27 17:03:15.539291][info][3789615][SensorBase.cpp:379] [CV2L3600003L] Depth Streaming... frameRate=30.206676fps
+[05/27 17:03:15.570908][info][3789601][VideoSensor.cpp:153] [CV2L3600003L] Color backend frame callback, frameRate=30.169830fps
+[05/27 17:03:15.571869][info][3789623][SensorBase.cpp:379] [CV2L3600003L] Color Streaming... frameRate=30.193962fps
+[05/27 17:03:19.895710][info][3789598][VideoSensor.cpp:153] [CP91363000F3] Depth backend frame callback, frameRate=29.964043fps
+[05/27 17:03:19.932722][info][3789599][SensorBase.cpp:379] [CP91363000F3] Depth Streaming... frameRate=29.964043fps
+[05/27 17:03:20.325413][info][3789597][VideoSensor.cpp:153] [CP91363000F3] Color backend frame callback, frameRate=29.964043fps
+[05/27 17:03:20.326409][info][3789607][SensorBase.cpp:379] [CP91363000F3] Color Streaming... frameRate=29.964043fps
+[05/27 17:03:20.511639][info][3789602][VideoSensor.cpp:153] [CV2L3600003L] Depth backend frame callback, frameRate=29.964043fps
+[05/27 17:03:20.545162][info][3789615][SensorBase.cpp:379] [CV2L3600003L] Depth Streaming... frameRate=29.964043fps
+[05/27 17:03:20.576836][info][3789601][VideoSensor.cpp:153] [CV2L3600003L] Color backend frame callback, frameRate=29.964043fps
+[05/27 17:03:20.577781][info][3789623][SensorBase.cpp:379] [CV2L3600003L] Color Streaming... frameRate=29.964043fps
+[05/27 17:03:24.901773][info][3789598][VideoSensor.cpp:153] [CP91363000F3] Depth backend frame callback, frameRate=29.964043fps
+[05/27 17:03:24.938539][info][3789599][SensorBase.cpp:379] [CP91363000F3] Depth Streaming... frameRate=29.964043fps
+[05/27 17:03:25.331420][info][3789597][VideoSensor.cpp:153] [CP91363000F3] Color backend frame callback, frameRate=29.964043fps
+[05/27 17:03:25.332307][info][3789607][SensorBase.cpp:379] [CP91363000F3] Color Streaming... frameRate=29.964043fps
+[05/27 17:03:25.517301][info][3789602][VideoSensor.cpp:153] [CV2L3600003L] Depth backend frame callback, frameRate=29.964043fps
+[05/27 17:03:25.551299][info][3789615][SensorBase.cpp:379] [CV2L3600003L] Depth Streaming... frameRate=29.964043fps
+[05/27 17:03:25.582682][info][3789601][VideoSensor.cpp:153] [CV2L3600003L] Color backend frame callback, frameRate=29.964043fps
+[05/27 17:03:25.583724][info][3789623][SensorBase.cpp:379] [CV2L3600003L] Color Streaming... frameRate=29.964043fps
+[05/27 17:03:29.907707][info][3789598][VideoSensor.cpp:153] [CP91363000F3] Depth backend frame callback, frameRate=29.964043fps
+[05/27 17:03:29.944482][info][3789599][SensorBase.cpp:379] [CP91363000F3] Depth Streaming... frameRate=29.964043fps
+[05/27 17:03:30.337386][info][3789597][VideoSensor.cpp:153] [CP91363000F3] Color backend frame callback, frameRate=29.964043fps
+[05/27 17:03:30.338244][info][3789607][SensorBase.cpp:379] [CP91363000F3] Color Streaming... frameRate=29.964043fps
+[05/27 17:03:30.523397][info][3789602][VideoSensor.cpp:153] [CV2L3600003L] Depth backend frame callback, frameRate=29.964043fps
+[05/27 17:03:30.557108][info][3789615][SensorBase.cpp:379] [CV2L3600003L] Depth Streaming... frameRate=29.964043fps
+[05/27 17:03:30.588993][info][3789601][VideoSensor.cpp:153] [CV2L3600003L] Color backend frame callback, frameRate=29.958059fps
+[05/27 17:03:30.590020][info][3789623][SensorBase.cpp:379] [CV2L3600003L] Color Streaming... frameRate=29.958059fps
+[05/27 17:03:31.116393][info][3789465][Pipeline.cpp:367] [CP91363000F3] Try to stop pipeline!
+[05/27 17:03:31.116420][info][3789465][Pipeline.cpp:343] [CP91363000F3] Try to stop streams!
+[05/27 17:03:31.116455][info][3789465][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STREAMING to STOPPING@Depth
+[05/27 17:03:31.131382][info][3789470][Pipeline.cpp:367] [CV2L3600003L] Try to stop pipeline!
+[05/27 17:03:31.131394][info][3789470][Pipeline.cpp:343] [CV2L3600003L] Try to stop streams!
+[05/27 17:03:31.131429][info][3789470][SensorBase.cpp:210] [CV2L3600003L] Stream state changed from STREAMING to STOPPING@Depth
+[05/27 17:03:31.175371][info][3789465][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STOPPING to STOPPED@Depth
+[05/27 17:03:31.175755][info][3789465][Pipeline.cpp:357] [CP91363000F3] Sensor stream stopped, sensorType=Depth
+[05/27 17:03:31.175794][info][3789465][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STREAMING to STOPPING@Color
+[05/27 17:03:31.222287][info][3789470][SensorBase.cpp:210] [CV2L3600003L] Stream state changed from STOPPING to STOPPED@Depth
+[05/27 17:03:31.222336][info][3789465][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STOPPING to STOPPED@Color
+[05/27 17:03:31.222758][warning][3789601][VideoSensor.cpp:199] [CV2L3600003L] This frame will be dropped because the data size does not match the expectation! size=130705, expected=614400 @Color
+[05/27 17:03:31.222771][info][3789470][Pipeline.cpp:357] [CV2L3600003L] Sensor stream stopped, sensorType=Depth
+[05/27 17:03:31.222847][info][3789470][SensorBase.cpp:210] [CV2L3600003L] Stream state changed from STREAMING to STOPPING@Color
+[05/27 17:03:31.223548][info][3789465][Pipeline.cpp:357] [CP91363000F3] Sensor stream stopped, sensorType=Color
+[05/27 17:03:31.223591][info][3789465][Pipeline.cpp:363] [CP91363000F3] Stop streams done!
+[05/27 17:03:31.230299][info][3789465][Pipeline.cpp:392] [CP91363000F3] Stop pipeline done!
+[05/27 17:03:31.230403][info][3789465][Pipeline.cpp:65] [CP91363000F3] Pipeline destroyed! @0x79D9A4149F60
+[05/27 17:03:31.230663][info][3789465][SensorBase.cpp:47] [CP91363000F3] SensorBase is destroyed
+[05/27 17:03:31.232233][info][3789465][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/27 17:03:31.232239][info][3789465][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/27 17:03:31.232425][info][3789465][SensorBase.cpp:47] [CP91363000F3] SensorBase is destroyed
+[05/27 17:03:31.237918][info][3789465][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/27 17:03:31.237926][info][3789465][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/27 17:03:31.268653][info][3789470][SensorBase.cpp:210] [CV2L3600003L] Stream state changed from STOPPING to STOPPED@Color
+[05/27 17:03:31.269329][info][3789470][Pipeline.cpp:357] [CV2L3600003L] Sensor stream stopped, sensorType=Color
+[05/27 17:03:31.269340][info][3789470][Pipeline.cpp:363] [CV2L3600003L] Stop streams done!
+[05/27 17:03:31.271289][info][3789470][Pipeline.cpp:392] [CV2L3600003L] Stop pipeline done!
+[05/27 17:03:31.271396][info][3789470][Pipeline.cpp:65] [CV2L3600003L] Pipeline destroyed! @0x79D9980217F0
+[05/27 17:03:31.271607][info][3789470][SensorBase.cpp:47] [CV2L3600003L] SensorBase is destroyed
+[05/27 17:03:31.274335][info][3789470][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/27 17:03:31.274339][info][3789470][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/27 17:03:31.274734][info][3789470][SensorBase.cpp:47] [CV2L3600003L] SensorBase is destroyed
+[05/27 17:03:31.280890][info][3789470][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/27 17:03:31.280896][info][3789470][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/27 17:35:27.724567][info][3814581][LinuxUsbPal.cpp:334] Create PollingDeviceWatcher!
+[05/27 17:35:27.724619][info][3814581][DeviceManager.cpp:25] Current found device(s): (2)
+[05/27 17:35:27.724626][info][3814581][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3, Connection: USB3.2
+[05/27 17:35:27.724629][info][3814581][DeviceManager.cpp:34] 	- Name: Gemini 336, PID: 0x0803, SN/ID: CP91363000F3, Connection: USB3.2
+[05/27 17:35:27.724635][info][3814581][DeviceManager.cpp:405] Enable net device enumeration: true
+[05/27 17:35:28.742017][info][3814581][DeviceManager.cpp:25] Current device(s) list: (2)
+[05/27 17:35:28.742050][info][3814581][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3, Connection: USB3.2
+[05/27 17:35:28.742055][info][3814581][DeviceManager.cpp:34] 	- Name: Gemini 336, PID: 0x0803, SN/ID: CP91363000F3, Connection: USB3.2
+[05/27 17:35:28.745458][info][3814586][G305Device.cpp:723] UVCAutoRebootOnFault=true for device: Gemini 305
+[05/27 17:35:28.754095][info][3814586][DeviceBase.cpp:665] key: AppSlot,value:1
+[05/27 17:35:28.754107][info][3814586][DeviceBase.cpp:665] key: HwType,value:S1
+[05/27 17:35:28.754112][info][3814586][DeviceBase.cpp:665] key: HwVer,value:V1.3
+[05/27 17:35:28.754116][info][3814586][DeviceBase.cpp:665] key: IspFwVer,value:20260401
+[05/27 17:35:28.754120][info][3814586][DeviceBase.cpp:665] key: IspNeedVer,value:20250920
+[05/27 17:35:28.754123][info][3814586][DeviceBase.cpp:665] key: PresetVer,value:0.0.9
+[05/27 17:35:28.974273][info][3814586][DeviceManager.cpp:199] Device created successfully! Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3 FW: 1.0.52
+[05/27 17:35:28.978516][info][3814581][G330Device.cpp:566] UVCAutoRebootOnFault=true for device: Gemini 336
+[05/27 17:35:28.980414][info][3814581][DeviceBase.cpp:665] key: AppSlot,value:2
+[05/27 17:35:28.980428][info][3814581][DeviceBase.cpp:665] key: HwType,value:R1
+[05/27 17:35:28.980432][info][3814581][DeviceBase.cpp:665] key: HwVer,value:V1.1
+[05/27 17:35:28.980453][info][3814581][DeviceBase.cpp:665] key: IspFwVer,value:20241125
+[05/27 17:35:28.980456][info][3814581][DeviceBase.cpp:665] key: IspNeedVer,value:20241125
+[05/27 17:35:28.980459][info][3814581][DeviceBase.cpp:665] key: PresetVer,value:1.1.9
+[05/27 17:35:29.167010][info][3814581][DeviceManager.cpp:199] Device created successfully! Name: Gemini 336, PID: 0x0803, SN/ID: CP91363000F3 FW: 1.4.60
+[05/27 17:35:32.737481][info][3814581][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/27 17:35:32.737506][info][3814581][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/27 17:35:32.745564][info][3814581][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/27 17:35:32.745573][info][3814581][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/27 17:35:32.746132][info][3814581][Pipeline.cpp:54] [CP91363000F3] Pipeline created with device: {name: Gemini 336, sn: CP91363000F3}, @0x71B6B000BC50
+[05/27 17:35:32.849313][info][3814581][Pipeline.cpp:228] [CP91363000F3] Check and set config done!
+[05/27 17:35:32.849986][info][3814581][Pipeline.cpp:266] [CP91363000F3] Try to start streams!
+[05/27 17:35:32.850002][info][3814581][VideoSensor.cpp:58] [CP91363000F3] Try to start stream: {type: Color, format: RGB, width: 640, height: 480, fps: 30}
+[05/27 17:35:32.850016][info][3814581][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STOPPED to STARTING@Color
+[05/27 17:35:32.850022][info][3814581][VideoSensor.cpp:127] [CP91363000F3] Start backend stream: {type: Color, format: YUYV, width: 640, height: 480, fps: 30}
+[05/27 17:35:32.853330][info][3814581][VideoSensor.cpp:58] [CP91363000F3] Try to start stream: {type: Depth, format: Y16, width: 640, height: 480, fps: 30}
+[05/27 17:35:32.853347][info][3814581][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STOPPED to STARTING@Depth
+[05/27 17:35:32.853353][info][3814581][VideoSensor.cpp:127] [CP91363000F3] Start backend stream: {type: Depth, format: Z16, width: 640, height: 480, fps: 30}
+[05/27 17:35:32.868141][info][3814581][Pipeline.cpp:293] [CP91363000F3] Start streams done!
+[05/27 17:35:32.868146][info][3814581][Pipeline.cpp:250] [CP91363000F3] Pipeline start done!
+[05/27 17:35:32.970393][info][3814728][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STARTING to STREAMING@Depth
+[05/27 17:35:33.397991][info][3814727][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STARTING to STREAMING@Color
+[05/27 17:35:37.972362][info][3814728][VideoSensor.cpp:153] [CP91363000F3] Depth backend frame callback, frameRate=30.175858fps
+[05/27 17:35:38.009288][info][3814729][SensorBase.cpp:379] [CP91363000F3] Depth Streaming... frameRate=30.218687fps
+[05/27 17:35:38.402093][info][3814727][VideoSensor.cpp:153] [CP91363000F3] Color backend frame callback, frameRate=30.175858fps
+[05/27 17:35:38.403026][info][3814732][SensorBase.cpp:379] [CP91363000F3] Color Streaming... frameRate=30.187925fps
+[05/27 17:35:42.978421][info][3814728][VideoSensor.cpp:153] [CP91363000F3] Depth backend frame callback, frameRate=29.964043fps
+[05/27 17:35:43.015475][info][3814729][SensorBase.cpp:379] [CP91363000F3] Depth Streaming... frameRate=29.964043fps
+[05/27 17:35:43.408012][info][3814727][VideoSensor.cpp:153] [CP91363000F3] Color backend frame callback, frameRate=29.964043fps
+[05/27 17:35:43.409046][info][3814732][SensorBase.cpp:379] [CP91363000F3] Color Streaming... frameRate=29.964043fps
+[05/27 17:35:45.888331][info][3814581][Pipeline.cpp:367] [CP91363000F3] Try to stop pipeline!
+[05/27 17:35:45.888359][info][3814581][Pipeline.cpp:343] [CP91363000F3] Try to stop streams!
+[05/27 17:35:45.888397][info][3814581][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STREAMING to STOPPING@Depth
+[05/27 17:35:46.121460][info][3814581][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STOPPING to STOPPED@Depth
+[05/27 17:35:46.121679][info][3814581][Pipeline.cpp:357] [CP91363000F3] Sensor stream stopped, sensorType=Depth
+[05/27 17:35:46.121701][info][3814581][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STREAMING to STOPPING@Color
+[05/27 17:36:08.568399][info][3815665][LinuxUsbPal.cpp:334] Create PollingDeviceWatcher!
+[05/27 17:36:08.568432][info][3815665][DeviceManager.cpp:25] Current found device(s): (2)
+[05/27 17:36:08.568435][info][3815665][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3, Connection: USB3.2
+[05/27 17:36:08.568437][info][3815665][DeviceManager.cpp:34] 	- Name: Gemini 336, PID: 0x0803, SN/ID: CP91363000F3, Connection: USB3.2
+[05/27 17:36:08.568440][info][3815665][DeviceManager.cpp:405] Enable net device enumeration: true
+[05/27 17:36:09.169241][info][3816466][LinuxUsbPal.cpp:334] Create PollingDeviceWatcher!
+[05/27 17:36:09.169292][info][3816466][DeviceManager.cpp:25] Current found device(s): (2)
+[05/27 17:36:09.169298][info][3816466][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3, Connection: USB3.2
+[05/27 17:36:09.169302][info][3816466][DeviceManager.cpp:34] 	- Name: Gemini 336, PID: 0x0803, SN/ID: CP91363000F3, Connection: USB3.2
+[05/27 17:36:09.169306][info][3816466][DeviceManager.cpp:405] Enable net device enumeration: true
+[05/27 17:36:09.591243][info][3815665][DeviceManager.cpp:25] Current device(s) list: (2)
+[05/27 17:36:09.591273][info][3815665][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3, Connection: USB3.2
+[05/27 17:36:09.591278][info][3815665][DeviceManager.cpp:34] 	- Name: Gemini 336, PID: 0x0803, SN/ID: CP91363000F3, Connection: USB3.2
+[05/27 17:36:09.596104][info][3815670][G305Device.cpp:723] UVCAutoRebootOnFault=true for device: Gemini 305
+[05/27 17:36:09.604545][info][3815670][DeviceBase.cpp:665] key: AppSlot,value:1
+[05/27 17:36:09.604554][info][3815670][DeviceBase.cpp:665] key: HwType,value:S1
+[05/27 17:36:09.604558][info][3815670][DeviceBase.cpp:665] key: HwVer,value:V1.3
+[05/27 17:36:09.604561][info][3815670][DeviceBase.cpp:665] key: IspFwVer,value:20260401
+[05/27 17:36:09.604564][info][3815670][DeviceBase.cpp:665] key: IspNeedVer,value:20250920
+[05/27 17:36:09.604566][info][3815670][DeviceBase.cpp:665] key: PresetVer,value:0.0.9
+[05/27 17:36:09.823468][info][3815670][DeviceManager.cpp:199] Device created successfully! Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3 FW: 1.0.52
+[05/27 17:36:09.825910][info][3815665][G330Device.cpp:566] UVCAutoRebootOnFault=true for device: Gemini 336
+[05/27 17:36:09.828546][info][3815665][DeviceBase.cpp:665] key: AppSlot,value:2
+[05/27 17:36:09.828553][info][3815665][DeviceBase.cpp:665] key: HwType,value:R1
+[05/27 17:36:09.828556][info][3815665][DeviceBase.cpp:665] key: HwVer,value:V1.1
+[05/27 17:36:09.828559][info][3815665][DeviceBase.cpp:665] key: IspFwVer,value:20241125
+[05/27 17:36:09.828561][info][3815665][DeviceBase.cpp:665] key: IspNeedVer,value:20241125
+[05/27 17:36:09.828564][info][3815665][DeviceBase.cpp:665] key: PresetVer,value:1.1.9
+[05/27 17:36:10.013457][info][3815665][DeviceManager.cpp:199] Device created successfully! Name: Gemini 336, PID: 0x0803, SN/ID: CP91363000F3 FW: 1.4.60
+[05/27 17:36:10.193695][info][3816466][DeviceManager.cpp:25] Current device(s) list: (2)
+[05/27 17:36:10.193724][info][3816466][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3, Connection: USB3.2
+[05/27 17:36:10.193729][info][3816466][DeviceManager.cpp:34] 	- Name: Gemini 336, PID: 0x0803, SN/ID: CP91363000F3, Connection: USB3.2
+[05/27 17:36:14.734316][info][3816471][G305Device.cpp:723] UVCAutoRebootOnFault=true for device: Gemini 305
+[05/27 17:36:14.742298][info][3816471][DeviceBase.cpp:665] key: AppSlot,value:1
+[05/27 17:36:14.742310][info][3816471][DeviceBase.cpp:665] key: HwType,value:S1
+[05/27 17:36:14.742314][info][3816471][DeviceBase.cpp:665] key: HwVer,value:V1.3
+[05/27 17:36:14.742316][info][3816471][DeviceBase.cpp:665] key: IspFwVer,value:20260401
+[05/27 17:36:14.742319][info][3816471][DeviceBase.cpp:665] key: IspNeedVer,value:20250920
+[05/27 17:36:14.742322][info][3816471][DeviceBase.cpp:665] key: PresetVer,value:0.0.9
+[05/27 17:36:14.950696][info][3816471][DeviceManager.cpp:199] Device created successfully! Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3 FW: 1.0.52
+[05/27 17:36:14.953294][info][3816466][G330Device.cpp:566] UVCAutoRebootOnFault=true for device: Gemini 336
+[05/27 17:36:14.955212][info][3816466][DeviceBase.cpp:665] key: AppSlot,value:2
+[05/27 17:36:14.955223][info][3816466][DeviceBase.cpp:665] key: HwType,value:R1
+[05/27 17:36:14.955227][info][3816466][DeviceBase.cpp:665] key: HwVer,value:V1.1
+[05/27 17:36:14.955229][info][3816466][DeviceBase.cpp:665] key: IspFwVer,value:20241125
+[05/27 17:36:14.955232][info][3816466][DeviceBase.cpp:665] key: IspNeedVer,value:20241125
+[05/27 17:36:14.955235][info][3816466][DeviceBase.cpp:665] key: PresetVer,value:1.1.9
+[05/27 17:36:15.143061][info][3816466][DeviceManager.cpp:199] Device created successfully! Name: Gemini 336, PID: 0x0803, SN/ID: CP91363000F3 FW: 1.4.60
+[05/27 17:36:15.149535][info][3816466][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/27 17:36:15.149554][info][3816466][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/27 17:36:15.156013][info][3816466][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/27 17:36:15.156018][info][3816466][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/27 17:36:15.156687][info][3816466][Pipeline.cpp:54] [CP91363000F3] Pipeline created with device: {name: Gemini 336, sn: CP91363000F3}, @0x7DB0B800BC50
+[05/27 17:36:15.260144][info][3816466][Pipeline.cpp:228] [CP91363000F3] Check and set config done!
+[05/27 17:36:15.261282][info][3816466][Pipeline.cpp:266] [CP91363000F3] Try to start streams!
+[05/27 17:36:15.261301][info][3816466][VideoSensor.cpp:58] [CP91363000F3] Try to start stream: {type: Color, format: RGB, width: 640, height: 480, fps: 30}
+[05/27 17:36:15.261314][info][3816466][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STOPPED to STARTING@Color
+[05/27 17:36:15.261320][info][3816466][VideoSensor.cpp:127] [CP91363000F3] Start backend stream: {type: Color, format: YUYV, width: 640, height: 480, fps: 30}
+[05/27 17:36:15.264303][info][3816466][VideoSensor.cpp:58] [CP91363000F3] Try to start stream: {type: Depth, format: Y16, width: 640, height: 480, fps: 30}
+[05/27 17:36:15.264318][info][3816466][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STOPPED to STARTING@Depth
+[05/27 17:36:15.264323][info][3816466][VideoSensor.cpp:127] [CP91363000F3] Start backend stream: {type: Depth, format: Z16, width: 640, height: 480, fps: 30}
+[05/27 17:36:15.269345][info][3816466][Pipeline.cpp:293] [CP91363000F3] Start streams done!
+[05/27 17:36:15.269355][info][3816466][Pipeline.cpp:250] [CP91363000F3] Pipeline start done!
+[05/27 17:36:15.371138][info][3816659][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STARTING to STREAMING@Depth
+[05/27 17:36:15.804711][info][3816658][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STARTING to STREAMING@Color
+[05/27 17:36:20.372945][info][3816659][VideoSensor.cpp:153] [CP91363000F3] Depth backend frame callback, frameRate=30.169830fps
+[05/27 17:36:20.409544][info][3816660][SensorBase.cpp:379] [CP91363000F3] Depth Streaming... frameRate=30.224697fps
+[05/27 17:36:20.835909][info][3816658][VideoSensor.cpp:153] [CP91363000F3] Color backend frame callback, frameRate=30.013912fps
+[05/27 17:36:20.836801][info][3816669][SensorBase.cpp:379] [CP91363000F3] Color Streaming... frameRate=30.031822fps
+[05/27 17:36:21.881062][info][3816466][Pipeline.cpp:367] [CP91363000F3] Try to stop pipeline!
+[05/27 17:36:21.881091][info][3816466][Pipeline.cpp:343] [CP91363000F3] Try to stop streams!
+[05/27 17:36:21.881130][info][3816466][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STREAMING to STOPPING@Depth
+[05/27 17:36:36.396171][info][3817774][LinuxUsbPal.cpp:334] Create PollingDeviceWatcher!
+[05/27 17:36:36.396213][info][3817774][DeviceManager.cpp:25] Current found device(s): (3)
+[05/27 17:36:36.396218][info][3817774][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L3600003L, Connection: USB3.2
+[05/27 17:36:36.396220][info][3817774][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3, Connection: USB3.2
+[05/27 17:36:36.396222][info][3817774][DeviceManager.cpp:34] 	- Name: Gemini 336, PID: 0x0803, SN/ID: CP91363000F3, Connection: USB3.2
+[05/27 17:36:36.396226][info][3817774][DeviceManager.cpp:405] Enable net device enumeration: true
+[05/27 17:36:36.983808][info][3817796][DeviceManager.cpp:332] Device changed! removed: 1, added: 0
+[05/27 17:36:36.983914][info][3817796][DeviceManager.cpp:25] Removed device(s) list: (1)
+[05/27 17:36:36.983923][info][3817796][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L3600003L, Connection: USB3.2
+[05/27 17:36:36.983931][info][3817796][DeviceManager.cpp:25] Current device(s) list: (2)
+[05/27 17:36:36.983935][info][3817796][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3, Connection: USB3.2
+[05/27 17:36:36.983937][info][3817796][DeviceManager.cpp:34] 	- Name: Gemini 336, PID: 0x0803, SN/ID: CP91363000F3, Connection: USB3.2
+[05/27 17:36:37.419420][info][3817774][DeviceManager.cpp:25] Current device(s) list: (2)
+[05/27 17:36:37.419451][info][3817774][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3, Connection: USB3.2
+[05/27 17:36:37.419455][info][3817774][DeviceManager.cpp:34] 	- Name: Gemini 336, PID: 0x0803, SN/ID: CP91363000F3, Connection: USB3.2
+[05/27 17:36:37.424824][info][3817779][G305Device.cpp:723] UVCAutoRebootOnFault=true for device: Gemini 305
+[05/27 17:36:37.432837][info][3817779][DeviceBase.cpp:665] key: AppSlot,value:1
+[05/27 17:36:37.432846][info][3817779][DeviceBase.cpp:665] key: HwType,value:S1
+[05/27 17:36:37.432849][info][3817779][DeviceBase.cpp:665] key: HwVer,value:V1.3
+[05/27 17:36:37.432852][info][3817779][DeviceBase.cpp:665] key: IspFwVer,value:20260401
+[05/27 17:36:37.432854][info][3817779][DeviceBase.cpp:665] key: IspNeedVer,value:20250920
+[05/27 17:36:37.432857][info][3817779][DeviceBase.cpp:665] key: PresetVer,value:0.0.9
+[05/27 17:36:37.648146][info][3817779][DeviceManager.cpp:199] Device created successfully! Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3 FW: 1.0.52
+[05/27 17:36:37.654029][info][3817774][G330Device.cpp:566] UVCAutoRebootOnFault=true for device: Gemini 336
+[05/27 17:36:37.655432][info][3817774][DeviceBase.cpp:665] key: AppSlot,value:2
+[05/27 17:36:37.655439][info][3817774][DeviceBase.cpp:665] key: HwType,value:R1
+[05/27 17:36:37.655442][info][3817774][DeviceBase.cpp:665] key: HwVer,value:V1.1
+[05/27 17:36:37.655445][info][3817774][DeviceBase.cpp:665] key: IspFwVer,value:20241125
+[05/27 17:36:37.655448][info][3817774][DeviceBase.cpp:665] key: IspNeedVer,value:20241125
+[05/27 17:36:37.655450][info][3817774][DeviceBase.cpp:665] key: PresetVer,value:1.1.9
+[05/27 17:36:37.831538][info][3817774][DeviceManager.cpp:199] Device created successfully! Name: Gemini 336, PID: 0x0803, SN/ID: CP91363000F3 FW: 1.4.60
+[05/27 17:36:37.839027][info][3817774][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/27 17:36:37.839036][info][3817774][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/27 17:36:37.845544][info][3817774][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/27 17:36:37.845550][info][3817774][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/27 17:36:37.846215][info][3817774][Pipeline.cpp:54] [CP91363000F3] Pipeline created with device: {name: Gemini 336, sn: CP91363000F3}, @0x7E056400BC90
+[05/27 17:36:37.950387][info][3817774][Pipeline.cpp:228] [CP91363000F3] Check and set config done!
+[05/27 17:36:37.951149][info][3817774][Pipeline.cpp:266] [CP91363000F3] Try to start streams!
+[05/27 17:36:37.951169][info][3817774][VideoSensor.cpp:58] [CP91363000F3] Try to start stream: {type: Color, format: RGB, width: 640, height: 480, fps: 30}
+[05/27 17:36:37.951181][info][3817774][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STOPPED to STARTING@Color
+[05/27 17:36:37.951187][info][3817774][VideoSensor.cpp:127] [CP91363000F3] Start backend stream: {type: Color, format: YUYV, width: 640, height: 480, fps: 30}
+[05/27 17:36:37.954146][info][3817774][VideoSensor.cpp:58] [CP91363000F3] Try to start stream: {type: Depth, format: Y16, width: 640, height: 480, fps: 30}
+[05/27 17:36:37.954161][info][3817774][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STOPPED to STARTING@Depth
+[05/27 17:36:37.954165][info][3817774][VideoSensor.cpp:127] [CP91363000F3] Start backend stream: {type: Depth, format: Z16, width: 640, height: 480, fps: 30}
+[05/27 17:36:37.956885][info][3817774][Pipeline.cpp:293] [CP91363000F3] Start streams done!
+[05/27 17:36:37.956888][info][3817774][Pipeline.cpp:250] [CP91363000F3] Pipeline start done!
+[05/27 17:36:38.059376][info][3817930][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STARTING to STREAMING@Depth
+[05/27 17:36:38.226144][info][3817942][DeviceManager.cpp:332] Device changed! removed: 0, added: 1
+[05/27 17:36:38.226222][info][3817942][DeviceManager.cpp:25] Current device(s) list: (3)
+[05/27 17:36:38.226231][info][3817942][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3, Connection: USB3.2
+[05/27 17:36:38.226235][info][3817942][DeviceManager.cpp:34] 	- Name: Gemini 336, PID: 0x0803, SN/ID: CP91363000F3, Connection: USB3.2
+[05/27 17:36:38.226238][info][3817942][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L3600003L, Connection: USB3.2
+[05/27 17:36:38.493436][info][3817929][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STARTING to STREAMING@Color
+[05/27 17:36:39.219817][info][3818035][DeviceManager.cpp:332] Device changed! removed: 1, added: 0
+[05/27 17:36:39.219930][info][3818035][DeviceManager.cpp:25] Removed device(s) list: (1)
+[05/27 17:36:39.219940][info][3818035][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L3600003L, Connection: USB3.2
+[05/27 17:36:39.219951][info][3818035][DeviceManager.cpp:25] Current device(s) list: (2)
+[05/27 17:36:39.219954][info][3818035][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3, Connection: USB3.2
+[05/27 17:36:39.219957][info][3818035][DeviceManager.cpp:34] 	- Name: Gemini 336, PID: 0x0803, SN/ID: CP91363000F3, Connection: USB3.2
+[05/27 17:36:40.459551][warning][3817781][UsbEnumeratorLibusb.cpp:398] Failed to open USB device: error=Input/Output Error. Try again
+[05/27 17:36:40.509716][error][3817781][UsbEnumeratorLibusb.cpp:404] Failed to open USB device: error=No such device (it may have been disconnected).
+[05/27 17:36:41.701470][info][3818197][DeviceManager.cpp:332] Device changed! removed: 0, added: 1
+[05/27 17:36:41.701609][info][3818197][DeviceManager.cpp:25] Current device(s) list: (3)
+[05/27 17:36:41.701620][info][3818197][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3, Connection: USB3.2
+[05/27 17:36:41.701624][info][3818197][DeviceManager.cpp:34] 	- Name: Gemini 336, PID: 0x0803, SN/ID: CP91363000F3, Connection: USB3.2
+[05/27 17:36:41.701627][info][3818197][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L3600003L, Connection: USB3.2
+[05/27 17:36:43.061356][info][3817930][VideoSensor.cpp:153] [CP91363000F3] Depth backend frame callback, frameRate=30.175858fps
+[05/27 17:36:43.098478][info][3817933][SensorBase.cpp:379] [CP91363000F3] Depth Streaming... frameRate=30.218687fps
+[05/27 17:36:43.524642][info][3817929][VideoSensor.cpp:153] [CP91363000F3] Color backend frame callback, frameRate=30.013912fps
+[05/27 17:36:43.525645][info][3817948][SensorBase.cpp:379] [CP91363000F3] Color Streaming... frameRate=30.025850fps
+[05/27 17:36:48.067577][info][3817930][VideoSensor.cpp:153] [CP91363000F3] Depth backend frame callback, frameRate=29.964043fps
+[05/27 17:36:48.104243][info][3817933][SensorBase.cpp:379] [CP91363000F3] Depth Streaming... frameRate=29.964043fps
+[05/27 17:36:48.207699][info][3817774][Pipeline.cpp:367] [CP91363000F3] Try to stop pipeline!
+[05/27 17:36:48.207713][info][3817774][Pipeline.cpp:343] [CP91363000F3] Try to stop streams!
+[05/27 17:36:48.207750][info][3817774][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STREAMING to STOPPING@Depth
+[05/27 17:36:48.260899][info][3817774][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STOPPING to STOPPED@Depth
+[05/27 17:36:48.261254][info][3817774][Pipeline.cpp:357] [CP91363000F3] Sensor stream stopped, sensorType=Depth
+[05/27 17:36:48.261285][info][3817774][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STREAMING to STOPPING@Color
+[05/27 17:36:48.320520][info][3817774][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STOPPING to STOPPED@Color
+[05/27 17:36:48.321039][info][3817774][Pipeline.cpp:357] [CP91363000F3] Sensor stream stopped, sensorType=Color
+[05/27 17:36:48.321050][info][3817774][Pipeline.cpp:363] [CP91363000F3] Stop streams done!
+[05/27 17:36:48.321768][info][3817774][Pipeline.cpp:392] [CP91363000F3] Stop pipeline done!
+[05/27 17:36:48.321865][info][3817774][Pipeline.cpp:65] [CP91363000F3] Pipeline destroyed! @0x7E056400BC90
+[05/27 17:36:48.322119][info][3817774][SensorBase.cpp:47] [CP91363000F3] SensorBase is destroyed
+[05/27 17:36:48.324870][info][3817774][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/27 17:36:48.324897][info][3817774][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/27 17:36:48.325059][info][3817774][SensorBase.cpp:47] [CP91363000F3] SensorBase is destroyed
+[05/27 17:36:48.331710][info][3817774][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/27 17:36:48.331720][info][3817774][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/27 17:36:57.692594][info][3819188][LinuxUsbPal.cpp:334] Create PollingDeviceWatcher!
+[05/27 17:36:57.692633][info][3819188][DeviceManager.cpp:25] Current found device(s): (3)
+[05/27 17:36:57.692638][info][3819188][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L3600003L, Connection: USB3.2
+[05/27 17:36:57.692640][info][3819188][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3, Connection: USB3.2
+[05/27 17:36:57.692642][info][3819188][DeviceManager.cpp:34] 	- Name: Gemini 336, PID: 0x0803, SN/ID: CP91363000F3, Connection: USB3.2
+[05/27 17:36:57.692645][info][3819188][DeviceManager.cpp:405] Enable net device enumeration: true
+[05/27 17:36:58.704869][info][3819188][DeviceManager.cpp:25] Current device(s) list: (3)
+[05/27 17:36:58.704929][info][3819188][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L3600003L, Connection: USB3.2
+[05/27 17:36:58.704933][info][3819188][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3, Connection: USB3.2
+[05/27 17:36:58.704936][info][3819188][DeviceManager.cpp:34] 	- Name: Gemini 336, PID: 0x0803, SN/ID: CP91363000F3, Connection: USB3.2
+[05/27 17:36:58.709541][info][3819193][G305Device.cpp:723] UVCAutoRebootOnFault=true for device: Gemini 305
+[05/27 17:36:58.717496][info][3819193][DeviceBase.cpp:665] key: AppSlot,value:1
+[05/27 17:36:58.717508][info][3819193][DeviceBase.cpp:665] key: HwType,value:S1
+[05/27 17:36:58.717511][info][3819193][DeviceBase.cpp:665] key: HwVer,value:V1.3
+[05/27 17:36:58.717513][info][3819193][DeviceBase.cpp:665] key: IspFwVer,value:20260401
+[05/27 17:36:58.717516][info][3819193][DeviceBase.cpp:665] key: IspNeedVer,value:20250920
+[05/27 17:36:58.717519][info][3819193][DeviceBase.cpp:665] key: PresetVer,value:0.0.9
+[05/27 17:36:58.911346][error][3819193][ObLibuvcDevicePort.cpp:282] setXu failed, error code=-1
+[05/27 17:36:59.011596][error][3819193][ObLibuvcDevicePort.cpp:282] setXu failed, error code=-4
+[05/27 17:36:59.111797][warning][3819193][ObException.cpp:32] A unrecoverable_exception has occurred!
+ - where: Protocol.cpp(64)
+ - msg: Request failed, statusCode: 8, msg: Device response size(0) < response header size(10), propertyId: 4024
+ - type: IO
+ - status: 1004
+[05/27 17:36:59.112194][error][3819193][G305AlgParamManager.cpp:149] Get depth to color profile list failed! Request failed, statusCode: 8, msg: Device response size(0) < response header size(10), propertyId: 4024
+[05/27 17:36:59.166118][error][3819193][ObLibuvcDevicePort.cpp:282] setXu failed, error code=-1
+[05/27 17:36:59.270178][error][3819193][ObLibuvcDevicePort.cpp:282] setXu failed, error code=-1
+[05/27 17:36:59.370389][warning][3819193][ObException.cpp:32] A unrecoverable_exception has occurred!
+ - where: Protocol.cpp(64)
+ - msg: Request failed, statusCode: 8, msg: Device response size(0) < response header size(10), propertyId: 4024
+ - type: IO
+ - status: 1004
+[05/27 17:36:59.370513][error][3819193][G305AlgParamManager.cpp:149] Get depth to color profile list failed! Request failed, statusCode: 8, msg: Device response size(0) < response header size(10), propertyId: 4024
+[05/27 17:36:59.374386][error][3819193][ObLibuvcDevicePort.cpp:282] setXu failed, error code=-1
+[05/27 17:36:59.403344][info][3819250][DeviceManager.cpp:332] Device changed! removed: 1, added: 0
+[05/27 17:36:59.403442][info][3819250][DeviceManager.cpp:25] Removed device(s) list: (1)
+[05/27 17:36:59.403454][info][3819250][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L3600003L, Connection: USB3.2
+[05/27 17:36:59.403463][info][3819250][DeviceManager.cpp:25] Current device(s) list: (2)
+[05/27 17:36:59.403467][info][3819250][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3, Connection: USB3.2
+[05/27 17:36:59.403470][info][3819250][DeviceManager.cpp:34] 	- Name: Gemini 336, PID: 0x0803, SN/ID: CP91363000F3, Connection: USB3.2
+[05/27 17:36:59.474600][error][3819193][ObLibuvcDevicePort.cpp:282] setXu failed, error code=-4
+[05/27 17:36:59.574817][warning][3819193][ObException.cpp:32] A unrecoverable_exception has occurred!
+ - where: Protocol.cpp(64)
+ - msg: Request failed, statusCode: 8, msg: Device response size(0) < response header size(10), propertyId: 4062
+ - type: IO
+ - status: 1004
+[05/27 17:36:59.574993][error][3819193][G305AlgParamManager.cpp:495] Get preset resolution mask failed! Request failed, statusCode: 8, msg: Device response size(0) < response header size(10), propertyId: 4062
+[05/27 17:36:59.575104][error][3819193][ObLibuvcDevicePort.cpp:282] setXu failed, error code=-4
+[05/27 17:36:59.675231][error][3819193][ObLibuvcDevicePort.cpp:282] setXu failed, error code=-4
+[05/27 17:36:59.775519][warning][3819193][ObException.cpp:32] A unrecoverable_exception has occurred!
+ - where: Protocol.cpp(64)
+ - msg: Request failed, statusCode: 8, msg: Device response size(0) < response header size(10), propertyId: 1043
+ - type: IO
+ - status: 1004
+[05/27 17:36:59.776525][info][3819193][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/27 17:36:59.776536][info][3819193][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/27 17:36:59.777584][warning][3819188][ObException.cpp:32] A unrecoverable_exception has occurred!
+ - where: UsbEnumeratorLibusb.cpp(554)
+ - msg: unsupported source port type!
+ - type: DEVICE_UNAVAILABLE
+ - status: 113
+[05/27 17:36:59.777692][warning][3819188][UsbEnumeratorLibusb.cpp:462] Execute failure! A libobsensor_exception has occurred!
+ - where: UsbEnumeratorLibusb.cpp(462):openUsbDevice
+ - msg: unsupported source port type!
+ - type: N11libobsensor23unrecoverable_exceptionE
+ - status: 113
+[05/27 17:36:59.777747][warning][3819188][ObException.cpp:32] A unrecoverable_exception has occurred!
+ - where: UsbEnumeratorLibusb.cpp(554)
+ - msg: unsupported source port type!
+ - type: DEVICE_UNAVAILABLE
+ - status: 113
+[05/27 17:36:59.777770][warning][3819188][UsbEnumeratorLibusb.cpp:462] Execute failure! A libobsensor_exception has occurred!
+ - where: UsbEnumeratorLibusb.cpp(462):openUsbDevice
+ - msg: unsupported source port type!
+ - type: N11libobsensor23unrecoverable_exceptionE
+ - status: 113
+[05/27 17:36:59.777781][warning][3819188][ObException.cpp:32] A unrecoverable_exception has occurred!
+ - where: LinuxUsbPal.cpp(317)
+ - msg: usbEnumerator openUsbDevice failed!
+ - type: DEVICE_UNAVAILABLE
+ - status: 113
+[05/27 17:36:59.777887][warning][3819188][DeviceBase.cpp:357] Execute failure! A libobsensor_exception has occurred!
+ - where: DeviceBase.cpp(357):getComponent
+ - msg: usbEnumerator openUsbDevice failed!
+ - type: N11libobsensor23unrecoverable_exceptionE
+ - status: 113
+[05/27 17:36:59.778065][warning][3819188][ObException.cpp:32] A unrecoverable_exception has occurred!
+ - where: UsbEnumeratorLibusb.cpp(554)
+ - msg: unsupported source port type!
+ - type: DEVICE_UNAVAILABLE
+ - status: 113
+[05/27 17:36:59.778089][warning][3819188][UsbEnumeratorLibusb.cpp:462] Execute failure! A libobsensor_exception has occurred!
+ - where: UsbEnumeratorLibusb.cpp(462):openUsbDevice
+ - msg: unsupported source port type!
+ - type: N11libobsensor23unrecoverable_exceptionE
+ - status: 113
+[05/27 17:36:59.778138][warning][3819188][ObException.cpp:32] A unrecoverable_exception has occurred!
+ - where: UsbEnumeratorLibusb.cpp(554)
+ - msg: unsupported source port type!
+ - type: DEVICE_UNAVAILABLE
+ - status: 113
+[05/27 17:36:59.778159][warning][3819188][UsbEnumeratorLibusb.cpp:462] Execute failure! A libobsensor_exception has occurred!
+ - where: UsbEnumeratorLibusb.cpp(462):openUsbDevice
+ - msg: unsupported source port type!
+ - type: N11libobsensor23unrecoverable_exceptionE
+ - status: 113
+[05/27 17:36:59.778168][warning][3819188][ObException.cpp:32] A unrecoverable_exception has occurred!
+ - where: LinuxUsbPal.cpp(317)
+ - msg: usbEnumerator openUsbDevice failed!
+ - type: DEVICE_UNAVAILABLE
+ - status: 113
+[05/27 17:36:59.778222][warning][3819188][DeviceBase.cpp:357] Execute failure! A libobsensor_exception has occurred!
+ - where: DeviceBase.cpp(357):getComponent
+ - msg: usbEnumerator openUsbDevice failed!
+ - type: N11libobsensor23unrecoverable_exceptionE
+ - status: 113
+[05/27 17:37:16.687879][info][3820733][LinuxUsbPal.cpp:334] Create PollingDeviceWatcher!
+[05/27 17:37:16.687921][info][3820733][DeviceManager.cpp:25] Current found device(s): (3)
+[05/27 17:37:16.687926][info][3820733][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L3600003L, Connection: USB3.2
+[05/27 17:37:16.687929][info][3820733][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3, Connection: USB3.2
+[05/27 17:37:16.687931][info][3820733][DeviceManager.cpp:34] 	- Name: Gemini 336, PID: 0x0803, SN/ID: CP91363000F3, Connection: USB3.2
+[05/27 17:37:16.687935][info][3820733][DeviceManager.cpp:405] Enable net device enumeration: true
+[05/27 17:37:17.691973][info][3820733][DeviceManager.cpp:25] Current device(s) list: (3)
+[05/27 17:37:17.692004][info][3820733][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L3600003L, Connection: USB3.2
+[05/27 17:37:17.692008][info][3820733][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3, Connection: USB3.2
+[05/27 17:37:17.692011][info][3820733][DeviceManager.cpp:34] 	- Name: Gemini 336, PID: 0x0803, SN/ID: CP91363000F3, Connection: USB3.2
+[05/27 17:37:17.696450][info][3820738][G305Device.cpp:723] UVCAutoRebootOnFault=true for device: Gemini 305
+[05/27 17:37:17.704482][info][3820738][DeviceBase.cpp:665] key: AppSlot,value:1
+[05/27 17:37:17.704490][info][3820738][DeviceBase.cpp:665] key: HwType,value:S1
+[05/27 17:37:17.704493][info][3820738][DeviceBase.cpp:665] key: HwVer,value:V1.3
+[05/27 17:37:17.704496][info][3820738][DeviceBase.cpp:665] key: IspFwVer,value:20260401
+[05/27 17:37:17.704499][info][3820738][DeviceBase.cpp:665] key: IspNeedVer,value:20250920
+[05/27 17:37:17.704502][info][3820738][DeviceBase.cpp:665] key: PresetVer,value:0.0.9
+[05/27 17:37:17.916059][info][3820738][DeviceManager.cpp:199] Device created successfully! Name: Gemini 305, PID: 0x0840, SN/ID: CV2L3600003L FW: 1.0.52
+[05/27 17:37:17.919320][info][3820733][G305Device.cpp:723] UVCAutoRebootOnFault=true for device: Gemini 305
+[05/27 17:37:17.928241][info][3820733][DeviceBase.cpp:665] key: AppSlot,value:1
+[05/27 17:37:17.928253][info][3820733][DeviceBase.cpp:665] key: HwType,value:S1
+[05/27 17:37:17.928256][info][3820733][DeviceBase.cpp:665] key: HwVer,value:V1.3
+[05/27 17:37:17.928259][info][3820733][DeviceBase.cpp:665] key: IspFwVer,value:20260401
+[05/27 17:37:17.928262][info][3820733][DeviceBase.cpp:665] key: IspNeedVer,value:20250920
+[05/27 17:37:17.928265][info][3820733][DeviceBase.cpp:665] key: PresetVer,value:0.0.9
+[05/27 17:37:18.147944][info][3820733][DeviceManager.cpp:199] Device created successfully! Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3 FW: 1.0.52
+[05/27 17:37:18.148292][info][3820738][Pipeline.cpp:54] [CV2L3600003L] Pipeline created with device: {name: Gemini 305, sn: CV2L3600003L}, @0x7500040217F0
+[05/27 17:37:18.153000][info][3820733][G330Device.cpp:566] UVCAutoRebootOnFault=true for device: Gemini 336
+[05/27 17:37:18.156048][info][3820733][DeviceBase.cpp:665] key: AppSlot,value:2
+[05/27 17:37:18.156056][info][3820733][DeviceBase.cpp:665] key: HwType,value:R1
+[05/27 17:37:18.156059][info][3820733][DeviceBase.cpp:665] key: HwVer,value:V1.1
+[05/27 17:37:18.156061][info][3820733][DeviceBase.cpp:665] key: IspFwVer,value:20241125
+[05/27 17:37:18.156064][info][3820733][DeviceBase.cpp:665] key: IspNeedVer,value:20241125
+[05/27 17:37:18.156067][info][3820733][DeviceBase.cpp:665] key: PresetVer,value:1.1.9
+[05/27 17:37:18.335669][info][3820733][DeviceManager.cpp:199] Device created successfully! Name: Gemini 336, PID: 0x0803, SN/ID: CP91363000F3 FW: 1.4.60
+[05/27 17:37:18.343095][info][3820733][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/27 17:37:18.343103][info][3820733][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/27 17:37:18.353634][info][3820733][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/27 17:37:18.353647][info][3820733][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/27 17:37:18.354377][info][3820733][Pipeline.cpp:54] [CP91363000F3] Pipeline created with device: {name: Gemini 336, sn: CP91363000F3}, @0x750014149CB0
+[05/27 17:37:19.246797][info][3820733][Pipeline.cpp:228] [CP91363000F3] Check and set config done!
+[05/27 17:37:19.247594][info][3820733][Pipeline.cpp:266] [CP91363000F3] Try to start streams!
+[05/27 17:37:19.247622][info][3820733][VideoSensor.cpp:58] [CP91363000F3] Try to start stream: {type: Color, format: RGB, width: 640, height: 480, fps: 30}
+[05/27 17:37:19.247640][info][3820733][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STOPPED to STARTING@Color
+[05/27 17:37:19.247649][info][3820733][VideoSensor.cpp:127] [CP91363000F3] Start backend stream: {type: Color, format: YUYV, width: 640, height: 480, fps: 30}
+[05/27 17:37:19.250940][info][3820733][VideoSensor.cpp:58] [CP91363000F3] Try to start stream: {type: Depth, format: Y16, width: 640, height: 480, fps: 30}
+[05/27 17:37:19.250963][info][3820733][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STOPPED to STARTING@Depth
+[05/27 17:37:19.250972][info][3820733][VideoSensor.cpp:127] [CP91363000F3] Start backend stream: {type: Depth, format: Z16, width: 640, height: 480, fps: 30}
+[05/27 17:37:19.266337][info][3820733][Pipeline.cpp:293] [CP91363000F3] Start streams done!
+[05/27 17:37:19.266344][info][3820733][Pipeline.cpp:250] [CP91363000F3] Pipeline start done!
+[05/27 17:37:19.354917][info][3820856][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STARTING to STREAMING@Depth
+[05/27 17:37:19.449074][info][3820738][Pipeline.cpp:228] [CV2L3600003L] Check and set config done!
+[05/27 17:37:19.451187][info][3820738][Pipeline.cpp:266] [CV2L3600003L] Try to start streams!
+[05/27 17:37:19.451203][info][3820738][VideoSensor.cpp:58] [CV2L3600003L] Try to start stream: {type: Color, format: RGB, width: 640, height: 480, fps: 30}
+[05/27 17:37:19.451215][info][3820738][SensorBase.cpp:210] [CV2L3600003L] Stream state changed from STOPPED to STARTING@Color
+[05/27 17:37:19.451221][info][3820738][VideoSensor.cpp:127] [CV2L3600003L] Start backend stream: {type: Color, format: YUYV, width: 640, height: 480, fps: 30}
+[05/27 17:37:19.455354][info][3820738][VideoSensor.cpp:58] [CV2L3600003L] Try to start stream: {type: Depth, format: Y16, width: 640, height: 480, fps: 30}
+[05/27 17:37:19.469556][info][3820738][SensorBase.cpp:210] [CV2L3600003L] Stream state changed from STOPPED to STARTING@Depth
+[05/27 17:37:19.469571][info][3820738][VideoSensor.cpp:127] [CV2L3600003L] Start backend stream: {type: Depth, format: Z16, width: 640, height: 480, fps: 30}
+[05/27 17:37:19.474006][info][3820738][Pipeline.cpp:293] [CV2L3600003L] Start streams done!
+[05/27 17:37:19.474012][info][3820738][Pipeline.cpp:250] [CV2L3600003L] Pipeline start done!
+[05/27 17:37:19.782501][info][3820855][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STARTING to STREAMING@Color
+[05/27 17:37:20.145933][info][3820878][DeviceManager.cpp:332] Device changed! removed: 1, added: 0
+[05/27 17:37:20.146031][warning][3820878][DeviceBase.cpp:207] Device is deactivated or disconnected while there are still sensors streaming!
+[05/27 17:37:20.146256][info][3820878][DeviceManager.cpp:25] Removed device(s) list: (1)
+[05/27 17:37:20.146265][info][3820878][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L3600003L, Connection: USB3.2
+[05/27 17:37:20.146273][info][3820878][DeviceManager.cpp:25] Current device(s) list: (2)
+[05/27 17:37:20.146276][info][3820878][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3, Connection: USB3.2
+[05/27 17:37:20.146278][info][3820878][DeviceManager.cpp:34] 	- Name: Gemini 336, PID: 0x0803, SN/ID: CP91363000F3, Connection: USB3.2
+[05/27 17:37:20.474347][warning][3820738][Pipeline.cpp:335] [CV2L3600003L] Wait for frame timeout, you can try to increase the wait time! current timeout=1000
+[05/27 17:37:20.476772][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:20.527280][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:20.577539][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:20.627746][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:20.678013][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:20.728231][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:21.386180][info][3821005][DeviceManager.cpp:332] Device changed! removed: 0, added: 1
+[05/27 17:37:21.386241][info][3821005][DeviceManager.cpp:25] Current device(s) list: (3)
+[05/27 17:37:21.386250][info][3821005][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3, Connection: USB3.2
+[05/27 17:37:21.386255][info][3821005][DeviceManager.cpp:34] 	- Name: Gemini 336, PID: 0x0803, SN/ID: CP91363000F3, Connection: USB3.2
+[05/27 17:37:21.386259][info][3821005][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L3600003L, Connection: USB3.2
+[05/27 17:37:21.728451][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:21.778663][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:21.828868][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:21.879112][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:21.929353][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:21.979591][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:22.979827][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:23.030075][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:23.080292][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:23.130511][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:23.180719][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:23.230980][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:23.294791][info][3821048][DeviceManager.cpp:332] Device changed! removed: 1, added: 0
+[05/27 17:37:23.294820][info][3821048][DeviceManager.cpp:25] Removed device(s) list: (1)
+[05/27 17:37:23.294831][info][3821048][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L3600003L, Connection: USB3.2
+[05/27 17:37:23.294841][info][3821048][DeviceManager.cpp:25] Current device(s) list: (2)
+[05/27 17:37:23.294845][info][3821048][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3, Connection: USB3.2
+[05/27 17:37:23.294849][info][3821048][DeviceManager.cpp:34] 	- Name: Gemini 336, PID: 0x0803, SN/ID: CP91363000F3, Connection: USB3.2
+[05/27 17:37:24.231225][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:24.281448][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:24.331711][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:24.356902][info][3820856][VideoSensor.cpp:153] [CP91363000F3] Depth backend frame callback, frameRate=30.175858fps
+[05/27 17:37:24.381977][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:24.393723][info][3820857][SensorBase.cpp:379] [CP91363000F3] Depth Streaming... frameRate=30.218687fps
+[05/27 17:37:24.432213][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:24.474944][warning][3821006][Pipeline.cpp:335] [CV2L3600003L] Wait for frame timeout, you can try to increase the wait time! current timeout=1000 [**3 logs in 4000ms, last: 17:37:23.475001**]
+[05/27 17:37:24.482510][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:24.532699][error][3820740][UsbEnumeratorLibusb.cpp:166] Failed to get string descriptor 10: error=No such device (it may have been disconnected)
+[05/27 17:37:24.532769][error][3820740][UsbEnumeratorLibusb.cpp:424] Failed to query USB device serial number
+[05/27 17:37:24.532905][error][3820740][UsbEnumeratorLibusb.cpp:166] Failed to get string descriptor 3: error=No such device (it may have been disconnected)
+[05/27 17:37:24.532932][error][3820740][UsbEnumeratorLibusb.cpp:440] Failed to query USB device interface name. SN: 
+[05/27 17:37:24.532979][error][3820740][UsbEnumeratorLibusb.cpp:166] Failed to get string descriptor 11: error=No such device (it may have been disconnected)
+[05/27 17:37:24.532997][error][3820740][UsbEnumeratorLibusb.cpp:440] Failed to query USB device interface name. SN: 
+[05/27 17:37:24.533044][error][3820740][UsbEnumeratorLibusb.cpp:166] Failed to get string descriptor 12: error=No such device (it may have been disconnected)
+[05/27 17:37:24.533062][error][3820740][UsbEnumeratorLibusb.cpp:440] Failed to query USB device interface name. SN: 
+[05/27 17:37:24.533704][info][3821120][DeviceManager.cpp:332] Device changed! removed: 0, added: 1
+[05/27 17:37:24.533803][info][3821120][DeviceManager.cpp:25] Current device(s) list: (3)
+[05/27 17:37:24.533815][info][3821120][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3, Connection: USB3.2
+[05/27 17:37:24.533818][info][3821120][DeviceManager.cpp:34] 	- Name: Gemini 336, PID: 0x0803, SN/ID: CP91363000F3, Connection: USB3.2
+[05/27 17:37:24.533822][info][3821120][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: , Connection: USB3.2
+[05/27 17:37:24.786606][info][3820855][VideoSensor.cpp:153] [CP91363000F3] Color backend frame callback, frameRate=30.175858fps
+[05/27 17:37:24.787572][info][3820864][SensorBase.cpp:379] [CP91363000F3] Color Streaming... frameRate=30.193962fps
+[05/27 17:37:24.909552][info][3821128][DeviceManager.cpp:332] Device changed! removed: 1, added: 0
+[05/27 17:37:24.909580][info][3821128][DeviceManager.cpp:25] Removed device(s) list: (1)
+[05/27 17:37:24.909591][info][3821128][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: , Connection: USB3.2
+[05/27 17:37:24.909601][info][3821128][DeviceManager.cpp:25] Current device(s) list: (2)
+[05/27 17:37:24.909604][info][3821128][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3, Connection: USB3.2
+[05/27 17:37:24.909607][info][3821128][DeviceManager.cpp:34] 	- Name: Gemini 336, PID: 0x0803, SN/ID: CP91363000F3, Connection: USB3.2
+[05/27 17:37:25.482707][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:25.533127][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:25.583371][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:25.633559][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:25.683763][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:25.733937][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:26.150468][info][3821196][DeviceManager.cpp:332] Device changed! removed: 0, added: 1
+[05/27 17:37:26.150537][info][3821196][DeviceManager.cpp:25] Current device(s) list: (3)
+[05/27 17:37:26.150548][info][3821196][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3, Connection: USB3.2
+[05/27 17:37:26.150551][info][3821196][DeviceManager.cpp:34] 	- Name: Gemini 336, PID: 0x0803, SN/ID: CP91363000F3, Connection: USB3.2
+[05/27 17:37:26.150554][info][3821196][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L3600003L, Connection: USB3.2
+[05/27 17:37:26.734136][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:26.784328][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:26.834515][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:26.884718][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:26.934942][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:26.985218][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:27.985431][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:28.035652][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:28.085898][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:28.136116][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:28.186318][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:28.236496][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:29.236713][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:29.286940][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:29.337143][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:29.362909][info][3820856][VideoSensor.cpp:153] [CP91363000F3] Depth backend frame callback, frameRate=29.964043fps
+[05/27 17:37:29.387342][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:29.399491][info][3820857][SensorBase.cpp:379] [CP91363000F3] Depth Streaming... frameRate=29.964043fps
+[05/27 17:37:29.437544][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:29.487784][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:29.792544][info][3820855][VideoSensor.cpp:153] [CP91363000F3] Color backend frame callback, frameRate=29.964043fps
+[05/27 17:37:29.793501][info][3820864][SensorBase.cpp:379] [CP91363000F3] Color Streaming... frameRate=29.964043fps
+[05/27 17:37:30.475562][warning][3821119][Pipeline.cpp:335] [CV2L3600003L] Wait for frame timeout, you can try to increase the wait time! current timeout=1000 [**6 logs in 6000ms, last: 17:37:29.476150**]
+[05/27 17:37:30.488047][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:30.538254][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:30.588462][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:30.638709][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:30.688930][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:30.739134][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:31.739355][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:31.789580][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:31.839783][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:31.889988][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:31.940193][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:31.990439][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:32.990652][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:33.040889][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:33.091124][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:33.141384][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:33.191609][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:33.241809][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:34.242140][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:34.292364][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:34.342563][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:34.368803][info][3820856][VideoSensor.cpp:153] [CP91363000F3] Depth backend frame callback, frameRate=29.964043fps
+[05/27 17:37:34.392762][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:34.405599][info][3820857][SensorBase.cpp:379] [CP91363000F3] Depth Streaming... frameRate=29.964043fps
+[05/27 17:37:34.442969][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:34.493248][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:34.798622][info][3820855][VideoSensor.cpp:153] [CP91363000F3] Color backend frame callback, frameRate=29.964043fps
+[05/27 17:37:34.799711][info][3820864][SensorBase.cpp:379] [CP91363000F3] Color Streaming... frameRate=29.964043fps
+[05/27 17:37:35.493494][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:35.543770][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:35.593979][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:35.644206][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:35.694418][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:35.744724][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:36.744953][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:36.795219][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:36.845422][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:36.895622][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:36.945821][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:36.996036][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:37.996249][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:38.046477][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:38.096686][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:38.146902][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:38.197155][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:38.247355][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:39.247568][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:39.297824][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:39.348045][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:39.374698][info][3820856][VideoSensor.cpp:153] [CP91363000F3] Depth backend frame callback, frameRate=29.964043fps
+[05/27 17:37:39.398321][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:39.411452][info][3820857][SensorBase.cpp:379] [CP91363000F3] Depth Streaming... frameRate=29.964043fps
+[05/27 17:37:39.448621][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:39.498984][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:39.804394][info][3820855][VideoSensor.cpp:153] [CP91363000F3] Color backend frame callback, frameRate=29.964043fps
+[05/27 17:37:39.805367][info][3820864][SensorBase.cpp:379] [CP91363000F3] Color Streaming... frameRate=29.964043fps
+[05/27 17:37:40.499187][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:40.549397][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:40.599605][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:40.649795][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:40.700047][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:40.750243][warning][3820777][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:41.117762][info][3820733][Pipeline.cpp:367] [CP91363000F3] Try to stop pipeline!
+[05/27 17:37:41.117791][info][3820733][Pipeline.cpp:343] [CP91363000F3] Try to stop streams!
+[05/27 17:37:41.117828][info][3820733][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STREAMING to STOPPING@Depth
+[05/27 17:37:41.149269][info][3820738][Pipeline.cpp:367] [CV2L3600003L] Try to stop pipeline!
+[05/27 17:37:41.149283][info][3820738][Pipeline.cpp:343] [CV2L3600003L] Try to stop streams!
+[05/27 17:37:41.149315][warning][3820738][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:2
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:41.149758][info][3820738][Pipeline.cpp:367] [CV2L3600003L] Try to stop pipeline!
+[05/27 17:37:41.149762][info][3820738][Pipeline.cpp:343] [CV2L3600003L] Try to stop streams!
+[05/27 17:37:41.149773][warning][3820738][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:2
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:41.149844][info][3820738][Pipeline.cpp:367] [CV2L3600003L] Try to stop pipeline!
+[05/27 17:37:41.149846][info][3820738][Pipeline.cpp:343] [CV2L3600003L] Try to stop streams!
+[05/27 17:37:41.149853][warning][3820738][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:2
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:41.149921][warning][3820738][Pipeline.cpp:61] [CV2L3600003L] Execute failure! A libobsensor_exception has occurred!
+ - where: Pipeline.cpp(61):~Pipeline
+ - msg: Device is deactivated/disconnected! DeviceComponentId:2
+ - type: N11libobsensor21recoverable_exceptionE
+ - status: 108
+[05/27 17:37:41.149939][info][3820738][Pipeline.cpp:65] [CV2L3600003L] Pipeline destroyed! @0x7500040217F0
+[05/27 17:37:41.149952][info][3820738][SensorBase.cpp:210] [CV2L3600003L] Stream state changed from STARTING to STOPPING@Color
+[05/27 17:37:41.150458][warning][3820738][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:41.150543][warning][3820738][VideoSensor.cpp:251] [CV2L3600003L] Failed to send stop stream vendor command: Device is deactivated/disconnected! DeviceComponentId:0
+[05/27 17:37:41.150555][info][3820738][SensorBase.cpp:210] [CV2L3600003L] Stream state changed from STOPPING to STOPPED@Color
+[05/27 17:37:41.150644][info][3820738][SensorBase.cpp:47] [CV2L3600003L] SensorBase is destroyed
+[05/27 17:37:41.150741][info][3820738][SensorBase.cpp:210] [CV2L3600003L] Stream state changed from STARTING to STOPPING@Depth
+[05/27 17:37:41.151268][warning][3820738][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(330)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[05/27 17:37:41.151346][warning][3820738][VideoSensor.cpp:251] [CV2L3600003L] Failed to send stop stream vendor command: Device is deactivated/disconnected! DeviceComponentId:0
+[05/27 17:37:41.151361][info][3820738][SensorBase.cpp:210] [CV2L3600003L] Stream state changed from STOPPING to STOPPED@Depth
+[05/27 17:37:41.151769][info][3820738][SensorBase.cpp:47] [CV2L3600003L] SensorBase is destroyed
+[05/27 17:37:41.181220][info][3820738][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/27 17:37:41.181232][info][3820738][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/27 17:37:41.181370][info][3820738][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/27 17:37:41.181372][info][3820738][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/27 17:37:41.181784][info][3820733][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STOPPING to STOPPED@Depth
+[05/27 17:37:41.182222][info][3820733][Pipeline.cpp:357] [CP91363000F3] Sensor stream stopped, sensorType=Depth
+[05/27 17:37:41.182253][info][3820733][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STREAMING to STOPPING@Color
+[05/27 17:37:41.227757][info][3820733][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STOPPING to STOPPED@Color
+[05/27 17:37:41.228467][info][3820733][Pipeline.cpp:357] [CP91363000F3] Sensor stream stopped, sensorType=Color
+[05/27 17:37:41.228478][info][3820733][Pipeline.cpp:363] [CP91363000F3] Stop streams done!
+[05/27 17:37:41.228899][info][3820733][Pipeline.cpp:392] [CP91363000F3] Stop pipeline done!
+[05/27 17:37:41.228997][info][3820733][Pipeline.cpp:65] [CP91363000F3] Pipeline destroyed! @0x750014149CB0
+[05/27 17:37:41.229243][info][3820733][SensorBase.cpp:47] [CP91363000F3] SensorBase is destroyed
+[05/27 17:37:41.230844][info][3820733][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/27 17:37:41.230848][info][3820733][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/27 17:37:41.231025][info][3820733][SensorBase.cpp:47] [CP91363000F3] SensorBase is destroyed
+[05/27 17:37:41.237764][info][3820733][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/27 17:37:41.237770][info][3820733][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/27 17:37:41.245850][warning][3821265][Pipeline.cpp:335] [CV2L3600003L] Wait for frame timeout, you can try to increase the wait time! current timeout=1000 [**171 logs in 10770ms, last: 17:37:41.149213**]
+[05/27 17:37:49.910781][info][3822382][LinuxUsbPal.cpp:334] Create PollingDeviceWatcher!
+[05/27 17:37:49.910821][info][3822382][DeviceManager.cpp:25] Current found device(s): (3)
+[05/27 17:37:49.910826][info][3822382][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L3600003L, Connection: USB3.2
+[05/27 17:37:49.910828][info][3822382][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3, Connection: USB3.2
+[05/27 17:37:49.910830][info][3822382][DeviceManager.cpp:34] 	- Name: Gemini 336, PID: 0x0803, SN/ID: CP91363000F3, Connection: USB3.2
+[05/27 17:37:49.910834][info][3822382][DeviceManager.cpp:405] Enable net device enumeration: true
+[05/27 17:37:50.927959][info][3822382][DeviceManager.cpp:25] Current device(s) list: (3)
+[05/27 17:37:50.927990][info][3822382][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L3600003L, Connection: USB3.2
+[05/27 17:37:50.927994][info][3822382][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3, Connection: USB3.2
+[05/27 17:37:50.927998][info][3822382][DeviceManager.cpp:34] 	- Name: Gemini 336, PID: 0x0803, SN/ID: CP91363000F3, Connection: USB3.2
+[05/27 17:37:50.932599][info][3822387][G305Device.cpp:723] UVCAutoRebootOnFault=true for device: Gemini 305
+[05/27 17:37:50.939034][info][3822387][DeviceBase.cpp:665] key: AppSlot,value:1
+[05/27 17:37:50.939045][info][3822387][DeviceBase.cpp:665] key: HwType,value:S1
+[05/27 17:37:50.939049][info][3822387][DeviceBase.cpp:665] key: HwVer,value:V1.3
+[05/27 17:37:50.939051][info][3822387][DeviceBase.cpp:665] key: IspFwVer,value:20260401
+[05/27 17:37:50.939054][info][3822387][DeviceBase.cpp:665] key: IspNeedVer,value:20250920
+[05/27 17:37:50.939057][info][3822387][DeviceBase.cpp:665] key: PresetVer,value:0.0.9
+[05/27 17:37:51.153937][info][3822387][DeviceManager.cpp:199] Device created successfully! Name: Gemini 305, PID: 0x0840, SN/ID: CV2L3600003L FW: 1.0.52
+[05/27 17:37:51.158561][info][3822382][G305Device.cpp:723] UVCAutoRebootOnFault=true for device: Gemini 305
+[05/27 17:37:51.168055][info][3822382][DeviceBase.cpp:665] key: AppSlot,value:1
+[05/27 17:37:51.168068][info][3822382][DeviceBase.cpp:665] key: HwType,value:S1
+[05/27 17:37:51.168072][info][3822382][DeviceBase.cpp:665] key: HwVer,value:V1.3
+[05/27 17:37:51.168076][info][3822382][DeviceBase.cpp:665] key: IspFwVer,value:20260401
+[05/27 17:37:51.168080][info][3822382][DeviceBase.cpp:665] key: IspNeedVer,value:20250920
+[05/27 17:37:51.168084][info][3822382][DeviceBase.cpp:665] key: PresetVer,value:0.0.9
+[05/27 17:37:51.384113][info][3822382][DeviceManager.cpp:199] Device created successfully! Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3 FW: 1.0.52
+[05/27 17:37:51.384465][info][3822387][Pipeline.cpp:54] [CV2L3600003L] Pipeline created with device: {name: Gemini 305, sn: CV2L3600003L}, @0x7D31F0021810
+[05/27 17:37:51.387587][info][3822382][G330Device.cpp:566] UVCAutoRebootOnFault=true for device: Gemini 336
+[05/27 17:37:51.389154][info][3822382][DeviceBase.cpp:665] key: AppSlot,value:2
+[05/27 17:37:51.389162][info][3822382][DeviceBase.cpp:665] key: HwType,value:R1
+[05/27 17:37:51.389166][info][3822382][DeviceBase.cpp:665] key: HwVer,value:V1.1
+[05/27 17:37:51.389170][info][3822382][DeviceBase.cpp:665] key: IspFwVer,value:20241125
+[05/27 17:37:51.389174][info][3822382][DeviceBase.cpp:665] key: IspNeedVer,value:20241125
+[05/27 17:37:51.389177][info][3822382][DeviceBase.cpp:665] key: PresetVer,value:1.1.9
+[05/27 17:37:51.572304][info][3822382][DeviceManager.cpp:199] Device created successfully! Name: Gemini 336, PID: 0x0803, SN/ID: CP91363000F3 FW: 1.4.60
+[05/27 17:37:51.577097][info][3822382][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/27 17:37:51.577109][info][3822382][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/27 17:37:51.586368][info][3822382][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/27 17:37:51.586374][info][3822382][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/27 17:37:51.586731][info][3822382][Pipeline.cpp:54] [CP91363000F3] Pipeline created with device: {name: Gemini 336, sn: CP91363000F3}, @0x7D3200149CC0
+[05/27 17:37:52.808686][info][3822382][Pipeline.cpp:228] [CP91363000F3] Check and set config done!
+[05/27 17:37:52.809577][info][3822382][Pipeline.cpp:266] [CP91363000F3] Try to start streams!
+[05/27 17:37:52.809606][info][3822382][VideoSensor.cpp:58] [CP91363000F3] Try to start stream: {type: Color, format: RGB, width: 640, height: 480, fps: 30}
+[05/27 17:37:52.809625][info][3822382][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STOPPED to STARTING@Color
+[05/27 17:37:52.809635][info][3822382][VideoSensor.cpp:127] [CP91363000F3] Start backend stream: {type: Color, format: YUYV, width: 640, height: 480, fps: 30}
+[05/27 17:37:52.813077][info][3822382][VideoSensor.cpp:58] [CP91363000F3] Try to start stream: {type: Depth, format: Y16, width: 640, height: 480, fps: 30}
+[05/27 17:37:52.813100][info][3822382][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STOPPED to STARTING@Depth
+[05/27 17:37:52.813108][info][3822382][VideoSensor.cpp:127] [CP91363000F3] Start backend stream: {type: Depth, format: Z16, width: 640, height: 480, fps: 30}
+[05/27 17:37:52.816356][info][3822382][Pipeline.cpp:293] [CP91363000F3] Start streams done!
+[05/27 17:37:52.816360][info][3822382][Pipeline.cpp:250] [CP91363000F3] Pipeline start done!
+[05/27 17:37:52.865942][info][3822539][DeviceManager.cpp:332] Device changed! removed: 1, added: 0
+[05/27 17:37:52.867918][error][3822387][ObLibuvcDevicePort.cpp:282] setXu failed, error code=-4
+[05/27 17:37:52.919480][info][3822537][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STARTING to STREAMING@Depth
+[05/27 17:37:52.968121][error][3822387][ObLibuvcDevicePort.cpp:282] setXu failed, error code=-4
+[05/27 17:37:53.068315][warning][3822387][ObException.cpp:32] A unrecoverable_exception has occurred!
+ - where: Protocol.cpp(64)
+ - msg: Request failed, statusCode: 8, msg: Device response size(0) < response header size(10), propertyId: 85
+ - type: IO
+ - status: 1004
+[05/27 17:37:53.069103][info][3822387][SensorBase.cpp:47] [CV2L3600003L] SensorBase is destroyed
+[05/27 17:37:53.069142][warning][3822387][DeviceBase.cpp:357] Execute failure! A libobsensor_exception has occurred!
+ - where: DeviceBase.cpp(357):getComponent
+ - msg: Request failed, statusCode: 8, msg: Device response size(0) < response header size(10), propertyId: 85
+ - type: N11libobsensor23unrecoverable_exceptionE
+ - status: 1004
+[05/27 17:37:53.069522][info][3822387][Pipeline.cpp:65] [CV2L3600003L] Pipeline destroyed! @0x7D31F0021810
+[05/27 17:37:53.069534][error][3822425][ObLibuvcDevicePort.cpp:282] setXu failed, error code=-4
+[05/27 17:37:53.169791][error][3822425][ObLibuvcDevicePort.cpp:282] setXu failed, error code=-4
+[05/27 17:37:53.270028][warning][3822425][ObException.cpp:32] A unrecoverable_exception has occurred!
+ - where: Protocol.cpp(64)
+ - msg: Request failed, statusCode: 8, msg: Device response size(0) < response header size(10), propertyId: 1037
+ - type: IO
+ - status: 1004
+[05/27 17:37:53.270515][info][3822539][SensorBase.cpp:47] [CV2L3600003L] SensorBase is destroyed
+[05/27 17:37:53.320998][info][3822539][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/27 17:37:53.321010][info][3822539][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/27 17:37:53.321050][info][3822539][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/27 17:37:53.321052][info][3822539][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/27 17:37:53.321303][info][3822539][DeviceManager.cpp:25] Removed device(s) list: (1)
+[05/27 17:37:53.321312][info][3822539][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L3600003L, Connection: USB3.2
+[05/27 17:37:53.321322][info][3822539][DeviceManager.cpp:25] Current device(s) list: (2)
+[05/27 17:37:53.321325][info][3822539][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3, Connection: USB3.2
+[05/27 17:37:53.321328][info][3822539][DeviceManager.cpp:34] 	- Name: Gemini 336, PID: 0x0803, SN/ID: CP91363000F3, Connection: USB3.2
+[05/27 17:37:53.353284][info][3822536][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STARTING to STREAMING@Color
+[05/27 17:37:54.106031][info][3822685][DeviceManager.cpp:332] Device changed! removed: 0, added: 1
+[05/27 17:37:54.106093][info][3822685][DeviceManager.cpp:25] Current device(s) list: (3)
+[05/27 17:37:54.106102][info][3822685][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3, Connection: USB3.2
+[05/27 17:37:54.106105][info][3822685][DeviceManager.cpp:34] 	- Name: Gemini 336, PID: 0x0803, SN/ID: CP91363000F3, Connection: USB3.2
+[05/27 17:37:54.106108][info][3822685][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L3600003L, Connection: USB3.2
+[05/27 17:37:57.921214][info][3822537][VideoSensor.cpp:153] [CP91363000F3] Depth backend frame callback, frameRate=30.169830fps
+[05/27 17:37:57.958017][info][3822548][SensorBase.cpp:379] [CP91363000F3] Depth Streaming... frameRate=30.218687fps
+[05/27 17:37:58.384464][info][3822536][VideoSensor.cpp:153] [CP91363000F3] Color backend frame callback, frameRate=30.013912fps
+[05/27 17:37:58.385496][info][3822598][SensorBase.cpp:379] [CP91363000F3] Color Streaming... frameRate=30.031822fps
+[05/27 17:38:02.927121][info][3822537][VideoSensor.cpp:153] [CP91363000F3] Depth backend frame callback, frameRate=29.964043fps
+[05/27 17:38:02.963744][info][3822548][SensorBase.cpp:379] [CP91363000F3] Depth Streaming... frameRate=29.970030fps
+[05/27 17:38:03.390101][info][3822536][VideoSensor.cpp:153] [CP91363000F3] Color backend frame callback, frameRate=29.964043fps
+[05/27 17:38:03.391057][info][3822598][SensorBase.cpp:379] [CP91363000F3] Color Streaming... frameRate=29.964043fps
+[05/27 17:38:04.537431][info][3822382][Pipeline.cpp:367] [CP91363000F3] Try to stop pipeline!
+[05/27 17:38:04.537460][info][3822382][Pipeline.cpp:343] [CP91363000F3] Try to stop streams!
+[05/27 17:38:04.537499][info][3822382][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STREAMING to STOPPING@Depth
+[05/27 17:38:04.605648][info][3822382][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STOPPING to STOPPED@Depth
+[05/27 17:38:04.605980][info][3822382][Pipeline.cpp:357] [CP91363000F3] Sensor stream stopped, sensorType=Depth
+[05/27 17:38:04.606012][info][3822382][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STREAMING to STOPPING@Color
+[05/27 17:38:04.656621][info][3822382][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STOPPING to STOPPED@Color
+[05/27 17:38:04.657411][info][3822382][Pipeline.cpp:357] [CP91363000F3] Sensor stream stopped, sensorType=Color
+[05/27 17:38:04.657423][info][3822382][Pipeline.cpp:363] [CP91363000F3] Stop streams done!
+[05/27 17:38:04.658245][info][3822382][Pipeline.cpp:392] [CP91363000F3] Stop pipeline done!
+[05/27 17:38:04.658359][info][3822382][Pipeline.cpp:65] [CP91363000F3] Pipeline destroyed! @0x7D3200149CC0
+[05/27 17:38:04.658619][info][3822382][SensorBase.cpp:47] [CP91363000F3] SensorBase is destroyed
+[05/27 17:38:04.661188][info][3822382][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/27 17:38:04.661199][info][3822382][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/27 17:38:04.661374][info][3822382][SensorBase.cpp:47] [CP91363000F3] SensorBase is destroyed
+[05/27 17:38:04.668374][info][3822382][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/27 17:38:04.668382][info][3822382][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/27 17:38:21.695988][info][3824047][LinuxUsbPal.cpp:334] Create PollingDeviceWatcher!
+[05/27 17:38:21.696028][info][3824047][DeviceManager.cpp:25] Current found device(s): (2)
+[05/27 17:38:21.696032][info][3824047][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3, Connection: USB3.2
+[05/27 17:38:21.696035][info][3824047][DeviceManager.cpp:34] 	- Name: Gemini 336, PID: 0x0803, SN/ID: CP91363000F3, Connection: USB3.2
+[05/27 17:38:21.696038][info][3824047][DeviceManager.cpp:405] Enable net device enumeration: true
+[05/27 17:38:22.706543][info][3824047][DeviceManager.cpp:25] Current device(s) list: (2)
+[05/27 17:38:22.706576][info][3824047][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3, Connection: USB3.2
+[05/27 17:38:22.706580][info][3824047][DeviceManager.cpp:34] 	- Name: Gemini 336, PID: 0x0803, SN/ID: CP91363000F3, Connection: USB3.2
+[05/27 17:38:22.712519][info][3824052][G305Device.cpp:723] UVCAutoRebootOnFault=true for device: Gemini 305
+[05/27 17:38:22.722629][info][3824052][DeviceBase.cpp:665] key: AppSlot,value:1
+[05/27 17:38:22.722640][info][3824052][DeviceBase.cpp:665] key: HwType,value:S1
+[05/27 17:38:22.722643][info][3824052][DeviceBase.cpp:665] key: HwVer,value:V1.3
+[05/27 17:38:22.722646][info][3824052][DeviceBase.cpp:665] key: IspFwVer,value:20260401
+[05/27 17:38:22.722649][info][3824052][DeviceBase.cpp:665] key: IspNeedVer,value:20250920
+[05/27 17:38:22.722651][info][3824052][DeviceBase.cpp:665] key: PresetVer,value:0.0.9
+[05/27 17:38:22.881815][info][3824133][DeviceManager.cpp:332] Device changed! removed: 0, added: 1
+[05/27 17:38:22.881905][info][3824133][DeviceManager.cpp:25] Current device(s) list: (3)
+[05/27 17:38:22.881917][info][3824133][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3, Connection: USB3.2
+[05/27 17:38:22.881921][info][3824133][DeviceManager.cpp:34] 	- Name: Gemini 336, PID: 0x0803, SN/ID: CP91363000F3, Connection: USB3.2
+[05/27 17:38:22.881923][info][3824133][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L3600003L, Connection: USB3.2
+[05/27 17:38:22.939551][info][3824052][DeviceManager.cpp:199] Device created successfully! Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3 FW: 1.0.52
+[05/27 17:38:22.944565][info][3824047][G330Device.cpp:566] UVCAutoRebootOnFault=true for device: Gemini 336
+[05/27 17:38:22.947013][info][3824047][DeviceBase.cpp:665] key: AppSlot,value:2
+[05/27 17:38:22.947021][info][3824047][DeviceBase.cpp:665] key: HwType,value:R1
+[05/27 17:38:22.947023][info][3824047][DeviceBase.cpp:665] key: HwVer,value:V1.1
+[05/27 17:38:22.947026][info][3824047][DeviceBase.cpp:665] key: IspFwVer,value:20241125
+[05/27 17:38:22.947029][info][3824047][DeviceBase.cpp:665] key: IspNeedVer,value:20241125
+[05/27 17:38:22.947031][info][3824047][DeviceBase.cpp:665] key: PresetVer,value:1.1.9
+[05/27 17:38:23.124809][info][3824047][DeviceManager.cpp:199] Device created successfully! Name: Gemini 336, PID: 0x0803, SN/ID: CP91363000F3 FW: 1.4.60
+[05/27 17:38:23.133514][info][3824047][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/27 17:38:23.133525][info][3824047][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/27 17:38:23.142968][info][3824047][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/27 17:38:23.142974][info][3824047][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/27 17:38:23.143761][info][3824047][Pipeline.cpp:54] [CP91363000F3] Pipeline created with device: {name: Gemini 336, sn: CP91363000F3}, @0x7CD5C000BC50
+[05/27 17:38:23.247075][info][3824047][Pipeline.cpp:228] [CP91363000F3] Check and set config done!
+[05/27 17:38:23.247449][info][3824047][Pipeline.cpp:266] [CP91363000F3] Try to start streams!
+[05/27 17:38:23.247461][info][3824047][VideoSensor.cpp:58] [CP91363000F3] Try to start stream: {type: Color, format: RGB, width: 640, height: 480, fps: 30}
+[05/27 17:38:23.247472][info][3824047][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STOPPED to STARTING@Color
+[05/27 17:38:23.247477][info][3824047][VideoSensor.cpp:127] [CP91363000F3] Start backend stream: {type: Color, format: YUYV, width: 640, height: 480, fps: 30}
+[05/27 17:38:23.249185][info][3824047][VideoSensor.cpp:58] [CP91363000F3] Try to start stream: {type: Depth, format: Y16, width: 640, height: 480, fps: 30}
+[05/27 17:38:23.249198][info][3824047][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STOPPED to STARTING@Depth
+[05/27 17:38:23.249202][info][3824047][VideoSensor.cpp:127] [CP91363000F3] Start backend stream: {type: Depth, format: Z16, width: 640, height: 480, fps: 30}
+[05/27 17:38:23.251475][info][3824047][Pipeline.cpp:293] [CP91363000F3] Start streams done!
+[05/27 17:38:23.251478][info][3824047][Pipeline.cpp:250] [CP91363000F3] Pipeline start done!
+[05/27 17:38:23.354929][info][3824181][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STARTING to STREAMING@Depth
+[05/27 17:38:23.789269][info][3824180][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STARTING to STREAMING@Color
+[05/27 17:38:24.829492][info][3824293][DeviceManager.cpp:332] Device changed! removed: 1, added: 0
+[05/27 17:38:24.829586][info][3824293][DeviceManager.cpp:25] Removed device(s) list: (1)
+[05/27 17:38:24.829597][info][3824293][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L3600003L, Connection: USB3.2
+[05/27 17:38:24.829608][info][3824293][DeviceManager.cpp:25] Current device(s) list: (2)
+[05/27 17:38:24.829611][info][3824293][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3, Connection: USB3.2
+[05/27 17:38:24.829614][info][3824293][DeviceManager.cpp:34] 	- Name: Gemini 336, PID: 0x0803, SN/ID: CP91363000F3, Connection: USB3.2
+[05/27 17:38:26.070075][error][3824054][UsbEnumeratorLibusb.cpp:166] Failed to get string descriptor 10: error=Input/Output Error
+[05/27 17:38:26.070162][error][3824054][UsbEnumeratorLibusb.cpp:424] Failed to query USB device serial number
+[05/27 17:38:26.074533][error][3824054][UsbEnumeratorLibusb.cpp:166] Failed to get string descriptor 3: error=Input/Output Error
+[05/27 17:38:26.074591][error][3824054][UsbEnumeratorLibusb.cpp:440] Failed to query USB device interface name. SN: 
+[05/27 17:38:26.078371][error][3824054][UsbEnumeratorLibusb.cpp:166] Failed to get string descriptor 11: error=Input/Output Error
+[05/27 17:38:26.078429][error][3824054][UsbEnumeratorLibusb.cpp:440] Failed to query USB device interface name. SN: 
+[05/27 17:38:26.082392][error][3824054][UsbEnumeratorLibusb.cpp:166] Failed to get string descriptor 12: error=Input/Output Error
+[05/27 17:38:26.082450][error][3824054][UsbEnumeratorLibusb.cpp:440] Failed to query USB device interface name. SN: 
+[05/27 17:38:26.082975][info][3824359][DeviceManager.cpp:332] Device changed! removed: 0, added: 1
+[05/27 17:38:26.083002][info][3824359][DeviceManager.cpp:25] Current device(s) list: (3)
+[05/27 17:38:26.083012][info][3824359][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3, Connection: USB3.2
+[05/27 17:38:26.083016][info][3824359][DeviceManager.cpp:34] 	- Name: Gemini 336, PID: 0x0803, SN/ID: CP91363000F3, Connection: USB3.2
+[05/27 17:38:26.083020][info][3824359][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: , Connection: USB3.2
+[05/27 17:38:26.165725][info][3824365][DeviceManager.cpp:332] Device changed! removed: 1, added: 0
+[05/27 17:38:26.165753][info][3824365][DeviceManager.cpp:25] Removed device(s) list: (1)
+[05/27 17:38:26.165765][info][3824365][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: , Connection: USB3.2
+[05/27 17:38:26.165774][info][3824365][DeviceManager.cpp:25] Current device(s) list: (2)
+[05/27 17:38:26.165778][info][3824365][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3, Connection: USB3.2
+[05/27 17:38:26.165783][info][3824365][DeviceManager.cpp:34] 	- Name: Gemini 336, PID: 0x0803, SN/ID: CP91363000F3, Connection: USB3.2
+[05/27 17:38:27.406434][info][3824448][DeviceManager.cpp:332] Device changed! removed: 0, added: 1
+[05/27 17:38:27.406476][info][3824448][DeviceManager.cpp:25] Current device(s) list: (3)
+[05/27 17:38:27.406486][info][3824448][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3, Connection: USB3.2
+[05/27 17:38:27.406490][info][3824448][DeviceManager.cpp:34] 	- Name: Gemini 336, PID: 0x0803, SN/ID: CP91363000F3, Connection: USB3.2
+[05/27 17:38:27.406494][info][3824448][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L3600003L, Connection: USB3.2
+[05/27 17:38:28.357533][info][3824181][VideoSensor.cpp:153] [CP91363000F3] Depth backend frame callback, frameRate=30.175858fps
+[05/27 17:38:28.394456][info][3824191][SensorBase.cpp:379] [CP91363000F3] Depth Streaming... frameRate=30.218687fps
+[05/27 17:38:28.820663][info][3824180][VideoSensor.cpp:153] [CP91363000F3] Color backend frame callback, frameRate=30.013912fps
+[05/27 17:38:28.821611][info][3824197][SensorBase.cpp:379] [CP91363000F3] Color Streaming... frameRate=30.025850fps
+[05/27 17:38:28.981820][info][3824481][DeviceManager.cpp:332] Device changed! removed: 1, added: 0
+[05/27 17:38:28.981848][info][3824481][DeviceManager.cpp:25] Removed device(s) list: (1)
+[05/27 17:38:28.981860][info][3824481][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L3600003L, Connection: USB3.2
+[05/27 17:38:28.981870][info][3824481][DeviceManager.cpp:25] Current device(s) list: (2)
+[05/27 17:38:28.981892][info][3824481][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3, Connection: USB3.2
+[05/27 17:38:28.981897][info][3824481][DeviceManager.cpp:34] 	- Name: Gemini 336, PID: 0x0803, SN/ID: CP91363000F3, Connection: USB3.2
+[05/27 17:38:29.332014][info][3824047][Pipeline.cpp:367] [CP91363000F3] Try to stop pipeline!
+[05/27 17:38:29.332039][info][3824047][Pipeline.cpp:343] [CP91363000F3] Try to stop streams!
+[05/27 17:38:29.332076][info][3824047][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STREAMING to STOPPING@Depth
+[05/27 17:38:29.394459][info][3824047][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STOPPING to STOPPED@Depth
+[05/27 17:38:29.394819][info][3824047][Pipeline.cpp:357] [CP91363000F3] Sensor stream stopped, sensorType=Depth
+[05/27 17:38:29.394851][info][3824047][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STREAMING to STOPPING@Color
+[05/27 17:38:29.448151][info][3824047][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STOPPING to STOPPED@Color
+[05/27 17:38:29.448776][info][3824047][Pipeline.cpp:357] [CP91363000F3] Sensor stream stopped, sensorType=Color
+[05/27 17:38:29.448787][info][3824047][Pipeline.cpp:363] [CP91363000F3] Stop streams done!
+[05/27 17:38:29.449751][info][3824047][Pipeline.cpp:392] [CP91363000F3] Stop pipeline done!
+[05/27 17:38:29.449863][info][3824047][Pipeline.cpp:65] [CP91363000F3] Pipeline destroyed! @0x7CD5C000BC50
+[05/27 17:38:29.450126][info][3824047][SensorBase.cpp:47] [CP91363000F3] SensorBase is destroyed
+[05/27 17:38:29.451857][info][3824047][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/27 17:38:29.451885][info][3824047][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/27 17:38:29.452069][info][3824047][SensorBase.cpp:47] [CP91363000F3] SensorBase is destroyed
+[05/27 17:38:29.458520][info][3824047][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/27 17:38:29.458526][info][3824047][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/27 17:41:43.614343][info][3827387][LinuxUsbPal.cpp:334] Create PollingDeviceWatcher!
+[05/27 17:41:43.614400][info][3827387][DeviceManager.cpp:25] Current found device(s): (3)
+[05/27 17:41:43.614407][info][3827387][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L3600003L, Connection: USB3.2
+[05/27 17:41:43.614411][info][3827387][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3, Connection: USB3.2
+[05/27 17:41:43.614413][info][3827387][DeviceManager.cpp:34] 	- Name: Gemini 336, PID: 0x0803, SN/ID: CP91363000F3, Connection: USB3.2
+[05/27 17:41:43.614419][info][3827387][DeviceManager.cpp:405] Enable net device enumeration: true
+[05/27 17:41:44.187241][info][3827421][DeviceManager.cpp:332] Device changed! removed: 1, added: 0
+[05/27 17:41:44.187342][info][3827421][DeviceManager.cpp:25] Removed device(s) list: (1)
+[05/27 17:41:44.187351][info][3827421][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L3600003L, Connection: USB3.2
+[05/27 17:41:44.187359][info][3827421][DeviceManager.cpp:25] Current device(s) list: (2)
+[05/27 17:41:44.187362][info][3827421][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3, Connection: USB3.2
+[05/27 17:41:44.187365][info][3827421][DeviceManager.cpp:34] 	- Name: Gemini 336, PID: 0x0803, SN/ID: CP91363000F3, Connection: USB3.2
+[05/27 17:41:44.629563][info][3827387][DeviceManager.cpp:25] Current device(s) list: (2)
+[05/27 17:41:44.629584][info][3827387][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3, Connection: USB3.2
+[05/27 17:41:44.629588][info][3827387][DeviceManager.cpp:34] 	- Name: Gemini 336, PID: 0x0803, SN/ID: CP91363000F3, Connection: USB3.2
+[05/27 17:41:44.635452][info][3827392][G305Device.cpp:723] UVCAutoRebootOnFault=true for device: Gemini 305
+[05/27 17:41:44.642985][info][3827392][DeviceBase.cpp:665] key: AppSlot,value:1
+[05/27 17:41:44.642996][info][3827392][DeviceBase.cpp:665] key: HwType,value:S1
+[05/27 17:41:44.643000][info][3827392][DeviceBase.cpp:665] key: HwVer,value:V1.3
+[05/27 17:41:44.643004][info][3827392][DeviceBase.cpp:665] key: IspFwVer,value:20260401
+[05/27 17:41:44.643007][info][3827392][DeviceBase.cpp:665] key: IspNeedVer,value:20250920
+[05/27 17:41:44.643010][info][3827392][DeviceBase.cpp:665] key: PresetVer,value:0.0.9
+[05/27 17:41:44.863773][info][3827392][DeviceManager.cpp:199] Device created successfully! Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3 FW: 1.0.52
+[05/27 17:41:44.868183][info][3827387][G330Device.cpp:566] UVCAutoRebootOnFault=true for device: Gemini 336
+[05/27 17:41:44.870295][info][3827387][DeviceBase.cpp:665] key: AppSlot,value:2
+[05/27 17:41:44.870302][info][3827387][DeviceBase.cpp:665] key: HwType,value:R1
+[05/27 17:41:44.870305][info][3827387][DeviceBase.cpp:665] key: HwVer,value:V1.1
+[05/27 17:41:44.870307][info][3827387][DeviceBase.cpp:665] key: IspFwVer,value:20241125
+[05/27 17:41:44.870310][info][3827387][DeviceBase.cpp:665] key: IspNeedVer,value:20241125
+[05/27 17:41:44.870313][info][3827387][DeviceBase.cpp:665] key: PresetVer,value:1.1.9
+[05/27 17:41:45.057256][info][3827387][DeviceManager.cpp:199] Device created successfully! Name: Gemini 336, PID: 0x0803, SN/ID: CP91363000F3 FW: 1.4.60
+[05/27 17:41:45.064587][info][3827387][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/27 17:41:45.064599][info][3827387][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/27 17:41:45.077898][info][3827387][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/27 17:41:45.077909][info][3827387][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/27 17:41:45.078703][info][3827387][Pipeline.cpp:54] [CP91363000F3] Pipeline created with device: {name: Gemini 336, sn: CP91363000F3}, @0x7893FC00BC90
+[05/27 17:41:45.184700][info][3827387][Pipeline.cpp:228] [CP91363000F3] Check and set config done!
+[05/27 17:41:45.185543][info][3827387][Pipeline.cpp:266] [CP91363000F3] Try to start streams!
+[05/27 17:41:45.185563][info][3827387][VideoSensor.cpp:58] [CP91363000F3] Try to start stream: {type: Color, format: RGB, width: 640, height: 480, fps: 30}
+[05/27 17:41:45.185576][info][3827387][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STOPPED to STARTING@Color
+[05/27 17:41:45.185582][info][3827387][VideoSensor.cpp:127] [CP91363000F3] Start backend stream: {type: Color, format: YUYV, width: 640, height: 480, fps: 30}
+[05/27 17:41:45.188351][info][3827387][VideoSensor.cpp:58] [CP91363000F3] Try to start stream: {type: Depth, format: Y16, width: 640, height: 480, fps: 30}
+[05/27 17:41:45.188368][info][3827387][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STOPPED to STARTING@Depth
+[05/27 17:41:45.188374][info][3827387][VideoSensor.cpp:127] [CP91363000F3] Start backend stream: {type: Depth, format: Z16, width: 640, height: 480, fps: 30}
+[05/27 17:41:45.203062][info][3827387][Pipeline.cpp:293] [CP91363000F3] Start streams done!
+[05/27 17:41:45.203067][info][3827387][Pipeline.cpp:250] [CP91363000F3] Pipeline start done!
+[05/27 17:41:45.293496][info][3827559][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STARTING to STREAMING@Depth
+[05/27 17:41:45.430685][info][3827568][DeviceManager.cpp:332] Device changed! removed: 0, added: 1
+[05/27 17:41:45.430761][info][3827568][DeviceManager.cpp:25] Current device(s) list: (3)
+[05/27 17:41:45.430770][info][3827568][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3, Connection: USB3.2
+[05/27 17:41:45.430774][info][3827568][DeviceManager.cpp:34] 	- Name: Gemini 336, PID: 0x0803, SN/ID: CP91363000F3, Connection: USB3.2
+[05/27 17:41:45.430777][info][3827568][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L3600003L, Connection: USB3.2
+[05/27 17:41:45.720781][info][3827558][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STARTING to STREAMING@Color
+[05/27 17:41:47.897921][info][3827690][DeviceManager.cpp:332] Device changed! removed: 1, added: 0
+[05/27 17:41:47.897984][info][3827690][DeviceManager.cpp:25] Removed device(s) list: (1)
+[05/27 17:41:47.897995][info][3827690][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L3600003L, Connection: USB3.2
+[05/27 17:41:47.898006][info][3827690][DeviceManager.cpp:25] Current device(s) list: (2)
+[05/27 17:41:47.898010][info][3827690][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3, Connection: USB3.2
+[05/27 17:41:47.898014][info][3827690][DeviceManager.cpp:34] 	- Name: Gemini 336, PID: 0x0803, SN/ID: CP91363000F3, Connection: USB3.2
+[05/27 17:41:49.202254][info][3827764][DeviceManager.cpp:332] Device changed! removed: 0, added: 1
+[05/27 17:41:49.202349][info][3827764][DeviceManager.cpp:25] Current device(s) list: (3)
+[05/27 17:41:49.202359][info][3827764][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3, Connection: USB3.2
+[05/27 17:41:49.202364][info][3827764][DeviceManager.cpp:34] 	- Name: Gemini 336, PID: 0x0803, SN/ID: CP91363000F3, Connection: USB3.2
+[05/27 17:41:49.202369][info][3827764][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L3600003L, Connection: USB3.2
+[05/27 17:41:50.295209][info][3827559][VideoSensor.cpp:153] [CP91363000F3] Depth backend frame callback, frameRate=30.175858fps
+[05/27 17:41:50.331942][info][3827566][SensorBase.cpp:379] [CP91363000F3] Depth Streaming... frameRate=30.218687fps
+[05/27 17:41:50.725171][info][3827558][VideoSensor.cpp:153] [CP91363000F3] Color backend frame callback, frameRate=30.169830fps
+[05/27 17:41:50.726166][info][3827571][SensorBase.cpp:379] [CP91363000F3] Color Streaming... frameRate=30.187925fps
+[05/27 17:41:53.372103][info][3827387][Pipeline.cpp:367] [CP91363000F3] Try to stop pipeline!
+[05/27 17:41:53.372131][info][3827387][Pipeline.cpp:343] [CP91363000F3] Try to stop streams!
+[05/27 17:41:53.372169][info][3827387][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STREAMING to STOPPING@Depth
+[05/27 17:41:53.430522][info][3827387][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STOPPING to STOPPED@Depth
+[05/27 17:41:53.430855][info][3827387][Pipeline.cpp:357] [CP91363000F3] Sensor stream stopped, sensorType=Depth
+[05/27 17:41:53.430903][info][3827387][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STREAMING to STOPPING@Color
+[05/27 17:41:53.486527][info][3827387][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STOPPING to STOPPED@Color
+[05/27 17:41:53.487287][info][3827387][Pipeline.cpp:357] [CP91363000F3] Sensor stream stopped, sensorType=Color
+[05/27 17:41:53.487300][info][3827387][Pipeline.cpp:363] [CP91363000F3] Stop streams done!
+[05/27 17:41:53.488181][info][3827387][Pipeline.cpp:392] [CP91363000F3] Stop pipeline done!
+[05/27 17:41:53.488295][info][3827387][Pipeline.cpp:65] [CP91363000F3] Pipeline destroyed! @0x7893FC00BC90
+[05/27 17:41:53.488551][info][3827387][SensorBase.cpp:47] [CP91363000F3] SensorBase is destroyed
+[05/27 17:41:53.492213][info][3827387][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/27 17:41:53.492217][info][3827387][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/27 17:41:53.492380][info][3827387][SensorBase.cpp:47] [CP91363000F3] SensorBase is destroyed
+[05/27 17:41:53.500642][info][3827387][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/27 17:41:53.500648][info][3827387][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/27 17:42:14.599749][info][3829020][LinuxUsbPal.cpp:334] Create PollingDeviceWatcher!
+[05/27 17:42:14.599792][info][3829020][DeviceManager.cpp:25] Current found device(s): (3)
+[05/27 17:42:14.599797][info][3829020][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3, Connection: USB3.2
+[05/27 17:42:14.599799][info][3829020][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L3600003L, Connection: USB3.2
+[05/27 17:42:14.599801][info][3829020][DeviceManager.cpp:34] 	- Name: Gemini 336, PID: 0x0803, SN/ID: CP91363000F3, Connection: USB3.2
+[05/27 17:42:14.599805][info][3829020][DeviceManager.cpp:405] Enable net device enumeration: true
+[05/27 17:42:15.624847][info][3829020][DeviceManager.cpp:25] Current device(s) list: (3)
+[05/27 17:42:15.624897][info][3829020][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3, Connection: USB3.2
+[05/27 17:42:15.624902][info][3829020][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L3600003L, Connection: USB3.2
+[05/27 17:42:15.624905][info][3829020][DeviceManager.cpp:34] 	- Name: Gemini 336, PID: 0x0803, SN/ID: CP91363000F3, Connection: USB3.2
+[05/27 17:42:15.629904][info][3829025][G305Device.cpp:723] UVCAutoRebootOnFault=true for device: Gemini 305
+[05/27 17:42:15.637440][info][3829025][DeviceBase.cpp:665] key: AppSlot,value:1
+[05/27 17:42:15.637448][info][3829025][DeviceBase.cpp:665] key: HwType,value:S1
+[05/27 17:42:15.637451][info][3829025][DeviceBase.cpp:665] key: HwVer,value:V1.3
+[05/27 17:42:15.637454][info][3829025][DeviceBase.cpp:665] key: IspFwVer,value:20260401
+[05/27 17:42:15.637457][info][3829025][DeviceBase.cpp:665] key: IspNeedVer,value:20250920
+[05/27 17:42:15.637459][info][3829025][DeviceBase.cpp:665] key: PresetVer,value:0.0.9
+[05/27 17:42:15.856745][info][3829025][DeviceManager.cpp:199] Device created successfully! Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3 FW: 1.0.52
+[05/27 17:42:15.860712][info][3829020][G305Device.cpp:723] UVCAutoRebootOnFault=true for device: Gemini 305
+[05/27 17:42:15.867624][info][3829020][DeviceBase.cpp:665] key: AppSlot,value:1
+[05/27 17:42:15.867635][info][3829020][DeviceBase.cpp:665] key: HwType,value:S1
+[05/27 17:42:15.867638][info][3829020][DeviceBase.cpp:665] key: HwVer,value:V1.3
+[05/27 17:42:15.867641][info][3829020][DeviceBase.cpp:665] key: IspFwVer,value:20260401
+[05/27 17:42:15.867644][info][3829020][DeviceBase.cpp:665] key: IspNeedVer,value:20250920
+[05/27 17:42:15.867647][info][3829020][DeviceBase.cpp:665] key: PresetVer,value:0.0.9
+[05/27 17:42:16.082202][info][3829020][DeviceManager.cpp:199] Device created successfully! Name: Gemini 305, PID: 0x0840, SN/ID: CV2L3600003L FW: 1.0.52
+[05/27 17:42:16.082680][info][3829025][Pipeline.cpp:54] [CV2L3600003L] Pipeline created with device: {name: Gemini 305, sn: CV2L3600003L}, @0x7745A80217F0
+[05/27 17:42:16.086940][info][3829020][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/27 17:42:16.086948][info][3829020][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/27 17:42:16.093806][info][3829020][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/27 17:42:16.093815][info][3829020][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/27 17:42:16.097208][info][3829020][G330Device.cpp:566] UVCAutoRebootOnFault=true for device: Gemini 336
+[05/27 17:42:16.098708][info][3829020][DeviceBase.cpp:665] key: AppSlot,value:2
+[05/27 17:42:16.098721][info][3829020][DeviceBase.cpp:665] key: HwType,value:R1
+[05/27 17:42:16.098727][info][3829020][DeviceBase.cpp:665] key: HwVer,value:V1.1
+[05/27 17:42:16.098731][info][3829020][DeviceBase.cpp:665] key: IspFwVer,value:20241125
+[05/27 17:42:16.098737][info][3829020][DeviceBase.cpp:665] key: IspNeedVer,value:20241125
+[05/27 17:42:16.098742][info][3829020][DeviceBase.cpp:665] key: PresetVer,value:1.1.9
+[05/27 17:42:16.281597][info][3829020][DeviceManager.cpp:199] Device created successfully! Name: Gemini 336, PID: 0x0803, SN/ID: CP91363000F3 FW: 1.4.60
+[05/27 17:42:16.282160][info][3829020][Pipeline.cpp:54] [CP91363000F3] Pipeline created with device: {name: Gemini 336, sn: CP91363000F3}, @0x7745B4185D40
+[05/27 17:42:17.309231][info][3829020][Pipeline.cpp:228] [CP91363000F3] Check and set config done!
+[05/27 17:42:17.310211][info][3829020][Pipeline.cpp:266] [CP91363000F3] Try to start streams!
+[05/27 17:42:17.310239][info][3829020][VideoSensor.cpp:58] [CP91363000F3] Try to start stream: {type: Color, format: RGB, width: 640, height: 480, fps: 30}
+[05/27 17:42:17.310259][info][3829020][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STOPPED to STARTING@Color
+[05/27 17:42:17.310268][info][3829020][VideoSensor.cpp:127] [CP91363000F3] Start backend stream: {type: Color, format: YUYV, width: 640, height: 480, fps: 30}
+[05/27 17:42:17.314120][info][3829020][VideoSensor.cpp:58] [CP91363000F3] Try to start stream: {type: Depth, format: Y16, width: 640, height: 480, fps: 30}
+[05/27 17:42:17.314143][info][3829020][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STOPPED to STARTING@Depth
+[05/27 17:42:17.314151][info][3829020][VideoSensor.cpp:127] [CP91363000F3] Start backend stream: {type: Depth, format: Z16, width: 640, height: 480, fps: 30}
+[05/27 17:42:17.329570][info][3829020][Pipeline.cpp:293] [CP91363000F3] Start streams done!
+[05/27 17:42:17.329579][info][3829020][Pipeline.cpp:250] [CP91363000F3] Pipeline start done!
+[05/27 17:42:17.418116][info][3829145][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STARTING to STREAMING@Depth
+[05/27 17:42:17.469006][info][3829025][Pipeline.cpp:228] [CV2L3600003L] Check and set config done!
+[05/27 17:42:17.470769][info][3829025][Pipeline.cpp:266] [CV2L3600003L] Try to start streams!
+[05/27 17:42:17.470784][info][3829025][VideoSensor.cpp:58] [CV2L3600003L] Try to start stream: {type: Color, format: RGB, width: 640, height: 480, fps: 30}
+[05/27 17:42:17.470796][info][3829025][SensorBase.cpp:210] [CV2L3600003L] Stream state changed from STOPPED to STARTING@Color
+[05/27 17:42:17.470801][info][3829025][VideoSensor.cpp:127] [CV2L3600003L] Start backend stream: {type: Color, format: YUYV, width: 640, height: 480, fps: 30}
+[05/27 17:42:17.474505][info][3829025][VideoSensor.cpp:58] [CV2L3600003L] Try to start stream: {type: Depth, format: Y16, width: 640, height: 480, fps: 30}
+[05/27 17:42:17.488707][info][3829025][SensorBase.cpp:210] [CV2L3600003L] Stream state changed from STOPPED to STARTING@Depth
+[05/27 17:42:17.488720][info][3829025][VideoSensor.cpp:127] [CV2L3600003L] Start backend stream: {type: Depth, format: Z16, width: 640, height: 480, fps: 30}
+[05/27 17:42:17.491745][info][3829025][Pipeline.cpp:293] [CV2L3600003L] Start streams done!
+[05/27 17:42:17.491750][info][3829025][Pipeline.cpp:250] [CV2L3600003L] Pipeline start done!
+[05/27 17:42:17.845897][info][3829144][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STARTING to STREAMING@Color
+[05/27 17:42:18.006175][info][3829149][SensorBase.cpp:210] [CV2L3600003L] Stream state changed from STARTING to STREAMING@Depth
+[05/27 17:42:18.066841][info][3829148][SensorBase.cpp:210] [CV2L3600003L] Stream state changed from STARTING to STREAMING@Color
+[05/27 17:42:22.420363][info][3829145][VideoSensor.cpp:153] [CP91363000F3] Depth backend frame callback, frameRate=30.169830fps
+[05/27 17:42:22.457594][info][3829146][SensorBase.cpp:379] [CP91363000F3] Depth Streaming... frameRate=30.212681fps
+[05/27 17:42:22.850217][info][3829144][VideoSensor.cpp:153] [CP91363000F3] Color backend frame callback, frameRate=30.169830fps
+[05/27 17:42:22.851224][info][3829153][SensorBase.cpp:379] [CP91363000F3] Color Streaming... frameRate=30.193962fps
+[05/27 17:42:23.006702][info][3829149][VideoSensor.cpp:153] [CV2L3600003L] Depth backend frame callback, frameRate=30.169830fps
+[05/27 17:42:23.040482][info][3829157][SensorBase.cpp:379] [CV2L3600003L] Depth Streaming... frameRate=30.200676fps
+[05/27 17:42:23.072063][info][3829148][VideoSensor.cpp:153] [CV2L3600003L] Color backend frame callback, frameRate=30.163803fps
+[05/27 17:42:23.073005][info][3829166][SensorBase.cpp:379] [CV2L3600003L] Color Streaming... frameRate=30.175858fps
+[05/27 17:42:27.426394][info][3829145][VideoSensor.cpp:153] [CP91363000F3] Depth backend frame callback, frameRate=29.964043fps
+[05/27 17:42:27.463635][info][3829146][SensorBase.cpp:379] [CP91363000F3] Depth Streaming... frameRate=29.964043fps
+[05/27 17:42:27.856693][info][3829144][VideoSensor.cpp:153] [CP91363000F3] Color backend frame callback, frameRate=29.964043fps
+[05/27 17:42:27.857646][info][3829153][SensorBase.cpp:379] [CP91363000F3] Color Streaming... frameRate=29.964043fps
+[05/27 17:42:28.012838][info][3829149][VideoSensor.cpp:153] [CV2L3600003L] Depth backend frame callback, frameRate=29.964043fps
+[05/27 17:42:28.046913][info][3829157][SensorBase.cpp:379] [CV2L3600003L] Depth Streaming... frameRate=29.964043fps
+[05/27 17:42:28.078246][info][3829148][VideoSensor.cpp:153] [CV2L3600003L] Color backend frame callback, frameRate=29.964043fps
+[05/27 17:42:28.079319][info][3829166][SensorBase.cpp:379] [CV2L3600003L] Color Streaming... frameRate=29.964043fps
+[05/27 17:42:32.432586][info][3829145][VideoSensor.cpp:153] [CP91363000F3] Depth backend frame callback, frameRate=29.964043fps
+[05/27 17:42:32.469461][info][3829146][SensorBase.cpp:379] [CP91363000F3] Depth Streaming... frameRate=29.964043fps
+[05/27 17:42:32.862904][info][3829144][VideoSensor.cpp:153] [CP91363000F3] Color backend frame callback, frameRate=29.964043fps
+[05/27 17:42:32.864001][info][3829153][SensorBase.cpp:379] [CP91363000F3] Color Streaming... frameRate=29.958059fps
+[05/27 17:42:33.018752][info][3829149][VideoSensor.cpp:153] [CV2L3600003L] Depth backend frame callback, frameRate=29.964043fps
+[05/27 17:42:33.052619][info][3829157][SensorBase.cpp:379] [CV2L3600003L] Depth Streaming... frameRate=29.964043fps
+[05/27 17:42:33.084154][info][3829148][VideoSensor.cpp:153] [CV2L3600003L] Color backend frame callback, frameRate=29.964043fps
+[05/27 17:42:33.085224][info][3829166][SensorBase.cpp:379] [CV2L3600003L] Color Streaming... frameRate=29.964043fps
+[05/27 17:42:37.438604][info][3829145][VideoSensor.cpp:153] [CP91363000F3] Depth backend frame callback, frameRate=29.964043fps
+[05/27 17:42:37.475569][info][3829146][SensorBase.cpp:379] [CP91363000F3] Depth Streaming... frameRate=29.964043fps
+[05/27 17:42:37.868928][info][3829144][VideoSensor.cpp:153] [CP91363000F3] Color backend frame callback, frameRate=29.958059fps
+[05/27 17:42:37.869919][info][3829153][SensorBase.cpp:379] [CP91363000F3] Color Streaming... frameRate=29.964043fps
+[05/27 17:42:38.012418][info][3829020][Pipeline.cpp:367] [CP91363000F3] Try to stop pipeline!
+[05/27 17:42:38.012453][info][3829020][Pipeline.cpp:343] [CP91363000F3] Try to stop streams!
+[05/27 17:42:38.012498][info][3829020][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STREAMING to STOPPING@Depth
+[05/27 17:42:38.024819][info][3829149][VideoSensor.cpp:153] [CV2L3600003L] Depth backend frame callback, frameRate=29.964043fps
+[05/27 17:42:38.039143][info][3829025][Pipeline.cpp:367] [CV2L3600003L] Try to stop pipeline!
+[05/27 17:42:38.039155][info][3829025][Pipeline.cpp:343] [CV2L3600003L] Try to stop streams!
+[05/27 17:42:38.039191][info][3829025][SensorBase.cpp:210] [CV2L3600003L] Stream state changed from STREAMING to STOPPING@Depth
+[05/27 17:42:38.071608][info][3829020][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STOPPING to STOPPED@Depth
+[05/27 17:42:38.071951][info][3829020][Pipeline.cpp:357] [CP91363000F3] Sensor stream stopped, sensorType=Depth
+[05/27 17:42:38.071984][info][3829020][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STREAMING to STOPPING@Color
+[05/27 17:42:38.117992][info][3829025][SensorBase.cpp:210] [CV2L3600003L] Stream state changed from STOPPING to STOPPED@Depth
+[05/27 17:42:38.118415][info][3829025][Pipeline.cpp:357] [CV2L3600003L] Sensor stream stopped, sensorType=Depth
+[05/27 17:42:38.118449][info][3829025][SensorBase.cpp:210] [CV2L3600003L] Stream state changed from STREAMING to STOPPING@Color
+[05/27 17:42:38.130185][info][3829020][SensorBase.cpp:210] [CP91363000F3] Stream state changed from STOPPING to STOPPED@Color
+[05/27 17:42:38.131320][info][3829020][Pipeline.cpp:357] [CP91363000F3] Sensor stream stopped, sensorType=Color
+[05/27 17:42:38.131333][info][3829020][Pipeline.cpp:363] [CP91363000F3] Stop streams done!
+[05/27 17:42:38.131913][info][3829020][Pipeline.cpp:392] [CP91363000F3] Stop pipeline done!
+[05/27 17:42:38.132016][info][3829020][Pipeline.cpp:65] [CP91363000F3] Pipeline destroyed! @0x7745B4185D40
+[05/27 17:42:38.132258][info][3829020][SensorBase.cpp:47] [CP91363000F3] SensorBase is destroyed
+[05/27 17:42:38.133944][info][3829020][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/27 17:42:38.133948][info][3829020][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/27 17:42:38.134110][info][3829020][SensorBase.cpp:47] [CP91363000F3] SensorBase is destroyed
+[05/27 17:42:38.141514][info][3829020][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/27 17:42:38.141521][info][3829020][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/27 17:42:38.164740][info][3829025][SensorBase.cpp:210] [CV2L3600003L] Stream state changed from STOPPING to STOPPED@Color
+[05/27 17:42:38.165211][info][3829025][Pipeline.cpp:357] [CV2L3600003L] Sensor stream stopped, sensorType=Color
+[05/27 17:42:38.165217][info][3829025][Pipeline.cpp:363] [CV2L3600003L] Stop streams done!
+[05/27 17:42:38.166712][info][3829025][Pipeline.cpp:392] [CV2L3600003L] Stop pipeline done!
+[05/27 17:42:38.166830][info][3829025][Pipeline.cpp:65] [CV2L3600003L] Pipeline destroyed! @0x7745A80217F0
+[05/27 17:42:38.167278][info][3829025][SensorBase.cpp:47] [CV2L3600003L] SensorBase is destroyed
+[05/27 17:42:38.168738][info][3829025][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/27 17:42:38.168742][info][3829025][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/27 17:42:38.169228][info][3829025][SensorBase.cpp:47] [CV2L3600003L] SensorBase is destroyed
+[05/27 17:42:38.174150][info][3829025][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/27 17:42:38.174156][info][3829025][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done

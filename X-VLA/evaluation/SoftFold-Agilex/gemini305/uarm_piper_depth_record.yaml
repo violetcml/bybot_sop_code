@@ -1,0 +1,9 @@
+dataset:
+  output_root: "/home/ps/VLA/cml/LeRobot-Anything-U-Arm/datasets/uarm_piper_gemini305"
+  record_hz: 100
+  record_seconds: 20
+
+camera:
+  name: "left_wrist_gemini305"
+  serial_number: "CV2L360000J3"
+  timeout_ms: 1000

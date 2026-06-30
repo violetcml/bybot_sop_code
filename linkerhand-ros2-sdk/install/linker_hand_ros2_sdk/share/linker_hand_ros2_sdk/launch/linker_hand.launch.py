@@ -1,0 +1,1 @@
+/home/ps/VLA/cml/linkerhand-ros2-sdk/build/linker_hand_ros2_sdk/launch/linker_hand.launch.py

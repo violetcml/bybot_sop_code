@@ -1,0 +1,1 @@
+/home/ps/VLA/cml/linkerhand-ros2-sdk/build/gui_control/launch/gui_control.launch.py

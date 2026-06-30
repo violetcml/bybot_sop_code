@@ -1,0 +1,28 @@
+name: exo_finger_points
+type: <class 'dict'>
+
+keys: ['points', 'labels']
+
+key: points
+type: <class 'numpy.ndarray'>
+shape: (20, 2)
+dtype: float32
+preview:
+[[600.5036  542.6398 ]
+ [657.39246 750.009  ]
+ [549.12006 603.1989 ]
+ [585.8226  759.1846 ]
+ [705.1057  570.1667 ]
+ [752.819   705.96594]
+ [798.69714 766.5251 ]
+ [789.5215  572.0018 ]
+ [842.7402  694.9552 ]
+ [872.1022  764.68994]]
+
+key: labels
+type: <class 'numpy.ndarray'>
+shape: (20,)
+dtype: int32
+preview:
+[1 1 1 1 1 1 1 1 1 1]
+

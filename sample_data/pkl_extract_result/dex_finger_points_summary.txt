@@ -1,0 +1,28 @@
+name: dex_finger_points
+type: <class 'dict'>
+
+keys: ['points', 'labels']
+
+key: points
+type: <class 'numpy.ndarray'>
+shape: (15, 2)
+dtype: float32
+preview:
+[[567.4713  680.2742 ]
+ [576.647   735.32794]
+ [593.1631  762.85486]
+ [640.87634 698.6254 ]
+ [661.06274 753.6792 ]
+ [701.4355  687.6147 ]
+ [739.97314 744.5036 ]
+ [837.23474 658.2527 ]
+ [875.7724  733.49286]
+ [921.6505  770.1953 ]]
+
+key: labels
+type: <class 'numpy.ndarray'>
+shape: (15,)
+dtype: int32
+preview:
+[1 1 1 1 1 1 1 1 1 1]
+

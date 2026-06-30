@@ -1,0 +1,28 @@
+name: exo_thumb_points
+type: <class 'dict'>
+
+keys: ['points', 'labels']
+
+key: points
+type: <class 'numpy.ndarray'>
+shape: (26, 2)
+dtype: float32
+preview:
+[[1002.39606  326.09497]
+ [ 998.7258   410.51074]
+ [1017.0771   483.91577]
+ [1130.8549   527.9588 ]
+ [1145.5359   494.9265 ]
+ [1053.7795   309.57886]
+ [1141.8656   304.0735 ]
+ [1262.9839   337.10574]
+ [1261.1488   441.7079 ]
+ [1073.966    384.819  ]]
+
+key: labels
+type: <class 'numpy.ndarray'>
+shape: (26,)
+dtype: int32
+preview:
+[1 1 1 1 1 1 1 1 1 1]
+

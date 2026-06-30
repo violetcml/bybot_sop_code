@@ -1,0 +1,719 @@
+[05/18 18:05:13.864770][info][3000662][LinuxUsbPal.cpp:335] Create PollingDeviceWatcher!
+[05/18 18:05:13.864868][info][3000662][DeviceManager.cpp:25] Current found device(s): (3)
+[05/18 18:05:13.864895][info][3000662][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3, Connection: USB3.2
+[05/18 18:05:13.864902][info][3000662][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L3600003L, Connection: USB3.2
+[05/18 18:05:13.864908][info][3000662][DeviceManager.cpp:34] 	- Name: Gemini 336, PID: 0x0803, SN/ID: CP91363000F3, Connection: USB3.2
+[05/18 18:05:13.864915][info][3000662][DeviceManager.cpp:339] Enable net device enumeration: true
+[05/18 18:05:15.880266][info][3000662][DeviceManager.cpp:25] Current device(s) list: (3)
+[05/18 18:05:15.880321][info][3000662][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3, Connection: USB3.2
+[05/18 18:05:15.880328][info][3000662][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L3600003L, Connection: USB3.2
+[05/18 18:05:15.880333][info][3000662][DeviceManager.cpp:34] 	- Name: Gemini 336, PID: 0x0803, SN/ID: CP91363000F3, Connection: USB3.2
+[05/18 18:05:15.888745][info][3000667][DeviceBase.cpp:651] key: AppSlot,value:1
+[05/18 18:05:15.888784][info][3000667][DeviceBase.cpp:651] key: HwType,value:S1
+[05/18 18:05:15.888790][info][3000667][DeviceBase.cpp:651] key: HwVer,value:V1.3
+[05/18 18:05:15.888795][info][3000667][DeviceBase.cpp:651] key: IspFwVer,value:20260401
+[05/18 18:05:15.888801][info][3000667][DeviceBase.cpp:651] key: IspNeedVer,value:20250920
+[05/18 18:05:15.888806][info][3000667][DeviceBase.cpp:651] key: PresetVer,value:0.0.9
+[05/18 18:05:16.083174][info][3000667][DeviceManager.cpp:194] Device created successfully! Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3 FW: 1.0.52
+[05/18 18:05:16.092182][info][3000667][DeviceBase.cpp:651] key: AppSlot,value:1
+[05/18 18:05:16.092213][info][3000667][DeviceBase.cpp:651] key: HwType,value:S1
+[05/18 18:05:16.092219][info][3000667][DeviceBase.cpp:651] key: HwVer,value:V1.3
+[05/18 18:05:16.092224][info][3000667][DeviceBase.cpp:651] key: IspFwVer,value:20260401
+[05/18 18:05:16.092230][info][3000667][DeviceBase.cpp:651] key: IspNeedVer,value:20250920
+[05/18 18:05:16.092235][info][3000667][DeviceBase.cpp:651] key: PresetVer,value:0.0.9
+[05/18 18:05:16.286293][info][3000667][DeviceManager.cpp:194] Device created successfully! Name: Gemini 305, PID: 0x0840, SN/ID: CV2L3600003L FW: 1.0.52
+[05/18 18:05:16.289343][info][3000742][Pipeline.cpp:42] [CV2L360000J3] Pipeline created with device: {name: Gemini 305, sn: CV2L360000J3}, @0x7520B4001470
+[05/18 18:05:16.348009][info][3000662][DeviceBase.cpp:651] key: AppSlot,value:2
+[05/18 18:05:16.348044][info][3000662][DeviceBase.cpp:651] key: HwType,value:R1
+[05/18 18:05:16.348050][info][3000662][DeviceBase.cpp:651] key: HwVer,value:V1.1
+[05/18 18:05:16.348055][info][3000662][DeviceBase.cpp:651] key: IspFwVer,value:20241125
+[05/18 18:05:16.348061][info][3000662][DeviceBase.cpp:651] key: IspNeedVer,value:20241125
+[05/18 18:05:16.348066][info][3000662][DeviceBase.cpp:651] key: PresetVer,value:1.1.9
+[05/18 18:05:16.511132][info][3000662][DeviceManager.cpp:194] Device created successfully! Name: Gemini 336, PID: 0x0803, SN/ID: CP91363000F3 FW: 1.4.60
+[05/18 18:05:16.511397][info][3000667][Pipeline.cpp:42] [CV2L3600003L] Pipeline created with device: {name: Gemini 305, sn: CV2L3600003L}, @0x7520DC0497F0
+[05/18 18:05:16.511991][info][3000742][Pipeline.cpp:216] [CV2L360000J3] Check and set config done!
+[05/18 18:05:16.513407][info][3000742][Pipeline.cpp:254] [CV2L360000J3] Try to start streams!
+[05/18 18:05:16.513439][info][3000742][VideoSensor.cpp:58] [CV2L360000J3] Try to start stream: {type: Color, format: YUYV, width: 848, height: 530, fps: 30}
+[05/18 18:05:16.513465][info][3000742][SensorBase.cpp:213] [CV2L360000J3] Stream state changed to STARTING@Color
+[05/18 18:05:16.513477][info][3000742][VideoSensor.cpp:127] [CV2L360000J3] Start backend stream: {type: Color, format: YUYV, width: 848, height: 530, fps: 30}
+[05/18 18:05:16.516978][info][3000742][Pipeline.cpp:270] [CV2L360000J3] Start streams done!
+[05/18 18:05:16.517018][info][3000742][Pipeline.cpp:238] [CV2L360000J3] Pipeline start done!
+[05/18 18:05:16.518955][info][3000662][Pipeline.cpp:42] [CP91363000F3] Pipeline created with device: {name: Gemini 336, sn: CP91363000F3}, @0x7520E013B600
+[05/18 18:05:16.701438][info][3000667][Pipeline.cpp:216] [CV2L3600003L] Check and set config done!
+[05/18 18:05:16.702851][info][3000667][Pipeline.cpp:254] [CV2L3600003L] Try to start streams!
+[05/18 18:05:16.702863][info][3000667][VideoSensor.cpp:58] [CV2L3600003L] Try to start stream: {type: Color, format: YUYV, width: 848, height: 530, fps: 30}
+[05/18 18:05:16.702879][info][3000667][SensorBase.cpp:213] [CV2L3600003L] Stream state changed to STARTING@Color
+[05/18 18:05:16.702884][info][3000667][VideoSensor.cpp:127] [CV2L3600003L] Start backend stream: {type: Color, format: YUYV, width: 848, height: 530, fps: 30}
+[05/18 18:05:16.705005][info][3000667][Pipeline.cpp:270] [CV2L3600003L] Start streams done!
+[05/18 18:05:16.705015][info][3000667][Pipeline.cpp:238] [CV2L3600003L] Pipeline start done!
+[05/18 18:05:16.791397][info][3000662][Pipeline.cpp:216] [CP91363000F3] Check and set config done!
+[05/18 18:05:16.791759][info][3000662][Pipeline.cpp:254] [CP91363000F3] Try to start streams!
+[05/18 18:05:16.791771][info][3000662][VideoSensor.cpp:58] [CP91363000F3] Try to start stream: {type: Color, format: MJPG, width: 1280, height: 720, fps: 30}
+[05/18 18:05:16.791782][info][3000662][SensorBase.cpp:213] [CP91363000F3] Stream state changed to STARTING@Color
+[05/18 18:05:16.791786][info][3000662][VideoSensor.cpp:127] [CP91363000F3] Start backend stream: {type: Color, format: MJPG, width: 1280, height: 720, fps: 30}
+[05/18 18:05:16.793453][info][3000662][Pipeline.cpp:270] [CP91363000F3] Start streams done!
+[05/18 18:05:16.793461][info][3000662][Pipeline.cpp:238] [CP91363000F3] Pipeline start done!
+[05/18 18:05:17.076827][info][3000761][SensorBase.cpp:213] [CV2L360000J3] Stream state changed to STREAMING@Color
+[05/18 18:05:17.253052][info][3000763][SensorBase.cpp:213] [CV2L3600003L] Stream state changed to STREAMING@Color
+[05/18 18:05:17.314604][info][3000764][SensorBase.cpp:213] [CP91363000F3] Stream state changed to STREAMING@Color
+[05/18 18:05:22.081031][info][3000761][VideoSensor.cpp:153] [CV2L360000J3] Color backend frame callback, frameRate=30.175858fps
+[05/18 18:05:22.081264][info][3000775][SensorBase.cpp:370] [CV2L360000J3] Color Streaming... frameRate=30.175858fps
+[05/18 18:05:22.259536][info][3000763][VideoSensor.cpp:153] [CV2L3600003L] Color backend frame callback, frameRate=30.163803fps
+[05/18 18:05:22.259903][info][3000777][SensorBase.cpp:370] [CV2L3600003L] Color Streaming... frameRate=30.163803fps
+[05/18 18:05:22.320254][info][3000764][VideoSensor.cpp:153] [CP91363000F3] Color backend frame callback, frameRate=30.163803fps
+[05/18 18:05:22.320525][info][3000779][SensorBase.cpp:370] [CP91363000F3] Color Streaming... frameRate=30.169830fps
+[05/18 18:05:23.789133][warning][3000779][Pipeline.cpp:295] [CP91363000F3] Output frameset queue is full, drop oldest frameset!
+[05/18 18:05:27.023113][warning][3000931][Pipeline.cpp:295] [CP91363000F3] Output frameset queue is full, drop oldest frameset! [**14 logs in 3233ms, last: 18:05:26.091772**]
+[05/18 18:05:27.086837][info][3000761][VideoSensor.cpp:153] [CV2L360000J3] Color backend frame callback, frameRate=29.964043fps
+[05/18 18:05:27.087186][info][3000775][SensorBase.cpp:370] [CV2L360000J3] Color Streaming... frameRate=29.964043fps
+[05/18 18:05:27.264191][info][3000763][VideoSensor.cpp:153] [CV2L3600003L] Color backend frame callback, frameRate=29.970030fps
+[05/18 18:05:27.264494][info][3000777][SensorBase.cpp:370] [CV2L3600003L] Color Streaming... frameRate=29.970030fps
+[05/18 18:05:27.326264][info][3000764][VideoSensor.cpp:153] [CP91363000F3] Color backend frame callback, frameRate=29.964043fps
+[05/18 18:05:27.326558][info][3000779][SensorBase.cpp:370] [CP91363000F3] Color Streaming... frameRate=29.964043fps
+[05/18 18:05:32.092972][info][3000761][VideoSensor.cpp:153] [CV2L360000J3] Color backend frame callback, frameRate=29.964043fps
+[05/18 18:05:32.093568][info][3000775][SensorBase.cpp:370] [CV2L360000J3] Color Streaming... frameRate=29.964043fps
+[05/18 18:05:32.269840][info][3000763][VideoSensor.cpp:153] [CV2L3600003L] Color backend frame callback, frameRate=29.970030fps
+[05/18 18:05:32.270204][info][3000777][SensorBase.cpp:370] [CV2L3600003L] Color Streaming... frameRate=29.964043fps
+[05/18 18:05:32.332239][info][3000764][VideoSensor.cpp:153] [CP91363000F3] Color backend frame callback, frameRate=29.964043fps
+[05/18 18:05:32.332690][info][3000779][SensorBase.cpp:370] [CP91363000F3] Color Streaming... frameRate=29.964043fps
+[05/18 18:05:33.600484][warning][3000779][Pipeline.cpp:295] [CP91363000F3] Output frameset queue is full, drop oldest frameset! [**4 logs in 6577ms**]
+[05/18 18:05:37.098978][info][3000761][VideoSensor.cpp:153] [CV2L360000J3] Color backend frame callback, frameRate=29.964043fps
+[05/18 18:05:37.099228][info][3000775][SensorBase.cpp:370] [CV2L360000J3] Color Streaming... frameRate=29.964043fps
+[05/18 18:05:37.275910][info][3000763][VideoSensor.cpp:153] [CV2L3600003L] Color backend frame callback, frameRate=29.964043fps
+[05/18 18:05:37.276132][info][3000777][SensorBase.cpp:370] [CV2L3600003L] Color Streaming... frameRate=29.964043fps
+[05/18 18:05:37.338303][info][3000764][VideoSensor.cpp:153] [CP91363000F3] Color backend frame callback, frameRate=29.964043fps
+[05/18 18:05:37.338574][info][3000779][SensorBase.cpp:370] [CP91363000F3] Color Streaming... frameRate=29.964043fps
+[05/18 18:05:38.914976][info][3000475][Pipeline.cpp:336] [CV2L360000J3] Try to stop pipeline!
+[05/18 18:05:38.915041][info][3000475][Pipeline.cpp:312] [CV2L360000J3] Try to stop streams!
+[05/18 18:05:38.915080][info][3000475][SensorBase.cpp:213] [CV2L360000J3] Stream state changed to STOPPING@Color
+[05/18 18:05:38.976712][info][3000475][SensorBase.cpp:213] [CV2L360000J3] Stream state changed to STOPPED@Color
+[05/18 18:05:38.977191][info][3000475][Pipeline.cpp:326] [CV2L360000J3] Sensor stream stopped, sensorType=Color
+[05/18 18:05:38.977237][info][3000475][Pipeline.cpp:332] [CV2L360000J3] Stop streams done!
+[05/18 18:05:38.978901][info][3000475][Pipeline.cpp:356] [CV2L360000J3] Stop pipeline done!
+[05/18 18:05:38.979649][info][3000475][Pipeline.cpp:336] [CV2L3600003L] Try to stop pipeline!
+[05/18 18:05:38.979679][info][3000475][Pipeline.cpp:312] [CV2L3600003L] Try to stop streams!
+[05/18 18:05:38.979712][info][3000475][SensorBase.cpp:213] [CV2L3600003L] Stream state changed to STOPPING@Color
+[05/18 18:05:39.026274][info][3000475][SensorBase.cpp:213] [CV2L3600003L] Stream state changed to STOPPED@Color
+[05/18 18:05:39.026706][info][3000475][Pipeline.cpp:326] [CV2L3600003L] Sensor stream stopped, sensorType=Color
+[05/18 18:05:39.026737][info][3000475][Pipeline.cpp:332] [CV2L3600003L] Stop streams done!
+[05/18 18:05:39.028930][info][3000475][Pipeline.cpp:356] [CV2L3600003L] Stop pipeline done!
+[05/18 18:05:39.031484][info][3000475][Pipeline.cpp:336] [CP91363000F3] Try to stop pipeline!
+[05/18 18:05:39.031523][info][3000475][Pipeline.cpp:312] [CP91363000F3] Try to stop streams!
+[05/18 18:05:39.031562][info][3000475][SensorBase.cpp:213] [CP91363000F3] Stream state changed to STOPPING@Color
+[05/18 18:05:39.077717][info][3000475][SensorBase.cpp:213] [CP91363000F3] Stream state changed to STOPPED@Color
+[05/18 18:05:39.077914][info][3000475][Pipeline.cpp:326] [CP91363000F3] Sensor stream stopped, sensorType=Color
+[05/18 18:05:39.077934][info][3000475][Pipeline.cpp:332] [CP91363000F3] Stop streams done!
+[05/18 18:05:39.078645][info][3000475][Pipeline.cpp:356] [CP91363000F3] Stop pipeline done!
+[05/18 18:05:39.138753][info][3000475][Pipeline.cpp:53] [CV2L360000J3] Pipeline destroyed! @0x7520B4001470
+[05/18 18:05:39.138904][info][3000475][SensorBase.cpp:47] [CV2L360000J3] SensorBase is destroyed
+[05/18 18:05:39.141463][info][3000475][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/18 18:05:39.141471][info][3000475][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/18 18:05:39.149948][info][3000475][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/18 18:05:39.149969][info][3000475][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/18 18:05:39.150120][info][3000475][Pipeline.cpp:53] [CV2L3600003L] Pipeline destroyed! @0x7520DC0497F0
+[05/18 18:05:39.150228][info][3000475][SensorBase.cpp:47] [CV2L3600003L] SensorBase is destroyed
+[05/18 18:05:39.151839][info][3000475][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/18 18:05:39.151886][info][3000475][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/18 18:05:39.159903][info][3000475][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/18 18:05:39.159924][info][3000475][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/18 18:05:39.162149][info][3000475][Pipeline.cpp:53] [CP91363000F3] Pipeline destroyed! @0x7520E013B600
+[05/18 18:05:39.162461][info][3000475][SensorBase.cpp:47] [CP91363000F3] SensorBase is destroyed
+[05/18 18:05:39.164452][info][3000475][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/18 18:05:39.164487][info][3000475][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/18 18:05:39.171211][info][3000475][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/18 18:05:39.171235][info][3000475][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/18 18:05:39.174961][warning][3001040][Pipeline.cpp:295] [CP91363000F3] Output frameset queue is full, drop oldest frameset! [**9 logs in 5574ms, last: 18:05:39.006802**]
+[05/18 18:34:46.991377][info][3018110][LinuxUsbPal.cpp:335] Create PollingDeviceWatcher!
+[05/18 18:34:46.991464][info][3018110][DeviceManager.cpp:25] Current found device(s): (3)
+[05/18 18:34:46.991475][info][3018110][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3, Connection: USB3.2
+[05/18 18:34:46.991484][info][3018110][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L3600003L, Connection: USB3.2
+[05/18 18:34:46.991491][info][3018110][DeviceManager.cpp:34] 	- Name: Gemini 336, PID: 0x0803, SN/ID: CP91363000F3, Connection: USB3.2
+[05/18 18:34:46.991501][info][3018110][DeviceManager.cpp:339] Enable net device enumeration: true
+[05/18 18:34:49.005754][info][3018110][DeviceManager.cpp:25] Current device(s) list: (3)
+[05/18 18:34:49.005817][info][3018110][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3, Connection: USB3.2
+[05/18 18:34:49.005827][info][3018110][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L3600003L, Connection: USB3.2
+[05/18 18:34:49.005835][info][3018110][DeviceManager.cpp:34] 	- Name: Gemini 336, PID: 0x0803, SN/ID: CP91363000F3, Connection: USB3.2
+[05/18 18:34:49.013473][info][3018110][DeviceBase.cpp:651] key: AppSlot,value:1
+[05/18 18:34:49.013502][info][3018110][DeviceBase.cpp:651] key: HwType,value:S1
+[05/18 18:34:49.013511][info][3018110][DeviceBase.cpp:651] key: HwVer,value:V1.3
+[05/18 18:34:49.013518][info][3018110][DeviceBase.cpp:651] key: IspFwVer,value:20260401
+[05/18 18:34:49.013526][info][3018110][DeviceBase.cpp:651] key: IspNeedVer,value:20250920
+[05/18 18:34:49.013533][info][3018110][DeviceBase.cpp:651] key: PresetVer,value:0.0.9
+[05/18 18:34:49.207770][info][3018110][DeviceManager.cpp:194] Device created successfully! Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3 FW: 1.0.52
+[05/18 18:34:49.216446][info][3018110][DeviceBase.cpp:651] key: AppSlot,value:1
+[05/18 18:34:49.216478][info][3018110][DeviceBase.cpp:651] key: HwType,value:S1
+[05/18 18:34:49.216494][info][3018110][DeviceBase.cpp:651] key: HwVer,value:V1.3
+[05/18 18:34:49.216508][info][3018110][DeviceBase.cpp:651] key: IspFwVer,value:20260401
+[05/18 18:34:49.216516][info][3018110][DeviceBase.cpp:651] key: IspNeedVer,value:20250920
+[05/18 18:34:49.216524][info][3018110][DeviceBase.cpp:651] key: PresetVer,value:0.0.9
+[05/18 18:34:49.410124][info][3018110][DeviceManager.cpp:194] Device created successfully! Name: Gemini 305, PID: 0x0840, SN/ID: CV2L3600003L FW: 1.0.52
+[05/18 18:34:49.417143][info][3018110][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/18 18:34:49.417168][info][3018110][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/18 18:34:49.422050][info][3018110][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/18 18:34:49.422088][info][3018110][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/18 18:34:49.479989][info][3018110][DeviceBase.cpp:651] key: AppSlot,value:2
+[05/18 18:34:49.480031][info][3018110][DeviceBase.cpp:651] key: HwType,value:R1
+[05/18 18:34:49.480038][info][3018110][DeviceBase.cpp:651] key: HwVer,value:V1.1
+[05/18 18:34:49.480044][info][3018110][DeviceBase.cpp:651] key: IspFwVer,value:20241125
+[05/18 18:34:49.480050][info][3018110][DeviceBase.cpp:651] key: IspNeedVer,value:20241125
+[05/18 18:34:49.480055][info][3018110][DeviceBase.cpp:651] key: PresetVer,value:1.1.9
+[05/18 18:34:49.641387][info][3018110][DeviceManager.cpp:194] Device created successfully! Name: Gemini 336, PID: 0x0803, SN/ID: CP91363000F3 FW: 1.4.60
+[05/18 18:34:49.650196][info][3018180][DeviceBase.cpp:651] key: AppSlot,value:1
+[05/18 18:34:49.650238][info][3018180][DeviceBase.cpp:651] key: HwType,value:S1
+[05/18 18:34:49.650245][info][3018180][DeviceBase.cpp:651] key: HwVer,value:V1.3
+[05/18 18:34:49.650251][info][3018180][DeviceBase.cpp:651] key: IspFwVer,value:20260401
+[05/18 18:34:49.650256][info][3018180][DeviceBase.cpp:651] key: IspNeedVer,value:20250920
+[05/18 18:34:49.650262][info][3018180][DeviceBase.cpp:651] key: PresetVer,value:0.0.9
+[05/18 18:34:49.844659][info][3018180][DeviceManager.cpp:194] Device created successfully! Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3 FW: 1.0.52
+[05/18 18:34:49.850096][info][3018180][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/18 18:34:49.850128][info][3018180][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/18 18:34:49.855297][info][3018180][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/18 18:34:49.855328][info][3018180][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/18 18:34:49.856724][info][3018180][Pipeline.cpp:42] [CV2L3600003L] Pipeline created with device: {name: Gemini 305, sn: CV2L3600003L}, @0x727624021730
+[05/18 18:34:49.864597][info][3018243][DeviceBase.cpp:651] key: AppSlot,value:1
+[05/18 18:34:49.864633][info][3018243][DeviceBase.cpp:651] key: HwType,value:S1
+[05/18 18:34:49.864640][info][3018243][DeviceBase.cpp:651] key: HwVer,value:V1.3
+[05/18 18:34:49.864645][info][3018243][DeviceBase.cpp:651] key: IspFwVer,value:20260401
+[05/18 18:34:49.864651][info][3018243][DeviceBase.cpp:651] key: IspNeedVer,value:20250920
+[05/18 18:34:49.864657][info][3018243][DeviceBase.cpp:651] key: PresetVer,value:0.0.9
+[05/18 18:34:50.058966][info][3018243][DeviceManager.cpp:194] Device created successfully! Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3 FW: 1.0.52
+[05/18 18:34:50.059198][info][3018110][Pipeline.cpp:42] [CP91363000F3] Pipeline created with device: {name: Gemini 336, sn: CP91363000F3}, @0x72765015C2D0
+[05/18 18:34:50.059468][info][3018180][Pipeline.cpp:216] [CV2L3600003L] Check and set config done!
+[05/18 18:34:50.060883][info][3018180][Pipeline.cpp:254] [CV2L3600003L] Try to start streams!
+[05/18 18:34:50.060926][info][3018180][VideoSensor.cpp:58] [CV2L3600003L] Try to start stream: {type: Color, format: YUYV, width: 848, height: 530, fps: 30}
+[05/18 18:34:50.060952][info][3018180][SensorBase.cpp:213] [CV2L3600003L] Stream state changed to STARTING@Color
+[05/18 18:34:50.060964][info][3018180][VideoSensor.cpp:127] [CV2L3600003L] Start backend stream: {type: Color, format: YUYV, width: 848, height: 530, fps: 30}
+[05/18 18:34:50.064469][info][3018180][Pipeline.cpp:270] [CV2L3600003L] Start streams done!
+[05/18 18:34:50.064492][info][3018180][Pipeline.cpp:238] [CV2L3600003L] Pipeline start done!
+[05/18 18:34:50.070089][info][3018243][Pipeline.cpp:42] [CV2L360000J3] Pipeline created with device: {name: Gemini 305, sn: CV2L360000J3}, @0x72761C021CA0
+[05/18 18:34:50.305093][info][3018243][Pipeline.cpp:216] [CV2L360000J3] Check and set config done!
+[05/18 18:34:50.306404][info][3018243][Pipeline.cpp:254] [CV2L360000J3] Try to start streams!
+[05/18 18:34:50.306418][info][3018243][VideoSensor.cpp:58] [CV2L360000J3] Try to start stream: {type: Color, format: YUYV, width: 848, height: 530, fps: 30}
+[05/18 18:34:50.306438][info][3018243][SensorBase.cpp:213] [CV2L360000J3] Stream state changed to STARTING@Color
+[05/18 18:34:50.306443][info][3018243][VideoSensor.cpp:127] [CV2L360000J3] Start backend stream: {type: Color, format: YUYV, width: 848, height: 530, fps: 30}
+[05/18 18:34:50.308611][info][3018243][Pipeline.cpp:270] [CV2L360000J3] Start streams done!
+[05/18 18:34:50.308622][info][3018243][Pipeline.cpp:238] [CV2L360000J3] Pipeline start done!
+[05/18 18:34:50.351523][info][3018110][Pipeline.cpp:216] [CP91363000F3] Check and set config done!
+[05/18 18:34:50.351775][info][3018110][Pipeline.cpp:254] [CP91363000F3] Try to start streams!
+[05/18 18:34:50.351787][info][3018110][VideoSensor.cpp:58] [CP91363000F3] Try to start stream: {type: Color, format: MJPG, width: 1280, height: 720, fps: 30}
+[05/18 18:34:50.351799][info][3018110][SensorBase.cpp:213] [CP91363000F3] Stream state changed to STARTING@Color
+[05/18 18:34:50.351803][info][3018110][VideoSensor.cpp:127] [CP91363000F3] Start backend stream: {type: Color, format: MJPG, width: 1280, height: 720, fps: 30}
+[05/18 18:34:50.353399][info][3018110][Pipeline.cpp:270] [CP91363000F3] Start streams done!
+[05/18 18:34:50.353409][info][3018110][Pipeline.cpp:238] [CP91363000F3] Pipeline start done!
+[05/18 18:34:50.612605][info][3018285][SensorBase.cpp:213] [CV2L3600003L] Stream state changed to STREAMING@Color
+[05/18 18:34:50.856432][info][3018290][SensorBase.cpp:213] [CV2L360000J3] Stream state changed to STREAMING@Color
+[05/18 18:34:50.904143][info][3018291][SensorBase.cpp:213] [CP91363000F3] Stream state changed to STREAMING@Color
+[05/18 18:34:55.616280][info][3018285][VideoSensor.cpp:153] [CV2L3600003L] Color backend frame callback, frameRate=30.175858fps
+[05/18 18:34:55.616585][info][3018294][SensorBase.cpp:370] [CV2L3600003L] Color Streaming... frameRate=30.181892fps
+[05/18 18:34:55.861534][info][3018290][VideoSensor.cpp:153] [CV2L360000J3] Color backend frame callback, frameRate=30.169830fps
+[05/18 18:34:55.861722][info][3018304][SensorBase.cpp:370] [CV2L360000J3] Color Streaming... frameRate=30.169830fps
+[05/18 18:34:55.909587][info][3018291][VideoSensor.cpp:153] [CP91363000F3] Color backend frame callback, frameRate=30.169830fps
+[05/18 18:34:55.909905][info][3018306][SensorBase.cpp:370] [CP91363000F3] Color Streaming... frameRate=30.169830fps
+[05/18 18:34:57.044547][warning][3018306][Pipeline.cpp:295] [CP91363000F3] Output frameset queue is full, drop oldest frameset!
+[05/18 18:35:00.622055][info][3018285][VideoSensor.cpp:153] [CV2L3600003L] Color backend frame callback, frameRate=29.964043fps
+[05/18 18:35:00.622518][info][3018294][SensorBase.cpp:370] [CV2L3600003L] Color Streaming... frameRate=29.964043fps
+[05/18 18:35:00.867569][info][3018290][VideoSensor.cpp:153] [CV2L360000J3] Color backend frame callback, frameRate=29.964043fps
+[05/18 18:35:00.867852][info][3018304][SensorBase.cpp:370] [CV2L360000J3] Color Streaming... frameRate=29.964043fps
+[05/18 18:35:00.915294][info][3018291][VideoSensor.cpp:153] [CP91363000F3] Color backend frame callback, frameRate=29.964043fps
+[05/18 18:35:00.915567][info][3018306][SensorBase.cpp:370] [CP91363000F3] Color Streaming... frameRate=29.964043fps
+[05/18 18:35:00.946159][warning][3018456][Pipeline.cpp:295] [CP91363000F3] Output frameset queue is full, drop oldest frameset! [**2 logs in 3901ms, last: 18:34:58.045423**]
+[05/18 18:35:01.190581][warning][3018294][Pipeline.cpp:295] [CV2L3600003L] Output frameset queue is full, drop oldest frameset!
+[05/18 18:35:01.201310][warning][3018304][Pipeline.cpp:295] [CV2L360000J3] Output frameset queue is full, drop oldest frameset!
+[05/18 18:35:04.193183][warning][3018294][Pipeline.cpp:295] [CV2L3600003L] Output frameset queue is full, drop oldest frameset! [**90 logs in 3002ms**]
+[05/18 18:35:04.204785][warning][3018304][Pipeline.cpp:295] [CV2L360000J3] Output frameset queue is full, drop oldest frameset! [**90 logs in 3003ms**]
+[05/18 18:35:05.628026][info][3018285][VideoSensor.cpp:153] [CV2L3600003L] Color backend frame callback, frameRate=29.970030fps
+[05/18 18:35:05.628356][info][3018294][SensorBase.cpp:370] [CV2L3600003L] Color Streaming... frameRate=29.964043fps
+[05/18 18:35:05.873195][info][3018290][VideoSensor.cpp:153] [CV2L360000J3] Color backend frame callback, frameRate=29.964043fps
+[05/18 18:35:05.873479][info][3018304][SensorBase.cpp:370] [CV2L360000J3] Color Streaming... frameRate=29.964043fps
+[05/18 18:35:05.921346][info][3018291][VideoSensor.cpp:153] [CP91363000F3] Color backend frame callback, frameRate=29.964043fps
+[05/18 18:35:05.921719][info][3018306][SensorBase.cpp:370] [CP91363000F3] Color Streaming... frameRate=29.964043fps
+[05/18 18:35:06.955802][warning][3018306][Pipeline.cpp:295] [CP91363000F3] Output frameset queue is full, drop oldest frameset! [**174 logs in 6009ms**]
+[05/18 18:35:09.101774][info][3017930][Pipeline.cpp:336] [CV2L3600003L] Try to stop pipeline!
+[05/18 18:35:09.101850][info][3017930][Pipeline.cpp:312] [CV2L3600003L] Try to stop streams!
+[05/18 18:35:09.101913][info][3017930][SensorBase.cpp:213] [CV2L3600003L] Stream state changed to STOPPING@Color
+[05/18 18:35:09.161651][info][3017930][SensorBase.cpp:213] [CV2L3600003L] Stream state changed to STOPPED@Color
+[05/18 18:35:09.162069][info][3017930][Pipeline.cpp:326] [CV2L3600003L] Sensor stream stopped, sensorType=Color
+[05/18 18:35:09.162105][info][3017930][Pipeline.cpp:332] [CV2L3600003L] Stop streams done!
+[05/18 18:35:09.163853][info][3017930][Pipeline.cpp:356] [CV2L3600003L] Stop pipeline done!
+[05/18 18:35:09.165771][info][3017930][Pipeline.cpp:336] [CV2L360000J3] Try to stop pipeline!
+[05/18 18:35:09.165806][info][3017930][Pipeline.cpp:312] [CV2L360000J3] Try to stop streams!
+[05/18 18:35:09.165840][info][3017930][SensorBase.cpp:213] [CV2L360000J3] Stream state changed to STOPPING@Color
+[05/18 18:35:09.220208][info][3017930][SensorBase.cpp:213] [CV2L360000J3] Stream state changed to STOPPED@Color
+[05/18 18:35:09.220528][info][3017930][Pipeline.cpp:326] [CV2L360000J3] Sensor stream stopped, sensorType=Color
+[05/18 18:35:09.220561][info][3017930][Pipeline.cpp:332] [CV2L360000J3] Stop streams done!
+[05/18 18:35:09.222471][info][3017930][Pipeline.cpp:356] [CV2L360000J3] Stop pipeline done!
+[05/18 18:35:09.244159][info][3017930][Pipeline.cpp:336] [CP91363000F3] Try to stop pipeline!
+[05/18 18:35:09.244204][info][3017930][Pipeline.cpp:312] [CP91363000F3] Try to stop streams!
+[05/18 18:35:09.244246][info][3017930][SensorBase.cpp:213] [CP91363000F3] Stream state changed to STOPPING@Color
+[05/18 18:35:09.288604][info][3017930][SensorBase.cpp:213] [CP91363000F3] Stream state changed to STOPPED@Color
+[05/18 18:35:09.288785][info][3017930][Pipeline.cpp:326] [CP91363000F3] Sensor stream stopped, sensorType=Color
+[05/18 18:35:09.288802][info][3017930][Pipeline.cpp:332] [CP91363000F3] Stop streams done!
+[05/18 18:35:09.289567][info][3017930][Pipeline.cpp:356] [CP91363000F3] Stop pipeline done!
+[05/18 18:35:09.381502][info][3017930][Pipeline.cpp:53] [CV2L3600003L] Pipeline destroyed! @0x727624021730
+[05/18 18:35:09.381623][info][3017930][SensorBase.cpp:47] [CV2L3600003L] SensorBase is destroyed
+[05/18 18:35:09.383264][info][3017930][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/18 18:35:09.383299][info][3017930][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/18 18:35:09.388741][info][3017930][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/18 18:35:09.388763][info][3017930][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/18 18:35:09.389058][info][3017930][Pipeline.cpp:53] [CV2L360000J3] Pipeline destroyed! @0x72761C021CA0
+[05/18 18:35:09.389248][info][3017930][SensorBase.cpp:47] [CV2L360000J3] SensorBase is destroyed
+[05/18 18:35:09.390828][info][3017930][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/18 18:35:09.390845][info][3017930][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/18 18:35:09.397306][info][3017930][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/18 18:35:09.397325][info][3017930][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/18 18:35:09.398659][info][3017930][Pipeline.cpp:53] [CP91363000F3] Pipeline destroyed! @0x72765015C2D0
+[05/18 18:35:09.398920][info][3017930][SensorBase.cpp:47] [CP91363000F3] SensorBase is destroyed
+[05/18 18:35:09.402206][info][3017930][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/18 18:35:09.402221][info][3017930][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/18 18:35:09.413420][info][3017930][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/18 18:35:09.413440][info][3017930][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/18 18:35:10.195937][warning][3018533][Pipeline.cpp:295] [CV2L360000J3] Output frameset queue is full, drop oldest frameset! [**148 logs in 5991ms, last: 18:35:09.143707**]
+[05/18 18:35:10.196198][warning][3018532][Pipeline.cpp:295] [CV2L3600003L] Output frameset queue is full, drop oldest frameset! [**147 logs in 6002ms, last: 18:35:09.098944**]
+[05/18 18:35:10.196533][warning][3018560][Pipeline.cpp:295] [CP91363000F3] Output frameset queue is full, drop oldest frameset! [**68 logs in 3240ms, last: 18:35:09.225105**]
+[05/18 18:35:37.924462][info][3019100][LinuxUsbPal.cpp:335] Create PollingDeviceWatcher!
+[05/18 18:35:37.924550][info][3019100][DeviceManager.cpp:25] Current found device(s): (3)
+[05/18 18:35:37.924563][info][3019100][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3, Connection: USB3.2
+[05/18 18:35:37.924571][info][3019100][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L3600003L, Connection: USB3.2
+[05/18 18:35:37.924579][info][3019100][DeviceManager.cpp:34] 	- Name: Gemini 336, PID: 0x0803, SN/ID: CP91363000F3, Connection: USB3.2
+[05/18 18:35:37.924589][info][3019100][DeviceManager.cpp:339] Enable net device enumeration: true
+[05/18 18:35:39.933701][info][3019100][DeviceManager.cpp:25] Current device(s) list: (3)
+[05/18 18:35:39.933766][info][3019100][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3, Connection: USB3.2
+[05/18 18:35:39.933775][info][3019100][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L3600003L, Connection: USB3.2
+[05/18 18:35:39.933783][info][3019100][DeviceManager.cpp:34] 	- Name: Gemini 336, PID: 0x0803, SN/ID: CP91363000F3, Connection: USB3.2
+[05/18 18:35:39.941481][info][3019103][DeviceBase.cpp:651] key: AppSlot,value:1
+[05/18 18:35:39.941524][info][3019103][DeviceBase.cpp:651] key: HwType,value:S1
+[05/18 18:35:39.941533][info][3019103][DeviceBase.cpp:651] key: HwVer,value:V1.3
+[05/18 18:35:39.941541][info][3019103][DeviceBase.cpp:651] key: IspFwVer,value:20260401
+[05/18 18:35:39.941548][info][3019103][DeviceBase.cpp:651] key: IspNeedVer,value:20250920
+[05/18 18:35:39.941556][info][3019103][DeviceBase.cpp:651] key: PresetVer,value:0.0.9
+[05/18 18:35:40.136048][info][3019103][DeviceManager.cpp:194] Device created successfully! Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3 FW: 1.0.52
+[05/18 18:35:40.143602][info][3019100][DeviceBase.cpp:651] key: AppSlot,value:1
+[05/18 18:35:40.143636][info][3019100][DeviceBase.cpp:651] key: HwType,value:S1
+[05/18 18:35:40.143645][info][3019100][DeviceBase.cpp:651] key: HwVer,value:V1.3
+[05/18 18:35:40.143654][info][3019100][DeviceBase.cpp:651] key: IspFwVer,value:20260401
+[05/18 18:35:40.143661][info][3019100][DeviceBase.cpp:651] key: IspNeedVer,value:20250920
+[05/18 18:35:40.143669][info][3019100][DeviceBase.cpp:651] key: PresetVer,value:0.0.9
+[05/18 18:35:40.337743][info][3019100][DeviceManager.cpp:194] Device created successfully! Name: Gemini 305, PID: 0x0840, SN/ID: CV2L3600003L FW: 1.0.52
+[05/18 18:35:40.338011][info][3019103][Pipeline.cpp:42] [CV2L3600003L] Pipeline created with device: {name: Gemini 305, sn: CV2L3600003L}, @0x72EC9C022150
+[05/18 18:35:40.342999][info][3019100][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/18 18:35:40.343033][info][3019100][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/18 18:35:40.348093][info][3019100][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/18 18:35:40.348116][info][3019100][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/18 18:35:40.356307][info][3019170][DeviceBase.cpp:651] key: AppSlot,value:1
+[05/18 18:35:40.356346][info][3019170][DeviceBase.cpp:651] key: HwType,value:S1
+[05/18 18:35:40.356356][info][3019170][DeviceBase.cpp:651] key: HwVer,value:V1.3
+[05/18 18:35:40.356381][info][3019170][DeviceBase.cpp:651] key: IspFwVer,value:20260401
+[05/18 18:35:40.356388][info][3019170][DeviceBase.cpp:651] key: IspNeedVer,value:20250920
+[05/18 18:35:40.356400][info][3019170][DeviceBase.cpp:651] key: PresetVer,value:0.0.9
+[05/18 18:35:40.551168][info][3019170][DeviceManager.cpp:194] Device created successfully! Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3 FW: 1.0.52
+[05/18 18:35:40.611176][info][3019100][DeviceBase.cpp:651] key: AppSlot,value:2
+[05/18 18:35:40.611211][info][3019100][DeviceBase.cpp:651] key: HwType,value:R1
+[05/18 18:35:40.611218][info][3019100][DeviceBase.cpp:651] key: HwVer,value:V1.1
+[05/18 18:35:40.611223][info][3019100][DeviceBase.cpp:651] key: IspFwVer,value:20241125
+[05/18 18:35:40.611229][info][3019100][DeviceBase.cpp:651] key: IspNeedVer,value:20241125
+[05/18 18:35:40.611234][info][3019100][DeviceBase.cpp:651] key: PresetVer,value:1.1.9
+[05/18 18:35:40.774416][info][3019100][DeviceManager.cpp:194] Device created successfully! Name: Gemini 336, PID: 0x0803, SN/ID: CP91363000F3 FW: 1.4.60
+[05/18 18:35:40.774749][info][3019103][Pipeline.cpp:216] [CV2L3600003L] Check and set config done!
+[05/18 18:35:40.776200][info][3019103][Pipeline.cpp:254] [CV2L3600003L] Try to start streams!
+[05/18 18:35:40.776246][info][3019103][VideoSensor.cpp:58] [CV2L3600003L] Try to start stream: {type: Color, format: YUYV, width: 848, height: 530, fps: 30}
+[05/18 18:35:40.776274][info][3019103][SensorBase.cpp:213] [CV2L3600003L] Stream state changed to STARTING@Color
+[05/18 18:35:40.776287][info][3019103][VideoSensor.cpp:127] [CV2L3600003L] Start backend stream: {type: Color, format: YUYV, width: 848, height: 530, fps: 30}
+[05/18 18:35:40.779805][info][3019103][Pipeline.cpp:270] [CV2L3600003L] Start streams done!
+[05/18 18:35:40.779831][info][3019103][Pipeline.cpp:238] [CV2L3600003L] Pipeline start done!
+[05/18 18:35:40.781236][info][3019170][Pipeline.cpp:42] [CV2L360000J3] Pipeline created with device: {name: Gemini 305, sn: CV2L360000J3}, @0x72EC74021760
+[05/18 18:35:40.782709][info][3019100][Pipeline.cpp:42] [CP91363000F3] Pipeline created with device: {name: Gemini 336, sn: CP91363000F3}, @0x72ECA4135380
+[05/18 18:35:40.998628][info][3019170][Pipeline.cpp:216] [CV2L360000J3] Check and set config done!
+[05/18 18:35:41.000055][info][3019170][Pipeline.cpp:254] [CV2L360000J3] Try to start streams!
+[05/18 18:35:41.000100][info][3019170][VideoSensor.cpp:58] [CV2L360000J3] Try to start stream: {type: Color, format: YUYV, width: 848, height: 530, fps: 30}
+[05/18 18:35:41.000122][info][3019170][SensorBase.cpp:213] [CV2L360000J3] Stream state changed to STARTING@Color
+[05/18 18:35:41.000131][info][3019170][VideoSensor.cpp:127] [CV2L360000J3] Start backend stream: {type: Color, format: YUYV, width: 848, height: 530, fps: 30}
+[05/18 18:35:41.003236][info][3019170][Pipeline.cpp:270] [CV2L360000J3] Start streams done!
+[05/18 18:35:41.003252][info][3019170][Pipeline.cpp:238] [CV2L360000J3] Pipeline start done!
+[05/18 18:35:41.080448][info][3019100][Pipeline.cpp:216] [CP91363000F3] Check and set config done!
+[05/18 18:35:41.080696][info][3019100][Pipeline.cpp:254] [CP91363000F3] Try to start streams!
+[05/18 18:35:41.080703][info][3019100][VideoSensor.cpp:58] [CP91363000F3] Try to start stream: {type: Color, format: MJPG, width: 1280, height: 720, fps: 30}
+[05/18 18:35:41.080715][info][3019100][SensorBase.cpp:213] [CP91363000F3] Stream state changed to STARTING@Color
+[05/18 18:35:41.080719][info][3019100][VideoSensor.cpp:127] [CP91363000F3] Start backend stream: {type: Color, format: MJPG, width: 1280, height: 720, fps: 30}
+[05/18 18:35:41.082478][info][3019100][Pipeline.cpp:270] [CP91363000F3] Start streams done!
+[05/18 18:35:41.082492][info][3019100][Pipeline.cpp:238] [CP91363000F3] Pipeline start done!
+[05/18 18:35:41.326676][info][3019232][SensorBase.cpp:213] [CV2L3600003L] Stream state changed to STREAMING@Color
+[05/18 18:35:41.549427][info][3019239][SensorBase.cpp:213] [CV2L360000J3] Stream state changed to STREAMING@Color
+[05/18 18:35:41.597047][info][3019240][SensorBase.cpp:213] [CP91363000F3] Stream state changed to STREAMING@Color
+[05/18 18:35:46.330370][info][3019232][VideoSensor.cpp:153] [CV2L3600003L] Color backend frame callback, frameRate=30.175858fps
+[05/18 18:35:46.330682][info][3019241][SensorBase.cpp:370] [CV2L3600003L] Color Streaming... frameRate=30.181892fps
+[05/18 18:35:46.554330][info][3019239][VideoSensor.cpp:153] [CV2L360000J3] Color backend frame callback, frameRate=30.169830fps
+[05/18 18:35:46.554665][info][3019243][SensorBase.cpp:370] [CV2L360000J3] Color Streaming... frameRate=30.169830fps
+[05/18 18:35:46.602348][info][3019240][VideoSensor.cpp:153] [CP91363000F3] Color backend frame callback, frameRate=30.169830fps
+[05/18 18:35:46.602578][info][3019245][SensorBase.cpp:370] [CP91363000F3] Color Streaming... frameRate=30.169830fps
+[05/18 18:35:47.537437][warning][3019245][Pipeline.cpp:295] [CP91363000F3] Output frameset queue is full, drop oldest frameset!
+[05/18 18:35:50.604212][warning][3019392][Pipeline.cpp:295] [CP91363000F3] Output frameset queue is full, drop oldest frameset! [**6 logs in 3066ms, last: 18:35:50.273460**]
+[05/18 18:35:51.336217][info][3019232][VideoSensor.cpp:153] [CV2L3600003L] Color backend frame callback, frameRate=29.964043fps
+[05/18 18:35:51.336530][info][3019241][SensorBase.cpp:370] [CV2L3600003L] Color Streaming... frameRate=29.964043fps
+[05/18 18:35:51.560422][info][3019239][VideoSensor.cpp:153] [CV2L360000J3] Color backend frame callback, frameRate=29.964043fps
+[05/18 18:35:51.560737][info][3019243][SensorBase.cpp:370] [CV2L360000J3] Color Streaming... frameRate=29.964043fps
+[05/18 18:35:51.608274][info][3019240][VideoSensor.cpp:153] [CP91363000F3] Color backend frame callback, frameRate=29.964043fps
+[05/18 18:35:51.608583][info][3019245][SensorBase.cpp:370] [CP91363000F3] Color Streaming... frameRate=29.964043fps
+[05/18 18:35:52.363320][warning][3019243][Pipeline.cpp:295] [CV2L360000J3] Output frameset queue is full, drop oldest frameset!
+[05/18 18:35:53.505495][warning][3019241][Pipeline.cpp:295] [CV2L3600003L] Output frameset queue is full, drop oldest frameset!
+[05/18 18:35:55.365101][warning][3019243][Pipeline.cpp:295] [CV2L360000J3] Output frameset queue is full, drop oldest frameset! [**15 logs in 3001ms**]
+[05/18 18:35:56.342175][info][3019232][VideoSensor.cpp:153] [CV2L3600003L] Color backend frame callback, frameRate=29.964043fps
+[05/18 18:35:56.342471][info][3019241][SensorBase.cpp:370] [CV2L3600003L] Color Streaming... frameRate=29.964043fps
+[05/18 18:35:56.509106][warning][3019241][Pipeline.cpp:295] [CV2L3600003L] Output frameset queue is full, drop oldest frameset! [**28 logs in 3003ms**]
+[05/18 18:35:56.566362][info][3019239][VideoSensor.cpp:153] [CV2L360000J3] Color backend frame callback, frameRate=29.964043fps
+[05/18 18:35:56.566679][info][3019243][SensorBase.cpp:370] [CV2L360000J3] Color Streaming... frameRate=29.964043fps
+[05/18 18:35:56.607499][warning][3019429][Pipeline.cpp:295] [CP91363000F3] Output frameset queue is full, drop oldest frameset! [**80 logs in 6003ms, last: 18:35:56.547431**]
+[05/18 18:35:56.614177][info][3019240][VideoSensor.cpp:153] [CP91363000F3] Color backend frame callback, frameRate=29.964043fps
+[05/18 18:35:56.614551][info][3019245][SensorBase.cpp:370] [CP91363000F3] Color Streaming... frameRate=29.964043fps
+[05/18 18:36:01.347905][info][3019232][VideoSensor.cpp:153] [CV2L3600003L] Color backend frame callback, frameRate=29.970030fps
+[05/18 18:36:01.348275][info][3019241][SensorBase.cpp:370] [CV2L3600003L] Color Streaming... frameRate=29.964043fps
+[05/18 18:36:01.371653][warning][3019243][Pipeline.cpp:295] [CV2L360000J3] Output frameset queue is full, drop oldest frameset! [**38 logs in 6006ms**]
+[05/18 18:36:01.572133][info][3019239][VideoSensor.cpp:153] [CV2L360000J3] Color backend frame callback, frameRate=29.964043fps
+[05/18 18:36:01.572533][info][3019243][SensorBase.cpp:370] [CV2L360000J3] Color Streaming... frameRate=29.964043fps
+[05/18 18:36:01.620027][info][3019240][VideoSensor.cpp:153] [CP91363000F3] Color backend frame callback, frameRate=29.970030fps
+[05/18 18:36:01.620493][info][3019245][SensorBase.cpp:370] [CP91363000F3] Color Streaming... frameRate=29.964043fps
+[05/18 18:36:02.642789][warning][3019491][Pipeline.cpp:295] [CV2L3600003L] Output frameset queue is full, drop oldest frameset! [**35 logs in 6133ms, last: 18:36:02.449516**]
+[05/18 18:36:06.353729][info][3019232][VideoSensor.cpp:153] [CV2L3600003L] Color backend frame callback, frameRate=29.964043fps
+[05/18 18:36:06.353953][info][3019241][SensorBase.cpp:370] [CV2L3600003L] Color Streaming... frameRate=29.970030fps
+[05/18 18:36:06.578117][info][3019239][VideoSensor.cpp:153] [CV2L360000J3] Color backend frame callback, frameRate=29.964043fps
+[05/18 18:36:06.578427][info][3019243][SensorBase.cpp:370] [CV2L360000J3] Color Streaming... frameRate=29.964043fps
+[05/18 18:36:06.625833][info][3019240][VideoSensor.cpp:153] [CP91363000F3] Color backend frame callback, frameRate=29.964043fps
+[05/18 18:36:06.626146][info][3019245][SensorBase.cpp:370] [CP91363000F3] Color Streaming... frameRate=29.964043fps
+[05/18 18:36:08.614850][warning][3019490][Pipeline.cpp:295] [CP91363000F3] Output frameset queue is full, drop oldest frameset! [**174 logs in 12007ms, last: 18:36:08.561483**]
+[05/18 18:36:11.359671][info][3019232][VideoSensor.cpp:153] [CV2L3600003L] Color backend frame callback, frameRate=29.964043fps
+[05/18 18:36:11.360005][info][3019241][SensorBase.cpp:370] [CV2L3600003L] Color Streaming... frameRate=29.958059fps
+[05/18 18:36:11.583629][info][3019239][VideoSensor.cpp:153] [CV2L360000J3] Color backend frame callback, frameRate=29.970030fps
+[05/18 18:36:11.583901][info][3019243][SensorBase.cpp:370] [CV2L360000J3] Color Streaming... frameRate=29.970030fps
+[05/18 18:36:11.631315][info][3019240][VideoSensor.cpp:153] [CP91363000F3] Color backend frame callback, frameRate=29.964043fps
+[05/18 18:36:11.631561][info][3019245][SensorBase.cpp:370] [CP91363000F3] Color Streaming... frameRate=29.970030fps
+[05/18 18:36:13.572822][warning][3019547][Pipeline.cpp:295] [CV2L360000J3] Output frameset queue is full, drop oldest frameset! [**90 logs in 12201ms, last: 18:36:12.517920**]
+[05/18 18:36:14.750305][warning][3019565][Pipeline.cpp:295] [CV2L3600003L] Output frameset queue is full, drop oldest frameset! [**86 logs in 12107ms, last: 18:36:12.561303**]
+[05/18 18:36:16.365409][info][3019232][VideoSensor.cpp:153] [CV2L3600003L] Color backend frame callback, frameRate=29.964043fps
+[05/18 18:36:16.365691][info][3019241][SensorBase.cpp:370] [CV2L3600003L] Color Streaming... frameRate=29.970030fps
+[05/18 18:36:16.589672][info][3019239][VideoSensor.cpp:153] [CV2L360000J3] Color backend frame callback, frameRate=29.964043fps
+[05/18 18:36:16.590010][info][3019243][SensorBase.cpp:370] [CV2L360000J3] Color Streaming... frameRate=29.958059fps
+[05/18 18:36:16.637294][info][3019240][VideoSensor.cpp:153] [CP91363000F3] Color backend frame callback, frameRate=29.964043fps
+[05/18 18:36:16.637584][info][3019245][SensorBase.cpp:370] [CP91363000F3] Color Streaming... frameRate=29.964043fps
+[05/18 18:36:21.371392][info][3019232][VideoSensor.cpp:153] [CV2L3600003L] Color backend frame callback, frameRate=29.964043fps
+[05/18 18:36:21.371723][info][3019241][SensorBase.cpp:370] [CV2L3600003L] Color Streaming... frameRate=29.964043fps
+[05/18 18:36:21.595321][info][3019239][VideoSensor.cpp:153] [CV2L360000J3] Color backend frame callback, frameRate=29.964043fps
+[05/18 18:36:21.595621][info][3019243][SensorBase.cpp:370] [CV2L360000J3] Color Streaming... frameRate=29.970030fps
+[05/18 18:36:21.643220][info][3019240][VideoSensor.cpp:153] [CP91363000F3] Color backend frame callback, frameRate=29.964043fps
+[05/18 18:36:21.643523][info][3019245][SensorBase.cpp:370] [CP91363000F3] Color Streaming... frameRate=29.964043fps
+[05/18 18:36:26.376901][info][3019232][VideoSensor.cpp:153] [CV2L3600003L] Color backend frame callback, frameRate=29.970030fps
+[05/18 18:36:26.377277][info][3019241][SensorBase.cpp:370] [CV2L3600003L] Color Streaming... frameRate=29.964043fps
+[05/18 18:36:26.601189][info][3019239][VideoSensor.cpp:153] [CV2L360000J3] Color backend frame callback, frameRate=29.964043fps
+[05/18 18:36:26.601942][info][3019243][SensorBase.cpp:370] [CV2L360000J3] Color Streaming... frameRate=29.964043fps
+[05/18 18:36:26.649162][info][3019240][VideoSensor.cpp:153] [CP91363000F3] Color backend frame callback, frameRate=29.964043fps
+[05/18 18:36:26.649506][info][3019245][SensorBase.cpp:370] [CP91363000F3] Color Streaming... frameRate=29.964043fps
+[05/18 18:36:31.383021][info][3019232][VideoSensor.cpp:153] [CV2L3600003L] Color backend frame callback, frameRate=29.964043fps
+[05/18 18:36:31.383336][info][3019241][SensorBase.cpp:370] [CV2L3600003L] Color Streaming... frameRate=29.964043fps
+[05/18 18:36:31.607090][info][3019239][VideoSensor.cpp:153] [CV2L360000J3] Color backend frame callback, frameRate=29.964043fps
+[05/18 18:36:31.607402][info][3019243][SensorBase.cpp:370] [CV2L360000J3] Color Streaming... frameRate=29.964043fps
+[05/18 18:36:31.654611][info][3019240][VideoSensor.cpp:153] [CP91363000F3] Color backend frame callback, frameRate=29.970030fps
+[05/18 18:36:31.654927][info][3019245][SensorBase.cpp:370] [CP91363000F3] Color Streaming... frameRate=29.970030fps
+[05/18 18:36:32.661980][warning][3019622][Pipeline.cpp:295] [CP91363000F3] Output frameset queue is full, drop oldest frameset! [**226 logs in 24047ms, last: 18:36:32.221951**]
+[05/18 18:36:36.388923][info][3019232][VideoSensor.cpp:153] [CV2L3600003L] Color backend frame callback, frameRate=29.964043fps
+[05/18 18:36:36.389235][info][3019241][SensorBase.cpp:370] [CV2L3600003L] Color Streaming... frameRate=29.964043fps
+[05/18 18:36:36.613135][info][3019239][VideoSensor.cpp:153] [CV2L360000J3] Color backend frame callback, frameRate=29.964043fps
+[05/18 18:36:36.613489][info][3019243][SensorBase.cpp:370] [CV2L360000J3] Color Streaming... frameRate=29.964043fps
+[05/18 18:36:36.660561][info][3019240][VideoSensor.cpp:153] [CP91363000F3] Color backend frame callback, frameRate=29.964043fps
+[05/18 18:36:36.660852][info][3019245][SensorBase.cpp:370] [CP91363000F3] Color Streaming... frameRate=29.964043fps
+[05/18 18:36:37.581081][warning][3019243][Pipeline.cpp:295] [CV2L360000J3] Output frameset queue is full, drop oldest frameset! [**180 logs in 24008ms**]
+[05/18 18:36:38.758432][warning][3019241][Pipeline.cpp:295] [CV2L3600003L] Output frameset queue is full, drop oldest frameset! [**207 logs in 24008ms**]
+[05/18 18:36:41.394854][info][3019232][VideoSensor.cpp:153] [CV2L3600003L] Color backend frame callback, frameRate=29.964043fps
+[05/18 18:36:41.395177][info][3019241][SensorBase.cpp:370] [CV2L3600003L] Color Streaming... frameRate=29.964043fps
+[05/18 18:36:41.618913][info][3019239][VideoSensor.cpp:153] [CV2L360000J3] Color backend frame callback, frameRate=29.970030fps
+[05/18 18:36:41.619203][info][3019243][SensorBase.cpp:370] [CV2L360000J3] Color Streaming... frameRate=29.964043fps
+[05/18 18:36:41.666569][info][3019240][VideoSensor.cpp:153] [CP91363000F3] Color backend frame callback, frameRate=29.964043fps
+[05/18 18:36:41.666938][info][3019245][SensorBase.cpp:370] [CP91363000F3] Color Streaming... frameRate=29.964043fps
+[05/18 18:36:41.964944][info][3018910][Pipeline.cpp:336] [CV2L3600003L] Try to stop pipeline!
+[05/18 18:36:41.965001][info][3018910][Pipeline.cpp:312] [CV2L3600003L] Try to stop streams!
+[05/18 18:36:41.965043][info][3018910][SensorBase.cpp:213] [CV2L3600003L] Stream state changed to STOPPING@Color
+[05/18 18:36:42.022023][info][3018910][SensorBase.cpp:213] [CV2L3600003L] Stream state changed to STOPPED@Color
+[05/18 18:36:42.022383][info][3018910][Pipeline.cpp:326] [CV2L3600003L] Sensor stream stopped, sensorType=Color
+[05/18 18:36:42.022415][info][3018910][Pipeline.cpp:332] [CV2L3600003L] Stop streams done!
+[05/18 18:36:42.024439][info][3018910][Pipeline.cpp:356] [CV2L3600003L] Stop pipeline done!
+[05/18 18:36:42.042296][info][3018910][Pipeline.cpp:336] [CV2L360000J3] Try to stop pipeline!
+[05/18 18:36:42.042342][info][3018910][Pipeline.cpp:312] [CV2L360000J3] Try to stop streams!
+[05/18 18:36:42.042385][info][3018910][SensorBase.cpp:213] [CV2L360000J3] Stream state changed to STOPPING@Color
+[05/18 18:36:42.102526][info][3018910][SensorBase.cpp:213] [CV2L360000J3] Stream state changed to STOPPED@Color
+[05/18 18:36:42.102942][info][3018910][Pipeline.cpp:326] [CV2L360000J3] Sensor stream stopped, sensorType=Color
+[05/18 18:36:42.102974][info][3018910][Pipeline.cpp:332] [CV2L360000J3] Stop streams done!
+[05/18 18:36:42.104931][info][3018910][Pipeline.cpp:356] [CV2L360000J3] Stop pipeline done!
+[05/18 18:36:42.108215][info][3018910][Pipeline.cpp:336] [CP91363000F3] Try to stop pipeline!
+[05/18 18:36:42.108255][info][3018910][Pipeline.cpp:312] [CP91363000F3] Try to stop streams!
+[05/18 18:36:42.108293][info][3018910][SensorBase.cpp:213] [CP91363000F3] Stream state changed to STOPPING@Color
+[05/18 18:36:42.150758][info][3018910][SensorBase.cpp:213] [CP91363000F3] Stream state changed to STOPPED@Color
+[05/18 18:36:42.151233][info][3018910][Pipeline.cpp:326] [CP91363000F3] Sensor stream stopped, sensorType=Color
+[05/18 18:36:42.151265][info][3018910][Pipeline.cpp:332] [CP91363000F3] Stop streams done!
+[05/18 18:36:42.151919][info][3018910][Pipeline.cpp:356] [CP91363000F3] Stop pipeline done!
+[05/18 18:36:42.225776][info][3018910][Pipeline.cpp:53] [CV2L3600003L] Pipeline destroyed! @0x72EC9C022150
+[05/18 18:36:42.225914][info][3018910][SensorBase.cpp:47] [CV2L3600003L] SensorBase is destroyed
+[05/18 18:36:42.228920][info][3018910][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/18 18:36:42.228926][info][3018910][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/18 18:36:42.239094][info][3018910][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/18 18:36:42.239105][info][3018910][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/18 18:36:42.239237][info][3018910][Pipeline.cpp:53] [CV2L360000J3] Pipeline destroyed! @0x72EC74021760
+[05/18 18:36:42.239333][info][3018910][SensorBase.cpp:47] [CV2L360000J3] SensorBase is destroyed
+[05/18 18:36:42.241644][info][3018910][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/18 18:36:42.241651][info][3018910][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/18 18:36:42.247840][info][3018910][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/18 18:36:42.247850][info][3018910][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/18 18:36:42.249608][info][3018910][Pipeline.cpp:53] [CP91363000F3] Pipeline destroyed! @0x72ECA4135380
+[05/18 18:36:42.249769][info][3018910][SensorBase.cpp:47] [CP91363000F3] SensorBase is destroyed
+[05/18 18:36:42.251476][info][3018910][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/18 18:36:42.251485][info][3018910][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/18 18:36:42.256830][info][3018910][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/18 18:36:42.256840][info][3018910][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/18 18:36:43.009566][warning][3019934][Pipeline.cpp:295] [CV2L360000J3] Output frameset queue is full, drop oldest frameset! [**133 logs in 5428ms, last: 18:36:42.019559**]
+[05/18 18:36:43.009853][warning][3019947][Pipeline.cpp:295] [CV2L3600003L] Output frameset queue is full, drop oldest frameset! [**96 logs in 4251ms, last: 18:36:41.962081**]
+[05/18 18:36:43.010366][warning][3019889][Pipeline.cpp:295] [CP91363000F3] Output frameset queue is full, drop oldest frameset! [**254 logs in 10348ms, last: 18:36:42.100501**]
+[05/18 18:45:02.602640][info][3024995][LinuxUsbPal.cpp:335] Create PollingDeviceWatcher!
+[05/18 18:45:02.602729][info][3024995][DeviceManager.cpp:25] Current found device(s): (3)
+[05/18 18:45:02.602741][info][3024995][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3, Connection: USB3.2
+[05/18 18:45:02.602749][info][3024995][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L3600003L, Connection: USB3.2
+[05/18 18:45:02.602757][info][3024995][DeviceManager.cpp:34] 	- Name: Gemini 336, PID: 0x0803, SN/ID: CP91363000F3, Connection: USB3.2
+[05/18 18:45:02.602767][info][3024995][DeviceManager.cpp:339] Enable net device enumeration: true
+[05/18 18:45:04.615369][info][3024995][DeviceManager.cpp:25] Current device(s) list: (3)
+[05/18 18:45:04.615426][info][3024995][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3, Connection: USB3.2
+[05/18 18:45:04.615457][info][3024995][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L3600003L, Connection: USB3.2
+[05/18 18:45:04.615463][info][3024995][DeviceManager.cpp:34] 	- Name: Gemini 336, PID: 0x0803, SN/ID: CP91363000F3, Connection: USB3.2
+[05/18 18:45:04.651604][info][3024995][DeviceBase.cpp:651] key: AppSlot,value:1
+[05/18 18:45:04.651645][info][3024995][DeviceBase.cpp:651] key: HwType,value:S1
+[05/18 18:45:04.651651][info][3024995][DeviceBase.cpp:651] key: HwVer,value:V1.3
+[05/18 18:45:04.651657][info][3024995][DeviceBase.cpp:651] key: IspFwVer,value:20260401
+[05/18 18:45:04.651662][info][3024995][DeviceBase.cpp:651] key: IspNeedVer,value:20250920
+[05/18 18:45:04.651668][info][3024995][DeviceBase.cpp:651] key: PresetVer,value:0.0.9
+[05/18 18:45:04.867993][info][3024995][DeviceManager.cpp:194] Device created successfully! Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3 FW: 1.0.52
+[05/18 18:45:04.941305][info][3025059][DeviceBase.cpp:651] key: AppSlot,value:1
+[05/18 18:45:04.941346][info][3025059][DeviceBase.cpp:651] key: HwType,value:S1
+[05/18 18:45:04.941352][info][3025059][DeviceBase.cpp:651] key: HwVer,value:V1.3
+[05/18 18:45:04.941358][info][3025059][DeviceBase.cpp:651] key: IspFwVer,value:20260401
+[05/18 18:45:04.941364][info][3025059][DeviceBase.cpp:651] key: IspNeedVer,value:20250920
+[05/18 18:45:04.941369][info][3025059][DeviceBase.cpp:651] key: PresetVer,value:0.0.9
+[05/18 18:45:05.165946][info][3025059][DeviceManager.cpp:194] Device created successfully! Name: Gemini 305, PID: 0x0840, SN/ID: CV2L3600003L FW: 1.0.52
+[05/18 18:45:05.166457][info][3025059][Pipeline.cpp:42] [CV2L3600003L] Pipeline created with device: {name: Gemini 305, sn: CV2L3600003L}, @0x7D60FC0220F0
+[05/18 18:45:05.197083][info][3024995][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/18 18:45:05.197118][info][3024995][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/18 18:45:05.207737][info][3024995][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/18 18:45:05.207775][info][3024995][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/18 18:45:05.273006][info][3024995][DeviceBase.cpp:651] key: AppSlot,value:2
+[05/18 18:45:05.273039][info][3024995][DeviceBase.cpp:651] key: HwType,value:R1
+[05/18 18:45:05.273045][info][3024995][DeviceBase.cpp:651] key: HwVer,value:V1.1
+[05/18 18:45:05.273052][info][3024995][DeviceBase.cpp:651] key: IspFwVer,value:20241125
+[05/18 18:45:05.273057][info][3024995][DeviceBase.cpp:651] key: IspNeedVer,value:20241125
+[05/18 18:45:05.273062][info][3024995][DeviceBase.cpp:651] key: PresetVer,value:1.1.9
+[05/18 18:45:05.463528][info][3024995][DeviceManager.cpp:194] Device created successfully! Name: Gemini 336, PID: 0x0803, SN/ID: CP91363000F3 FW: 1.4.60
+[05/18 18:45:05.477778][info][3025077][DeviceBase.cpp:651] key: AppSlot,value:1
+[05/18 18:45:05.477818][info][3025077][DeviceBase.cpp:651] key: HwType,value:S1
+[05/18 18:45:05.477824][info][3025077][DeviceBase.cpp:651] key: HwVer,value:V1.3
+[05/18 18:45:05.477830][info][3025077][DeviceBase.cpp:651] key: IspFwVer,value:20260401
+[05/18 18:45:05.477835][info][3025077][DeviceBase.cpp:651] key: IspNeedVer,value:20250920
+[05/18 18:45:05.477840][info][3025077][DeviceBase.cpp:651] key: PresetVer,value:0.0.9
+[05/18 18:45:05.694715][info][3025077][DeviceManager.cpp:194] Device created successfully! Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3 FW: 1.0.52
+[05/18 18:45:05.695097][info][3025059][Pipeline.cpp:216] [CV2L3600003L] Check and set config done!
+[05/18 18:45:05.696554][info][3025059][Pipeline.cpp:254] [CV2L3600003L] Try to start streams!
+[05/18 18:45:05.696588][info][3025059][VideoSensor.cpp:58] [CV2L3600003L] Try to start stream: {type: Color, format: YUYV, width: 848, height: 530, fps: 30}
+[05/18 18:45:05.696617][info][3025059][SensorBase.cpp:213] [CV2L3600003L] Stream state changed to STARTING@Color
+[05/18 18:45:05.696629][info][3025059][VideoSensor.cpp:127] [CV2L3600003L] Start backend stream: {type: Color, format: YUYV, width: 848, height: 530, fps: 30}
+[05/18 18:45:05.700348][info][3025059][Pipeline.cpp:270] [CV2L3600003L] Start streams done!
+[05/18 18:45:05.700372][info][3025059][Pipeline.cpp:238] [CV2L3600003L] Pipeline start done!
+[05/18 18:45:05.701721][info][3024995][Pipeline.cpp:42] [CP91363000F3] Pipeline created with device: {name: Gemini 336, sn: CP91363000F3}, @0x7D6120134F50
+[05/18 18:45:05.701905][info][3025077][Pipeline.cpp:42] [CV2L360000J3] Pipeline created with device: {name: Gemini 305, sn: CV2L360000J3}, @0x7D60F4021B70
+[05/18 18:45:05.997663][info][3025077][Pipeline.cpp:216] [CV2L360000J3] Check and set config done!
+[05/18 18:45:05.999898][info][3025077][Pipeline.cpp:254] [CV2L360000J3] Try to start streams!
+[05/18 18:45:05.999933][info][3025077][VideoSensor.cpp:58] [CV2L360000J3] Try to start stream: {type: Color, format: YUYV, width: 848, height: 530, fps: 30}
+[05/18 18:45:05.999948][info][3025077][SensorBase.cpp:213] [CV2L360000J3] Stream state changed to STARTING@Color
+[05/18 18:45:05.999954][info][3025077][VideoSensor.cpp:127] [CV2L360000J3] Start backend stream: {type: Color, format: YUYV, width: 848, height: 530, fps: 30}
+[05/18 18:45:06.003948][info][3025077][Pipeline.cpp:270] [CV2L360000J3] Start streams done!
+[05/18 18:45:06.003974][info][3025077][Pipeline.cpp:238] [CV2L360000J3] Pipeline start done!
+[05/18 18:45:06.026066][info][3024995][Pipeline.cpp:216] [CP91363000F3] Check and set config done!
+[05/18 18:45:06.026852][info][3024995][Pipeline.cpp:254] [CP91363000F3] Try to start streams!
+[05/18 18:45:06.026887][info][3024995][VideoSensor.cpp:58] [CP91363000F3] Try to start stream: {type: Color, format: MJPG, width: 1280, height: 720, fps: 30}
+[05/18 18:45:06.026906][info][3024995][SensorBase.cpp:213] [CP91363000F3] Stream state changed to STARTING@Color
+[05/18 18:45:06.026911][info][3024995][VideoSensor.cpp:127] [CP91363000F3] Start backend stream: {type: Color, format: MJPG, width: 1280, height: 720, fps: 30}
+[05/18 18:45:06.029656][info][3024995][Pipeline.cpp:270] [CP91363000F3] Start streams done!
+[05/18 18:45:06.029670][info][3024995][Pipeline.cpp:238] [CP91363000F3] Pipeline start done!
+[05/18 18:45:06.248672][info][3025131][SensorBase.cpp:213] [CV2L3600003L] Stream state changed to STREAMING@Color
+[05/18 18:45:06.550669][info][3025140][SensorBase.cpp:213] [CV2L360000J3] Stream state changed to STREAMING@Color
+[05/18 18:45:06.554963][info][3025144][SensorBase.cpp:213] [CP91363000F3] Stream state changed to STREAMING@Color
+[05/18 18:45:07.615425][warning][3025148][Pipeline.cpp:295] [CV2L3600003L] Output frameset queue is full, drop oldest frameset!
+[05/18 18:45:07.789522][warning][3025151][Pipeline.cpp:295] [CP91363000F3] Output frameset queue is full, drop oldest frameset!
+[05/18 18:45:08.018269][warning][3025150][Pipeline.cpp:295] [CV2L360000J3] Output frameset queue is full, drop oldest frameset!
+[05/18 18:45:10.682515][warning][3025242][Pipeline.cpp:295] [CV2L3600003L] Output frameset queue is full, drop oldest frameset! [**12 logs in 3067ms, last: 18:45:10.584318**]
+[05/18 18:45:10.826054][warning][3025151][Pipeline.cpp:295] [CP91363000F3] Output frameset queue is full, drop oldest frameset! [**42 logs in 3036ms**]
+[05/18 18:45:11.052258][warning][3025244][Pipeline.cpp:295] [CV2L360000J3] Output frameset queue is full, drop oldest frameset! [**6 logs in 3033ms, last: 18:45:08.318429**]
+[05/18 18:45:11.251588][info][3025131][VideoSensor.cpp:153] [CV2L3600003L] Color backend frame callback, frameRate=30.181892fps
+[05/18 18:45:11.251917][info][3025148][SensorBase.cpp:370] [CV2L3600003L] Color Streaming... frameRate=30.187925fps
+[05/18 18:45:11.555548][info][3025140][VideoSensor.cpp:153] [CV2L360000J3] Color backend frame callback, frameRate=30.169830fps
+[05/18 18:45:11.555743][info][3025150][SensorBase.cpp:370] [CV2L360000J3] Color Streaming... frameRate=30.175858fps
+[05/18 18:45:11.560140][info][3025144][VideoSensor.cpp:153] [CP91363000F3] Color backend frame callback, frameRate=30.163803fps
+[05/18 18:45:11.560519][info][3025151][SensorBase.cpp:370] [CP91363000F3] Color Streaming... frameRate=30.169830fps
+[05/18 18:45:16.257484][info][3025131][VideoSensor.cpp:153] [CV2L3600003L] Color backend frame callback, frameRate=29.964043fps
+[05/18 18:45:16.257810][info][3025148][SensorBase.cpp:370] [CV2L3600003L] Color Streaming... frameRate=29.964043fps
+[05/18 18:45:16.561507][info][3025140][VideoSensor.cpp:153] [CV2L360000J3] Color backend frame callback, frameRate=29.964043fps
+[05/18 18:45:16.561838][info][3025150][SensorBase.cpp:370] [CV2L360000J3] Color Streaming... frameRate=29.964043fps
+[05/18 18:45:16.566146][info][3025144][VideoSensor.cpp:153] [CP91363000F3] Color backend frame callback, frameRate=29.964043fps
+[05/18 18:45:16.566442][info][3025151][SensorBase.cpp:370] [CP91363000F3] Color Streaming... frameRate=29.964043fps
+[05/18 18:45:16.684705][warning][3025283][Pipeline.cpp:295] [CV2L3600003L] Output frameset queue is full, drop oldest frameset! [**36 logs in 6002ms, last: 18:45:16.658155**]
+[05/18 18:45:16.859648][warning][3025284][Pipeline.cpp:295] [CP91363000F3] Output frameset queue is full, drop oldest frameset! [**94 logs in 6033ms, last: 18:45:16.666252**]
+[05/18 18:45:17.589623][warning][3025295][Pipeline.cpp:295] [CV2L360000J3] Output frameset queue is full, drop oldest frameset! [**38 logs in 6537ms, last: 18:45:16.628233**]
+[05/18 18:45:21.263718][info][3025131][VideoSensor.cpp:153] [CV2L3600003L] Color backend frame callback, frameRate=29.964043fps
+[05/18 18:45:21.264035][info][3025148][SensorBase.cpp:370] [CV2L3600003L] Color Streaming... frameRate=29.958059fps
+[05/18 18:45:21.567397][info][3025140][VideoSensor.cpp:153] [CV2L360000J3] Color backend frame callback, frameRate=29.964043fps
+[05/18 18:45:21.567739][info][3025150][SensorBase.cpp:370] [CV2L360000J3] Color Streaming... frameRate=29.964043fps
+[05/18 18:45:21.571788][info][3025144][VideoSensor.cpp:153] [CP91363000F3] Color backend frame callback, frameRate=29.970030fps
+[05/18 18:45:21.572067][info][3025151][SensorBase.cpp:370] [CP91363000F3] Color Streaming... frameRate=29.964043fps
+[05/18 18:45:23.021861][info][3024815][Pipeline.cpp:336] [CV2L3600003L] Try to stop pipeline!
+[05/18 18:45:23.021948][info][3024815][Pipeline.cpp:312] [CV2L3600003L] Try to stop streams!
+[05/18 18:45:23.021995][info][3024815][SensorBase.cpp:213] [CV2L3600003L] Stream state changed to STOPPING@Color
+[05/18 18:45:23.070867][info][3024815][SensorBase.cpp:213] [CV2L3600003L] Stream state changed to STOPPED@Color
+[05/18 18:45:23.071278][info][3024815][Pipeline.cpp:326] [CV2L3600003L] Sensor stream stopped, sensorType=Color
+[05/18 18:45:23.071316][info][3024815][Pipeline.cpp:332] [CV2L3600003L] Stop streams done!
+[05/18 18:45:23.073155][info][3024815][Pipeline.cpp:356] [CV2L3600003L] Stop pipeline done!
+[05/18 18:45:23.073603][info][3024815][Pipeline.cpp:336] [CP91363000F3] Try to stop pipeline!
+[05/18 18:45:23.073636][info][3024815][Pipeline.cpp:312] [CP91363000F3] Try to stop streams!
+[05/18 18:45:23.073676][info][3024815][SensorBase.cpp:213] [CP91363000F3] Stream state changed to STOPPING@Color
+[05/18 18:45:23.130662][info][3024815][SensorBase.cpp:213] [CP91363000F3] Stream state changed to STOPPED@Color
+[05/18 18:45:23.131157][info][3024815][Pipeline.cpp:326] [CP91363000F3] Sensor stream stopped, sensorType=Color
+[05/18 18:45:23.131197][info][3024815][Pipeline.cpp:332] [CP91363000F3] Stop streams done!
+[05/18 18:45:23.131819][info][3024815][Pipeline.cpp:356] [CP91363000F3] Stop pipeline done!
+[05/18 18:45:23.135179][info][3024815][Pipeline.cpp:336] [CV2L360000J3] Try to stop pipeline!
+[05/18 18:45:23.135220][info][3024815][Pipeline.cpp:312] [CV2L360000J3] Try to stop streams!
+[05/18 18:45:23.135256][info][3024815][SensorBase.cpp:213] [CV2L360000J3] Stream state changed to STOPPING@Color
+[05/18 18:45:23.182695][info][3024815][SensorBase.cpp:213] [CV2L360000J3] Stream state changed to STOPPED@Color
+[05/18 18:45:23.183148][info][3024815][Pipeline.cpp:326] [CV2L360000J3] Sensor stream stopped, sensorType=Color
+[05/18 18:45:23.183188][info][3024815][Pipeline.cpp:332] [CV2L360000J3] Stop streams done!
+[05/18 18:45:23.184961][info][3024815][Pipeline.cpp:356] [CV2L360000J3] Stop pipeline done!
+[05/18 18:45:23.243559][info][3024815][Pipeline.cpp:53] [CV2L3600003L] Pipeline destroyed! @0x7D60FC0220F0
+[05/18 18:45:23.243717][info][3024815][SensorBase.cpp:47] [CV2L3600003L] SensorBase is destroyed
+[05/18 18:45:23.245730][info][3024815][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/18 18:45:23.245740][info][3024815][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/18 18:45:23.253014][info][3024815][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/18 18:45:23.253052][info][3024815][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/18 18:45:23.253371][info][3024815][Pipeline.cpp:53] [CP91363000F3] Pipeline destroyed! @0x7D6120134F50
+[05/18 18:45:23.253632][info][3024815][SensorBase.cpp:47] [CP91363000F3] SensorBase is destroyed
+[05/18 18:45:23.256037][info][3024815][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/18 18:45:23.256056][info][3024815][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/18 18:45:23.265171][info][3024815][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/18 18:45:23.265210][info][3024815][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/18 18:45:23.267471][info][3024815][Pipeline.cpp:53] [CV2L360000J3] Pipeline destroyed! @0x7D60F4021B70
+[05/18 18:45:23.267939][info][3024815][SensorBase.cpp:47] [CV2L360000J3] SensorBase is destroyed
+[05/18 18:45:23.270439][info][3024815][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/18 18:45:23.270477][info][3024815][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/18 18:45:23.277082][info][3024815][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/18 18:45:23.277106][info][3024815][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/18 18:45:23.768380][warning][3025358][Pipeline.cpp:295] [CV2L360000J3] Output frameset queue is full, drop oldest frameset! [**73 logs in 6178ms, last: 18:45:23.102691**]
+[05/18 18:45:23.768721][warning][3025357][Pipeline.cpp:295] [CV2L3600003L] Output frameset queue is full, drop oldest frameset! [**79 logs in 7084ms, last: 18:45:22.999198**]
+[05/18 18:45:23.769039][warning][3025348][Pipeline.cpp:295] [CP91363000F3] Output frameset queue is full, drop oldest frameset! [**119 logs in 6909ms, last: 18:45:23.073801**]
+[05/18 18:49:15.185611][info][3027833][LinuxUsbPal.cpp:335] Create PollingDeviceWatcher!
+[05/18 18:49:15.185702][info][3027833][DeviceManager.cpp:25] Current found device(s): (3)
+[05/18 18:49:15.185714][info][3027833][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3, Connection: USB3.2
+[05/18 18:49:15.185723][info][3027833][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L3600003L, Connection: USB3.2
+[05/18 18:49:15.185730][info][3027833][DeviceManager.cpp:34] 	- Name: Gemini 336, PID: 0x0803, SN/ID: CP91363000F3, Connection: USB3.2
+[05/18 18:49:15.185740][info][3027833][DeviceManager.cpp:339] Enable net device enumeration: true
+[05/18 18:49:17.190006][info][3027833][DeviceManager.cpp:25] Current device(s) list: (3)
+[05/18 18:49:17.190067][info][3027833][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3, Connection: USB3.2
+[05/18 18:49:17.190077][info][3027833][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV2L3600003L, Connection: USB3.2
+[05/18 18:49:17.190086][info][3027833][DeviceManager.cpp:34] 	- Name: Gemini 336, PID: 0x0803, SN/ID: CP91363000F3, Connection: USB3.2
+[05/18 18:49:17.200890][info][3027833][DeviceBase.cpp:651] key: AppSlot,value:1
+[05/18 18:49:17.200926][info][3027833][DeviceBase.cpp:651] key: HwType,value:S1
+[05/18 18:49:17.200935][info][3027833][DeviceBase.cpp:651] key: HwVer,value:V1.3
+[05/18 18:49:17.200943][info][3027833][DeviceBase.cpp:651] key: IspFwVer,value:20260401
+[05/18 18:49:17.200951][info][3027833][DeviceBase.cpp:651] key: IspNeedVer,value:20250920
+[05/18 18:49:17.200958][info][3027833][DeviceBase.cpp:651] key: PresetVer,value:0.0.9
+[05/18 18:49:17.394974][info][3027833][DeviceManager.cpp:194] Device created successfully! Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3 FW: 1.0.52
+[05/18 18:49:17.458059][info][3027833][DeviceBase.cpp:651] key: AppSlot,value:1
+[05/18 18:49:17.458117][info][3027833][DeviceBase.cpp:651] key: HwType,value:S1
+[05/18 18:49:17.458133][info][3027833][DeviceBase.cpp:651] key: HwVer,value:V1.3
+[05/18 18:49:17.458145][info][3027833][DeviceBase.cpp:651] key: IspFwVer,value:20260401
+[05/18 18:49:17.458151][info][3027833][DeviceBase.cpp:651] key: IspNeedVer,value:20250920
+[05/18 18:49:17.458156][info][3027833][DeviceBase.cpp:651] key: PresetVer,value:0.0.9
+[05/18 18:49:17.652282][info][3027833][DeviceManager.cpp:194] Device created successfully! Name: Gemini 305, PID: 0x0840, SN/ID: CV2L3600003L FW: 1.0.52
+[05/18 18:49:17.652756][info][3027866][Pipeline.cpp:42] [CV2L3600003L] Pipeline created with device: {name: Gemini 305, sn: CV2L3600003L}, @0x717D80001780
+[05/18 18:49:17.661338][info][3027833][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/18 18:49:17.661363][info][3027833][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/18 18:49:17.666482][info][3027833][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[05/18 18:49:17.666500][info][3027833][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[05/18 18:49:17.674708][info][3027904][DeviceBase.cpp:651] key: AppSlot,value:1
+[05/18 18:49:17.674746][info][3027904][DeviceBase.cpp:651] key: HwType,value:S1
+[05/18 18:49:17.674753][info][3027904][DeviceBase.cpp:651] key: HwVer,value:V1.3
+[05/18 18:49:17.674759][info][3027904][DeviceBase.cpp:651] key: IspFwVer,value:20260401
+[05/18 18:49:17.674764][info][3027904][DeviceBase.cpp:651] key: IspNeedVer,value:20250920
+[05/18 18:49:17.674776][info][3027904][DeviceBase.cpp:651] key: PresetVer,value:0.0.9
+[05/18 18:49:17.869188][info][3027904][DeviceManager.cpp:194] Device created successfully! Name: Gemini 305, PID: 0x0840, SN/ID: CV2L360000J3 FW: 1.0.52
+[05/18 18:49:17.926945][info][3027833][DeviceBase.cpp:651] key: AppSlot,value:2
+[05/18 18:49:17.926980][info][3027833][DeviceBase.cpp:651] key: HwType,value:R1
+[05/18 18:49:17.926986][info][3027833][DeviceBase.cpp:651] key: HwVer,value:V1.1
+[05/18 18:49:17.926993][info][3027833][DeviceBase.cpp:651] key: IspFwVer,value:20241125
+[05/18 18:49:17.926998][info][3027833][DeviceBase.cpp:651] key: IspNeedVer,value:20241125
+[05/18 18:49:17.927004][info][3027833][DeviceBase.cpp:651] key: PresetVer,value:1.1.9
+[05/18 18:49:18.089364][info][3027833][DeviceManager.cpp:194] Device created successfully! Name: Gemini 336, PID: 0x0803, SN/ID: CP91363000F3 FW: 1.4.60
+[05/18 18:49:18.091459][info][3027833][Pipeline.cpp:42] [CP91363000F3] Pipeline created with device: {name: Gemini 336, sn: CP91363000F3}, @0x717DA415C2D0
+[05/18 18:49:18.091663][info][3027904][Pipeline.cpp:42] [CV2L360000J3] Pipeline created with device: {name: Gemini 305, sn: CV2L360000J3}, @0x717D70021760
+[05/18 18:49:18.093591][info][3027866][Pipeline.cpp:216] [CV2L3600003L] Check and set config done!
+[05/18 18:49:18.095038][info][3027866][Pipeline.cpp:254] [CV2L3600003L] Try to start streams!
+[05/18 18:49:18.095074][info][3027866][VideoSensor.cpp:58] [CV2L3600003L] Try to start stream: {type: Color, format: YUYV, width: 848, height: 530, fps: 30}
+[05/18 18:49:18.095102][info][3027866][SensorBase.cpp:213] [CV2L3600003L] Stream state changed to STARTING@Color
+[05/18 18:49:18.095115][info][3027866][VideoSensor.cpp:127] [CV2L3600003L] Start backend stream: {type: Color, format: YUYV, width: 848, height: 530, fps: 30}
+[05/18 18:49:18.098620][info][3027866][Pipeline.cpp:270] [CV2L3600003L] Start streams done!
+[05/18 18:49:18.098642][info][3027866][Pipeline.cpp:238] [CV2L3600003L] Pipeline start done!
+[05/18 18:49:18.302174][info][3027904][Pipeline.cpp:216] [CV2L360000J3] Check and set config done!
+[05/18 18:49:18.303661][info][3027904][Pipeline.cpp:254] [CV2L360000J3] Try to start streams!
+[05/18 18:49:18.303678][info][3027904][VideoSensor.cpp:58] [CV2L360000J3] Try to start stream: {type: Color, format: YUYV, width: 848, height: 530, fps: 30}
+[05/18 18:49:18.303693][info][3027904][SensorBase.cpp:213] [CV2L360000J3] Stream state changed to STARTING@Color
+[05/18 18:49:18.303699][info][3027904][VideoSensor.cpp:127] [CV2L360000J3] Start backend stream: {type: Color, format: YUYV, width: 848, height: 530, fps: 30}
+[05/18 18:49:18.306111][info][3027904][Pipeline.cpp:270] [CV2L360000J3] Start streams done!
+[05/18 18:49:18.306124][info][3027904][Pipeline.cpp:238] [CV2L360000J3] Pipeline start done!
+[05/18 18:49:18.382347][info][3027833][Pipeline.cpp:216] [CP91363000F3] Check and set config done!
+[05/18 18:49:18.382721][info][3027833][Pipeline.cpp:254] [CP91363000F3] Try to start streams!
+[05/18 18:49:18.382730][info][3027833][VideoSensor.cpp:58] [CP91363000F3] Try to start stream: {type: Color, format: MJPG, width: 1280, height: 720, fps: 30}
+[05/18 18:49:18.382741][info][3027833][SensorBase.cpp:213] [CP91363000F3] Stream state changed to STARTING@Color
+[05/18 18:49:18.382745][info][3027833][VideoSensor.cpp:127] [CP91363000F3] Start backend stream: {type: Color, format: MJPG, width: 1280, height: 720, fps: 30}
+[05/18 18:49:18.384472][info][3027833][Pipeline.cpp:270] [CP91363000F3] Start streams done!
+[05/18 18:49:18.384486][info][3027833][Pipeline.cpp:238] [CP91363000F3] Pipeline start done!
+[05/18 18:49:18.646196][info][3027960][SensorBase.cpp:213] [CV2L3600003L] Stream state changed to STREAMING@Color
+[05/18 18:49:18.853853][info][3027974][SensorBase.cpp:213] [CV2L360000J3] Stream state changed to STREAMING@Color
+[05/18 18:49:18.917166][info][3027975][SensorBase.cpp:213] [CP91363000F3] Stream state changed to STREAMING@Color
+[05/18 18:49:23.649935][info][3027960][VideoSensor.cpp:153] [CV2L3600003L] Color backend frame callback, frameRate=30.181892fps
+[05/18 18:49:23.650302][info][3027976][SensorBase.cpp:370] [CV2L3600003L] Color Streaming... frameRate=30.175858fps
+[05/18 18:49:23.859045][info][3027974][VideoSensor.cpp:153] [CV2L360000J3] Color backend frame callback, frameRate=30.163803fps
+[05/18 18:49:23.859388][info][3027978][SensorBase.cpp:370] [CV2L360000J3] Color Streaming... frameRate=30.169830fps
+[05/18 18:49:23.922380][info][3027975][VideoSensor.cpp:153] [CP91363000F3] Color backend frame callback, frameRate=30.169830fps
+[05/18 18:49:23.922929][info][3027980][SensorBase.cpp:370] [CP91363000F3] Color Streaming... frameRate=30.169830fps
+[05/18 18:49:25.925433][warning][3027980][Pipeline.cpp:295] [CP91363000F3] Output frameset queue is full, drop oldest frameset!
+[05/18 18:49:27.088737][warning][3027976][Pipeline.cpp:295] [CV2L3600003L] Output frameset queue is full, drop oldest frameset!
+[05/18 18:49:28.431173][warning][3027978][Pipeline.cpp:295] [CV2L360000J3] Output frameset queue is full, drop oldest frameset!
+[05/18 18:49:28.656022][info][3027960][VideoSensor.cpp:153] [CV2L3600003L] Color backend frame callback, frameRate=29.964043fps
+[05/18 18:49:28.656298][info][3027976][SensorBase.cpp:370] [CV2L3600003L] Color Streaming... frameRate=29.964043fps
+[05/18 18:49:28.864939][info][3027974][VideoSensor.cpp:153] [CV2L360000J3] Color backend frame callback, frameRate=29.970030fps
+[05/18 18:49:28.865240][info][3027978][SensorBase.cpp:370] [CV2L360000J3] Color Streaming... frameRate=29.964043fps
+[05/18 18:49:28.928438][info][3027975][VideoSensor.cpp:153] [CP91363000F3] Color backend frame callback, frameRate=29.964043fps
+[05/18 18:49:28.928768][info][3027980][SensorBase.cpp:370] [CP91363000F3] Color Streaming... frameRate=29.964043fps
+[05/18 18:49:28.959007][warning][3028142][Pipeline.cpp:295] [CP91363000F3] Output frameset queue is full, drop oldest frameset! [**40 logs in 3033ms, last: 18:49:28.895298**]
+[05/18 18:49:30.122485][warning][3028153][Pipeline.cpp:295] [CV2L3600003L] Output frameset queue is full, drop oldest frameset! [**5 logs in 3033ms, last: 18:49:28.589163**]
+[05/18 18:49:31.498746][warning][3028169][Pipeline.cpp:295] [CV2L360000J3] Output frameset queue is full, drop oldest frameset! [**5 logs in 3067ms, last: 18:49:29.165519**]
+[05/18 18:49:33.661824][info][3027960][VideoSensor.cpp:153] [CV2L3600003L] Color backend frame callback, frameRate=29.964043fps
+[05/18 18:49:33.662198][info][3027976][SensorBase.cpp:370] [CV2L3600003L] Color Streaming... frameRate=29.964043fps
+[05/18 18:49:33.871140][info][3027974][VideoSensor.cpp:153] [CV2L360000J3] Color backend frame callback, frameRate=29.958059fps
+[05/18 18:49:33.871458][info][3027978][SensorBase.cpp:370] [CV2L360000J3] Color Streaming... frameRate=29.964043fps
+[05/18 18:49:33.934367][info][3027975][VideoSensor.cpp:153] [CP91363000F3] Color backend frame callback, frameRate=29.964043fps
+[05/18 18:49:33.934642][info][3027980][SensorBase.cpp:370] [CP91363000F3] Color Streaming... frameRate=29.964043fps
+[05/18 18:49:34.962604][warning][3028170][Pipeline.cpp:295] [CP91363000F3] Output frameset queue is full, drop oldest frameset! [**65 logs in 6003ms, last: 18:49:34.802043**]
+[05/18 18:49:36.398436][warning][3027976][Pipeline.cpp:295] [CV2L3600003L] Output frameset queue is full, drop oldest frameset! [**6 logs in 6276ms**]
+[05/18 18:49:37.608934][warning][3027978][Pipeline.cpp:295] [CV2L360000J3] Output frameset queue is full, drop oldest frameset! [**23 logs in 6110ms**]
+[05/18 18:49:38.667816][info][3027960][VideoSensor.cpp:153] [CV2L3600003L] Color backend frame callback, frameRate=29.964043fps
+[05/18 18:49:38.668189][info][3027976][SensorBase.cpp:370] [CV2L3600003L] Color Streaming... frameRate=29.964043fps
+[05/18 18:49:38.876938][info][3027974][VideoSensor.cpp:153] [CV2L360000J3] Color backend frame callback, frameRate=29.970030fps
+[05/18 18:49:38.877155][info][3027978][SensorBase.cpp:370] [CV2L360000J3] Color Streaming... frameRate=29.964043fps
+[05/18 18:49:38.940265][info][3027975][VideoSensor.cpp:153] [CP91363000F3] Color backend frame callback, frameRate=29.964043fps
+[05/18 18:49:38.940640][info][3027980][SensorBase.cpp:370] [CP91363000F3] Color Streaming... frameRate=29.964043fps
+[05/18 18:49:43.673621][info][3027960][VideoSensor.cpp:153] [CV2L3600003L] Color backend frame callback, frameRate=29.964043fps
+[05/18 18:49:43.673967][info][3027976][SensorBase.cpp:370] [CV2L3600003L] Color Streaming... frameRate=29.970030fps
+[05/18 18:49:43.882961][info][3027974][VideoSensor.cpp:153] [CV2L360000J3] Color backend frame callback, frameRate=29.964043fps
+[05/18 18:49:43.883300][info][3027978][SensorBase.cpp:370] [CV2L360000J3] Color Streaming... frameRate=29.964043fps
+[05/18 18:49:43.946060][info][3027975][VideoSensor.cpp:153] [CP91363000F3] Color backend frame callback, frameRate=29.964043fps
+[05/18 18:49:43.946381][info][3027980][SensorBase.cpp:370] [CP91363000F3] Color Streaming... frameRate=29.964043fps
+[05/18 18:49:46.089912][info][3027643][Pipeline.cpp:336] [CV2L3600003L] Try to stop pipeline!
+[05/18 18:49:46.089954][info][3027643][Pipeline.cpp:312] [CV2L3600003L] Try to stop streams!
+[05/18 18:49:46.089981][info][3027643][SensorBase.cpp:213] [CV2L3600003L] Stream state changed to STOPPING@Color

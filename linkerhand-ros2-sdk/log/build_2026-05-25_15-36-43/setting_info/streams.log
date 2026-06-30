@@ -1,0 +1,24 @@
+[1.370s] Invoking command in '/home/ps/VLA/cml/linkerhand-ros2-sdk/build/setting_info': CONDA_PROMPT_MODIFIER=(linkerhand) PYTHONPATH=/home/ps/VLA/cml/linkerhand-ros2-sdk/build/setting_info/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ps/VLA/cml/linkerhand-ros2-sdk/install/setting_info/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ps/VLA/cml/linkerhand-ros2-sdk/build/setting_info/build --no-deps symlink_data
+[1.681s] running develop
+[1.854s] running egg_info
+[1.854s] creating setting_info.egg-info
+[1.855s] writing setting_info.egg-info/PKG-INFO
+[1.855s] writing dependency_links to setting_info.egg-info/dependency_links.txt
+[1.856s] writing entry points to setting_info.egg-info/entry_points.txt
+[1.856s] writing requirements to setting_info.egg-info/requires.txt
+[1.856s] writing top-level names to setting_info.egg-info/top_level.txt
+[1.856s] writing manifest file 'setting_info.egg-info/SOURCES.txt'
+[1.857s] reading manifest file 'setting_info.egg-info/SOURCES.txt'
+[1.858s] writing manifest file 'setting_info.egg-info/SOURCES.txt'
+[1.861s] running build_ext
+[1.861s] Creating /home/ps/VLA/cml/linkerhand-ros2-sdk/install/setting_info/lib/python3.10/site-packages/setting-info.egg-link (link to .)
+[1.863s] Installing setting_info_node script to /home/ps/VLA/cml/linkerhand-ros2-sdk/install/setting_info/lib/setting_info
+[1.864s] 
+[1.864s] Installed /home/ps/VLA/cml/linkerhand-ros2-sdk/build/setting_info
+[1.864s] running symlink_data
+[1.864s] creating /home/ps/VLA/cml/linkerhand-ros2-sdk/install/setting_info/share/ament_index
+[1.864s] creating /home/ps/VLA/cml/linkerhand-ros2-sdk/install/setting_info/share/ament_index/resource_index
+[1.865s] creating /home/ps/VLA/cml/linkerhand-ros2-sdk/install/setting_info/share/ament_index/resource_index/packages
+[1.865s] symbolically linking /home/ps/VLA/cml/linkerhand-ros2-sdk/build/setting_info/resource/setting_info -> /home/ps/VLA/cml/linkerhand-ros2-sdk/install/setting_info/share/ament_index/resource_index/packages
+[1.865s] symbolically linking /home/ps/VLA/cml/linkerhand-ros2-sdk/build/setting_info/package.xml -> /home/ps/VLA/cml/linkerhand-ros2-sdk/install/setting_info/share/setting_info
+[1.904s] Invoked command in '/home/ps/VLA/cml/linkerhand-ros2-sdk/build/setting_info' returned '0': CONDA_PROMPT_MODIFIER=(linkerhand) PYTHONPATH=/home/ps/VLA/cml/linkerhand-ros2-sdk/build/setting_info/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ps/VLA/cml/linkerhand-ros2-sdk/install/setting_info/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ps/VLA/cml/linkerhand-ros2-sdk/build/setting_info/build --no-deps symlink_data

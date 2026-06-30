@@ -1,0 +1,32 @@
+[1.238s] Invoking command in '/home/ps/VLA/cml/linker_hand_ros2_sdk/build/linker_hand_ros2_sdk': PYTHONPATH=/home/ps/VLA/cml/linker_hand_ros2_sdk/build/linker_hand_ros2_sdk/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ps/VLA/cml/linker_hand_ros2_sdk/install/linker_hand_ros2_sdk/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ps/VLA/cml/linker_hand_ros2_sdk/build/linker_hand_ros2_sdk/build --no-deps symlink_data
+[1.540s] running develop
+[1.710s] running egg_info
+[1.710s] creating linker_hand_ros2_sdk.egg-info
+[1.711s] writing linker_hand_ros2_sdk.egg-info/PKG-INFO
+[1.711s] writing dependency_links to linker_hand_ros2_sdk.egg-info/dependency_links.txt
+[1.711s] writing entry points to linker_hand_ros2_sdk.egg-info/entry_points.txt
+[1.711s] writing requirements to linker_hand_ros2_sdk.egg-info/requires.txt
+[1.711s] writing top-level names to linker_hand_ros2_sdk.egg-info/top_level.txt
+[1.712s] writing manifest file 'linker_hand_ros2_sdk.egg-info/SOURCES.txt'
+[1.712s] reading manifest file 'linker_hand_ros2_sdk.egg-info/SOURCES.txt'
+[1.712s] writing manifest file 'linker_hand_ros2_sdk.egg-info/SOURCES.txt'
+[1.737s] running build_ext
+[1.738s] Creating /home/ps/VLA/cml/linker_hand_ros2_sdk/install/linker_hand_ros2_sdk/lib/python3.10/site-packages/linker-hand-ros2-sdk.egg-link (link to .)
+[1.740s] Installing linker_hand_advanced_g20 script to /home/ps/VLA/cml/linker_hand_ros2_sdk/install/linker_hand_ros2_sdk/lib/linker_hand_ros2_sdk
+[1.744s] Installing linker_hand_advanced_l10 script to /home/ps/VLA/cml/linker_hand_ros2_sdk/install/linker_hand_ros2_sdk/lib/linker_hand_ros2_sdk
+[1.744s] Installing linker_hand_advanced_l6 script to /home/ps/VLA/cml/linker_hand_ros2_sdk/install/linker_hand_ros2_sdk/lib/linker_hand_ros2_sdk
+[1.744s] Installing linker_hand_advanced_l7 script to /home/ps/VLA/cml/linker_hand_ros2_sdk/install/linker_hand_ros2_sdk/lib/linker_hand_ros2_sdk
+[1.745s] Installing linker_hand_advanced_o6 script to /home/ps/VLA/cml/linker_hand_ros2_sdk/install/linker_hand_ros2_sdk/lib/linker_hand_ros2_sdk
+[1.745s] Installing linker_hand_sdk script to /home/ps/VLA/cml/linker_hand_ros2_sdk/install/linker_hand_ros2_sdk/lib/linker_hand_ros2_sdk
+[1.745s] 
+[1.745s] Installed /home/ps/VLA/cml/linker_hand_ros2_sdk/build/linker_hand_ros2_sdk
+[1.746s] running symlink_data
+[1.746s] creating /home/ps/VLA/cml/linker_hand_ros2_sdk/install/linker_hand_ros2_sdk/share/ament_index
+[1.746s] creating /home/ps/VLA/cml/linker_hand_ros2_sdk/install/linker_hand_ros2_sdk/share/ament_index/resource_index
+[1.746s] creating /home/ps/VLA/cml/linker_hand_ros2_sdk/install/linker_hand_ros2_sdk/share/ament_index/resource_index/packages
+[1.746s] symbolically linking /home/ps/VLA/cml/linker_hand_ros2_sdk/build/linker_hand_ros2_sdk/resource/linker_hand_ros2_sdk -> /home/ps/VLA/cml/linker_hand_ros2_sdk/install/linker_hand_ros2_sdk/share/ament_index/resource_index/packages
+[1.746s] symbolically linking /home/ps/VLA/cml/linker_hand_ros2_sdk/build/linker_hand_ros2_sdk/package.xml -> /home/ps/VLA/cml/linker_hand_ros2_sdk/install/linker_hand_ros2_sdk/share/linker_hand_ros2_sdk
+[1.747s] creating /home/ps/VLA/cml/linker_hand_ros2_sdk/install/linker_hand_ros2_sdk/share/linker_hand_ros2_sdk/launch
+[1.747s] symbolically linking /home/ps/VLA/cml/linker_hand_ros2_sdk/build/linker_hand_ros2_sdk/launch/linker_hand_double.launch.py -> /home/ps/VLA/cml/linker_hand_ros2_sdk/install/linker_hand_ros2_sdk/share/linker_hand_ros2_sdk/launch
+[1.747s] symbolically linking /home/ps/VLA/cml/linker_hand_ros2_sdk/build/linker_hand_ros2_sdk/launch/linker_hand.launch.py -> /home/ps/VLA/cml/linker_hand_ros2_sdk/install/linker_hand_ros2_sdk/share/linker_hand_ros2_sdk/launch
+[1.801s] Invoked command in '/home/ps/VLA/cml/linker_hand_ros2_sdk/build/linker_hand_ros2_sdk' returned '0': PYTHONPATH=/home/ps/VLA/cml/linker_hand_ros2_sdk/build/linker_hand_ros2_sdk/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ps/VLA/cml/linker_hand_ros2_sdk/install/linker_hand_ros2_sdk/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ps/VLA/cml/linker_hand_ros2_sdk/build/linker_hand_ros2_sdk/build --no-deps symlink_data

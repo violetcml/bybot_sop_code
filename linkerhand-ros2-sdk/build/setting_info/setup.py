@@ -1,0 +1,1 @@
+/home/ps/VLA/cml/linkerhand-ros2-sdk/examples/setting_info/setup.py
